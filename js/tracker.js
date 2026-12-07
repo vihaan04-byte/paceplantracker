@@ -122,6 +122,7 @@ function applyPlan(combined, month) {
   // panel — on first-time setup (no plan yet) the panel stays full-width instead.
   document.getElementById('layoutWrap').classList.add('has-plan');
   renderCourseList(combined);
+  if (typeof renderCatalog === 'function') renderCatalog();
 
   const failBanner = document.getElementById('failBanner');
   if (built.failedCourses.length) {

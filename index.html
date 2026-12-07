@@ -84,8 +84,16 @@
 
   <div class="layout" id="layoutWrap">
     <div class="layout-side">
-      <details class="setup" id="setup" open>
-        <summary>🚀 Add courses — upload a pace plan</summary>
+      <details class="setup" id="catalogSetup" open>
+        <summary>📚 Add your courses</summary>
+        <div class="setup-help"><strong>Beta:</strong> these plans were imported from the KWS pace plans and may have mistakes. If something looks off, tell Vihaan and it'll get fixed.</div>
+        <input class="add-input" type="text" id="catalogSearch" placeholder="Search courses…" style="width:100%; margin-top:10px;">
+        <div id="catalogList" style="margin-top:10px;">Loading courses…</div>
+        <div class="gen-status" id="catalogStatus"></div>
+      </details>
+
+      <details class="setup" id="setup">
+        <summary>📄 Course not listed? Upload your own pace plan</summary>
 
         <label>Upload paceplan (.xlsx)</label>
         <div class="setup-help">
@@ -174,5 +182,6 @@
 <script src="js/calendar.js"></script>
 <script src="js/parser.js"></script>
 <script src="js/main.js"></script>
+<script src="js/catalog.js"></script>
 </body>
 </html>
