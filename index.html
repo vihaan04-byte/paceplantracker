@@ -89,7 +89,7 @@
     </div>
 
     <div class="layout-main">
-      <div id="plan"><div class="empty-state">No courses yet.<br><button class="gen-btn" onclick="openSettings()">Add your courses</button></div></div>
+      <div id="plan"><div class="empty-state">No courses yet.<br><button class="gen-btn" onclick="openCatalogScreen()">Add your courses</button></div></div>
       <div id="calendarView" style="display:none;">
         <div id="calLegend" class="cal-legend"></div>
         <div id="calRoot"></div>
@@ -112,13 +112,10 @@
           <div id="courseList"></div>
         </details>
 
-        <details class="setup" id="catalogSetup" open>
-          <summary>📚 Add courses from the KWS list</summary>
-          <div class="setup-help"><strong>Beta:</strong> these plans were imported from the KWS pace plans and may have mistakes. If something looks off, tell Vihaan and it'll get fixed.</div>
-          <input class="add-input" type="text" id="catalogSearch" placeholder="Search courses…" style="width:100%; margin-top:10px;">
-          <div id="catalogList" style="margin-top:10px;">Loading courses…</div>
-          <div class="gen-status" id="catalogStatus"></div>
-        </details>
+        <div class="settings-row">
+          <span>Add courses from the KWS list</span>
+          <button class="add-btn" id="openCatalogBtn">📚 Browse courses</button>
+        </div>
 
         <details class="setup" id="manualSetup">
           <summary>✍️ Add a course manually</summary>
@@ -196,6 +193,20 @@
           <button class="add-btn" id="whatsNewBtn">📣 What's new</button>
         </div>
       </div>
+    </div>
+  </div>
+
+    <div id="catalogScreen" class="screen" style="display:none;">
+    <div class="screen-inner">
+      <div class="screen-head">
+        <h1 style="font-size:2rem; margin:0;">Add your <em>courses</em></h1>
+        <button class="gen-btn" id="catalogDoneBtn" style="margin-top:0;">Done</button>
+      </div>
+      <div class="setup-help"><strong>Beta:</strong> these plans were imported from the KWS pace plans and may have mistakes. If something looks off, tell Vihaan and it'll get fixed.</div>
+      <input class="add-input" type="text" id="catalogSearch" placeholder="Search courses…" style="width:100%; margin-top:12px;">
+      <div class="chips" id="catalogChips"></div>
+      <div id="catalogList" style="margin-top:10px;">Loading courses…</div>
+      <div class="gen-status" id="catalogStatus"></div>
     </div>
   </div>
 

@@ -204,7 +204,7 @@ function render() {
   const plan = document.getElementById("plan");
   plan.innerHTML = "";
   if (baseWeeks.length === 0) {
-    plan.innerHTML = '<div class="empty-state">No courses yet.<br><button class="gen-btn" onclick="openSettings()">Add your courses</button></div>';
+    plan.innerHTML = '<div class="empty-state">No courses yet.<br><button class="gen-btn" onclick="openCatalogScreen()">Add your courses</button></div>';
     return;
   }
 

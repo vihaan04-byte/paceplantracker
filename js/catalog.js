@@ -5,6 +5,24 @@
 
 let catalogIndex = [];
 
+let catalogSubject = 'All';
+
+function renderCatalogChips() {
+  const box = document.getElementById('catalogChips');
+  const subjects = ['All', ...Array.from(new Set(catalogIndex.map(c => c.subject))).sort()];
+  box.innerHTML = '';
+  subjects.forEach(s => {
+    const b = document.createElement('button');
+    b.className = 'chip' + (s === catalogSubject ? ' active' : '');
+    b.textContent = s;
+    b.addEventListener('click', () => { catalogSubject = s; renderCatalogChips(); renderCatalog(); });
+    box.appendChild(b);
+  });
+}
+
+function openCatalogScreen() { document.getElementById('catalogScreen').style.display = 'block'; }
+function closeCatalogScreen() { document.getElementById('catalogScreen').style.display = 'none'; }
+
 // "Spanish 1A" + variant "Middle school only" -> "Spanish 1A (Middle school only)".
 // This string is also the course's name inside the plan, so it must stay stable.
 function catalogDisplayName(c) {
@@ -23,6 +41,8 @@ async function loadCatalog() {
     const res = await fetch('catalog/index.json');
     if (!res.ok) throw new Error('HTTP ' + res.status);
     catalogIndex = await res.json();
+    catalogIndex = await res.json();
+    renderCatalogChips();
     renderCatalog();
   } catch (e) {
     list.textContent = "Couldn't load the course list. Try refreshing.";
@@ -39,6 +59,7 @@ function renderCatalog() {
   const bySubject = {};
   catalogIndex.forEach(c => {
     const name = catalogDisplayName(c);
+    if (catalogSubject !== 'All' && c.subject !== catalogSubject) return;
     if (q && !(name + ' ' + c.subject).toLowerCase().includes(q)) return;
     (bySubject[c.subject] = bySubject[c.subject] || []).push(c);
   });
@@ -133,3 +154,13 @@ async function addCatalogCourse(entry, btn) {
 
 document.getElementById('catalogSearch').addEventListener('input', renderCatalog);
 loadCatalog();
+
+document.getElementById('openCatalogBtn').addEventListener('click', openCatalogScreen);
+document.getElementById('catalogDoneBtn').addEventListener('click', closeCatalogScreen);
+// Esc closes this screen first, without also closing Settings behind it.
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && document.getElementById('catalogScreen').style.display === 'block') {
+    closeCatalogScreen();
+    e.stopImmediatePropagation();
+  }
+}, true);

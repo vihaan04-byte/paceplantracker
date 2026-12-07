@@ -419,3 +419,11 @@ details.setup summary {
 .settings-row:last-child { border-bottom: none; }
 .modal-card.wide { width: min(640px, calc(100vw - 2rem)); }
 .modal-card details.setup { box-shadow: none; background: var(--surface2); margin-bottom: 12px; padding: 14px 16px; }
+
+/* ---------- full-screen pages + chips ---------- */
+.screen { position: fixed; inset: 0; background: var(--bg); z-index: 110; overflow-y: auto; }
+.screen-inner { max-width: 760px; margin: 0 auto; padding: 2rem 1.25rem 5rem; }
+.screen-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.chip { background: var(--surface2); border: 1px solid var(--border2); color: var(--text); border-radius: 99px; padding: 6px 14px; font-family: var(--font-body); font-size: 13px; font-weight: 600; cursor: pointer; }
+.chip.active { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }

@@ -135,7 +135,7 @@ async function bootTracker() {
   if (raw) applyPlan(JSON.parse(raw), currentViewMonth());
   let hasCourses = false;
   try { hasCourses = !!(raw && JSON.parse(raw).courses.length); } catch (e) {}
-  if (!hasCourses) openSettings();
+  if (!hasCourses) openCatalogScreen();
 }
 
 document.getElementById('resetBtn').addEventListener('click', async () => {
