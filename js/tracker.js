@@ -63,12 +63,15 @@ function buildTrackerData(combined, month) {
             title: week.isBreak ? 'Break' : '',
             note: week.isBreak ? 'break' : null,
             sortKey: dateSortKey(dr),
+            start: week.start || null,
             groups: {}
           };
         }
+        if (!weekMap[dr].title && !week.isBreak && week.notes) weekMap[dr].title = week.notes;
         if (!week.isBreak && week.tasks && week.tasks.length) {
           weekMap[dr].groups[key] = week.tasks.map((t, i) => ({
-            id: `${key}-${wid}-${i}`,
+            id: t.id || `${key}-${wid}-${i}`,
+            group: t.group || null,
             t: t.text,
             seedDone: !!t.done,
             optional: !!t.optional

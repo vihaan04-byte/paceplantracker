@@ -14,6 +14,7 @@ function ensureTaskDay() {
 // Scans the week's date label for a month name, then grabs the first number after it,
 // so it works regardless of whatever prefix ("Week N ·") comes before the date.
 function weekMondayISO(week) {
+  if (week.start) return week.start;
   const monthNames = ['january','february','march','april','may','june','july','august','september','october','november','december'];
   const str = String(week.date).toLowerCase();
   for (let mi = 0; mi < monthNames.length; mi++) {
