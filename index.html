@@ -70,57 +70,7 @@
 
   <div class="layout" id="layoutWrap">
     <div class="layout-side">
-      <details class="setup" id="catalogSetup" open>
-        <summary>📚 Add your courses</summary>
-        <div class="setup-help"><strong>Beta:</strong> these plans were imported from the KWS pace plans and may have mistakes. If something looks off, tell Vihaan and it'll get fixed.</div>
-        <input class="add-input" type="text" id="catalogSearch" placeholder="Search courses…" style="width:100%; margin-top:10px;">
-        <div id="catalogList" style="margin-top:10px;">Loading courses…</div>
-        <div class="gen-status" id="catalogStatus"></div>
-      </details>
 
-      <details class="setup" id="setup">
-        <summary>📄 Course not listed? Upload your own pace plan</summary>
-
-        <label>Upload paceplan (.xlsx)</label>
-        <div class="setup-help">
-          <strong>Don't have an .xlsx file?</strong> If your pace plan is a Google Sheet:
-          1) Open it in Google Sheets → 2) <strong>File → Download → Microsoft Excel (.xlsx)</strong> →
-          3) Upload the downloaded file below.
-          <br><a href="https://support.google.com/docs/answer/49114?hl=en&co=GENIE.Platform%3DDesktop" target="_blank" rel="noopener">Need help? See Google's export guide →</a>
-        </div>
-        <input type="file" id="fileInput" accept=".xlsx">
-
-        <label>Which sheets (courses)?</label>
-        <div class="gen-status" style="color:var(--muted); margin-top:6px;">⏱ Uploading parses your whole school year at once, so every month loads instantly afterward. This can take a few minutes. Courses you add are merged in with your existing ones. Uploading a course with the same name refreshes just that course.</div>
-        <div class="gen-status" style="color:var(--warn); margin-top:6px;">⚠ Don't generate self-paced courses like Seminar, or any course you don't recognize — uncheck those below.</div>
-        <div id="sheetChecks" style="margin-top:6px; font-size:13px; color:var(--muted);">Upload a file first</div>
-
-
-        <button class="gen-btn" id="genBtn" disabled>Add selected courses</button>
-        <button class="gen-btn" id="resetBtn" style="margin-left:8px; background:transparent; border:1px solid var(--warn); color:var(--warn);">Reset everything</button>
-        <div class="gen-status" id="genStatus"></div>
-        <div id="genProgressWrap" style="display:none; margin-top:10px;">
-          <div class="progress-row">
-            <div class="progress-track"><div class="progress-fill" id="genProgressFill" style="width:0%"></div></div>
-            <div class="progress-pct" id="genProgressPct">0%</div>
-          </div>
-        <div class="gen-status" id="genProgressLabel" style="margin-top:2px;"></div>
-</div>
-      </details>
-
-      <details class="setup" id="manualSetup">
-        <summary>✍️ Add a course manually</summary>
-        <label>Course name</label>
-        <input class="add-input" type="text" id="manualCourseName" placeholder="e.g. Seminar" style="width:100%; margin-top:6px;">
-        <div class="setup-help">For self-paced courses with no pace plan. It shows up in every week, and you add its tasks yourself.</div>
-        <button class="gen-btn" id="addManualBtn">Add course</button>
-        <div class="gen-status" id="manualStatus"></div>
-      </details>
-
-      <details class="setup" id="courseListWrap">
-        <summary>🗂 Your courses</summary>
-        <div id="courseList"></div>
-      </details>
       <div id="failBanner" style="display:none;"></div>
       <div id="legacyBanner" style="display:none;"></div>
 
@@ -139,7 +89,7 @@
     </div>
 
     <div class="layout-main">
-      <div id="plan"><div class="empty-state">No plan generated yet.</div></div>
+      <div id="plan"><div class="empty-state">No courses yet.<br><button class="gen-btn" onclick="openSettings()">Add your courses</button></div></div>
       <div id="calendarView" style="display:none;">
         <div id="calLegend" class="cal-legend"></div>
         <div id="calRoot"></div>
@@ -148,12 +98,62 @@
   </div>
 
     <div id="settingsModal" class="modal-backdrop" style="display:none;">
-    <div class="modal-card">
+    <div class="modal-card wide">
       <div class="modal-head">
         <span class="modal-title">Settings</span>
         <button class="add-btn" id="settingsCloseBtn">✕</button>
       </div>
 
+      <div class="settings-section">
+        <div class="settings-label">Courses</div>
+
+        <details class="setup" id="courseListWrap" open>
+          <summary>🗂 Your courses</summary>
+          <div id="courseList"></div>
+        </details>
+
+        <details class="setup" id="catalogSetup" open>
+          <summary>📚 Add courses from the KWS list</summary>
+          <div class="setup-help"><strong>Beta:</strong> these plans were imported from the KWS pace plans and may have mistakes. If something looks off, tell Vihaan and it'll get fixed.</div>
+          <input class="add-input" type="text" id="catalogSearch" placeholder="Search courses…" style="width:100%; margin-top:10px;">
+          <div id="catalogList" style="margin-top:10px;">Loading courses…</div>
+          <div class="gen-status" id="catalogStatus"></div>
+        </details>
+
+        <details class="setup" id="manualSetup">
+          <summary>✍️ Add a course manually</summary>
+          <label>Course name</label>
+          <input class="add-input" type="text" id="manualCourseName" placeholder="e.g. Seminar" style="width:100%; margin-top:6px;">
+          <div class="setup-help">For self-paced courses with no pace plan. It shows up in every week, and you add its tasks yourself.</div>
+          <button class="gen-btn" id="addManualBtn">Add course</button>
+          <div class="gen-status" id="manualStatus"></div>
+        </details>
+
+        <details class="setup" id="setup">
+          <summary>📄 Course not listed? Upload your own pace plan</summary>
+          <label>Upload paceplan (.xlsx)</label>
+          <div class="setup-help">
+            <strong>Don't have an .xlsx file?</strong> If your pace plan is a Google Sheet:
+            1) Open it in Google Sheets → 2) <strong>File → Download → Microsoft Excel (.xlsx)</strong> →
+            3) Upload the downloaded file below.
+            <br><a href="https://support.google.com/docs/answer/49114?hl=en&co=GENIE.Platform%3DDesktop" target="_blank" rel="noopener">Need help? See Google's export guide →</a>
+          </div>
+          <input type="file" id="fileInput" accept=".xlsx">
+          <label>Which sheets (courses)?</label>
+          <div class="gen-status" style="color:var(--muted); margin-top:6px;">⏱ Uploading parses your whole school year at once. This can take a few minutes. Courses you add are merged in with your existing ones. Uploading a course with the same name refreshes just that course.</div>
+          <div class="gen-status" style="color:var(--warn); margin-top:6px;">⚠ Don't generate self-paced courses like Seminar, or any course you don't recognize — uncheck those below.</div>
+          <div id="sheetChecks" style="margin-top:6px; font-size:13px; color:var(--muted);">Upload a file first</div>
+          <button class="gen-btn" id="genBtn" disabled>Add selected courses</button>
+          <div class="gen-status" id="genStatus"></div>
+          <div id="genProgressWrap" style="display:none; margin-top:10px;">
+            <div class="progress-row">
+              <div class="progress-track"><div class="progress-fill" id="genProgressFill" style="width:0%"></div></div>
+              <div class="progress-pct" id="genProgressPct">0%</div>
+            </div>
+            <div class="gen-status" id="genProgressLabel" style="margin-top:2px;"></div>
+          </div>
+        </details>
+      </div>
       <div class="settings-section">
         <div class="settings-label">Appearance</div>
         <div class="settings-row">
@@ -182,6 +182,11 @@
           <span class="subtitle" style="margin:0;" id="userEmail"></span>
           <button class="add-btn" id="logoutBtn">Log out</button>
         </div>
+      </div>
+
+      <div class="settings-row">
+          <span>Clear all progress and courses</span>
+          <button class="add-btn" id="resetBtn" style="color:var(--warn); border-color:var(--warn);">Reset everything</button>
       </div>
 
       <div class="settings-section">

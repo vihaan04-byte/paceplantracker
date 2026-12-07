@@ -417,3 +417,5 @@ details.setup summary {
 .settings-label { font-size: 12px; font-weight: 700; color: var(--primary); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 6px; }
 .settings-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 14px; }
 .settings-row:last-child { border-bottom: none; }
+.modal-card.wide { width: min(640px, calc(100vw - 2rem)); }
+.modal-card details.setup { box-shadow: none; background: var(--surface2); margin-bottom: 12px; padding: 14px 16px; }
