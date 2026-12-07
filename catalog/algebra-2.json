@@ -1,0 +1,1189 @@
+{
+ "id": "algebra-2",
+ "name": "Algebra 2",
+ "variant": null,
+ "subject": "Math",
+ "description": null,
+ "relatedTo": null,
+ "relation": null,
+ "version": 1,
+ "sourceTab": "Algebra2",
+ "weeks": [
+  {
+   "weekNumber": 1,
+   "dateRange": "August 17 - 21",
+   "start": "2026-08-17",
+   "end": "2026-08-21",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2026-08-17-0",
+     "text": "Welcome and how to navigate the course in Canvas",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 2,
+   "dateRange": "August 24 - 28",
+   "start": "2026-08-24",
+   "end": "2026-08-28",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2026-08-24-0",
+     "text": "Average rate of change of polynomials",
+     "group": "Unit 1: Intro to polynomials",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-08-24-1",
+     "text": "Adding and subtracting polynomials",
+     "group": "Unit 1: Intro to polynomials",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-08-24-2",
+     "text": "Quiz 1",
+     "group": "Unit 1: Intro to polynomials",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 3,
+   "dateRange": "August 31 - September 4",
+   "start": "2026-08-31",
+   "end": "2026-09-04",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NWEA testing in all live MS, HS Math, & Seminar sessons",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2026-08-31-0",
+     "text": "Multiplying monomials by polynomials",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-08-31-1",
+     "text": "Quiz 2",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 4,
+   "dateRange": "September 7 - 11",
+   "start": "2026-09-07",
+   "end": "2026-09-11",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · Labor Day",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2026-09-07-0",
+     "text": "Multiplying binomials by polynomials",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-09-07-1",
+     "text": "Special products of polynomials",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-09-07-2",
+     "text": "Quiz 3",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-09-07-3",
+     "text": "Complete KA Unit 1 Certification test by 9/11",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 5,
+   "dateRange": "September 14 - 18",
+   "start": "2026-09-14",
+   "end": "2026-09-18",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2026-09-14-0",
+     "text": "The imaginary unit i,Complex numbers introduction",
+     "group": "Unit 2: Complex numbers",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-09-14-1",
+     "text": "The complex plane",
+     "group": "Unit 2: Complex numbers",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-09-14-2",
+     "text": "Quiz 1",
+     "group": "Unit 2: Complex numbers",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 6,
+   "dateRange": "September 21 - 25",
+   "start": "2026-09-21",
+   "end": "2026-09-25",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2026-09-21-0",
+     "text": "Adding and subtracting complex numbers",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-09-21-1",
+     "text": "Multiplying complex numbers",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-09-21-2",
+     "text": ",Quadratic equations with complex solutions",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-09-21-3",
+     "text": "Quiz 2",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 7,
+   "dateRange": "September 28 - October 2",
+   "start": "2026-09-28",
+   "end": "2026-10-02",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2026-09-28-0",
+     "text": "Complete KA Unit 2 Certification test by 10/2",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 8,
+   "dateRange": "October 5 - 9",
+   "start": "2026-10-05",
+   "end": "2026-10-09",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2026-10-05-0",
+     "text": "Factoring monomials,Greatest common factor",
+     "group": "Unit 3: Polynomial factorization,",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-10-05-1",
+     "text": "Taking common factors,Factoring higher degree polynomials",
+     "group": "Unit 3: Polynomial factorization,",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-10-05-2",
+     "text": "Quiz 1,",
+     "group": "Unit 3: Polynomial factorization,",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "October 12 - 16",
+   "start": "2026-10-12",
+   "end": "2026-10-16",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Fall Break"
+  },
+  {
+   "weekNumber": 9,
+   "dateRange": "October 19 - 23",
+   "start": "2026-10-19",
+   "end": "2026-10-23",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · Teacher Inservice",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2026-10-19-0",
+     "text": "Factoring using structure",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-10-19-1",
+     "text": "Quiz 2",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 10,
+   "dateRange": "October 26 - 30",
+   "start": "2026-10-26",
+   "end": "2026-10-30",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2026-10-26-0",
+     "text": "Polynomial identities",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-10-26-1",
+     "text": "Geometric series",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-10-26-2",
+     "text": "Quiz 3",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-10-26-3",
+     "text": "Unit test,",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-10-26-4",
+     "text": "Complete KA Unit 3 Certification test by 10/30",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 11,
+   "dateRange": "November 2 - 6",
+   "start": "2026-11-02",
+   "end": "2026-11-06",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2026-11-02-0",
+     "text": "Dividing polynomials by x",
+     "group": "Unit 4: Polynomial division",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-11-02-1",
+     "text": "Dividing quadratics by linear factors",
+     "group": "Unit 4: Polynomial division",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-11-02-2",
+     "text": "Quiz 1",
+     "group": "Unit 4: Polynomial division",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 12,
+   "dateRange": "November 9 - 13",
+   "start": "2026-11-09",
+   "end": "2026-11-13",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Wesnesday · Veterans Day",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2026-11-09-0",
+     "text": "11/11 Monday Veteran’s Day",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-11-09-1",
+     "text": "Dividing polynomials by linear factors",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-11-09-2",
+     "text": "Polynomial Remainder Theorem",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-11-09-3",
+     "text": "Quiz 2",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-11-09-4",
+     "text": "Complete KA Unit 4 Certification test by 11/13",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 13,
+   "dateRange": "November 16 - 20",
+   "start": "2026-11-16",
+   "end": "2026-11-20",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2026-11-16-0",
+     "text": "Zeros of polynomials",
+     "group": "Unit 5: Polynomial graphs",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-11-16-1",
+     "text": "Positive and negative intervals of polynomials",
+     "group": "Unit 5: Polynomial graphs",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-11-16-2",
+     "text": "End behavior of polynomials, Complete KA Unit 5  Certification test by 11/20",
+     "group": "Unit 5: Polynomial graphs",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 14,
+   "dateRange": "November 23 - 27",
+   "start": "2026-11-23",
+   "end": "2026-11-27",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NO TUTORIALS · No school Wed.- Fri.",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2026-11-23-0",
+     "text": "Putting it all together",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-11-23-1",
+     "text": "No KWS live sessons all week",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 15,
+   "dateRange": "November 30 - December 4",
+   "start": "2026-11-30",
+   "end": "2026-12-04",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2026-11-30-0",
+     "text": "Rational exponents",
+     "group": "Unit 6: Rational exponents and radicals",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-11-30-1",
+     "text": "Properties of exponents (rational exponents)",
+     "group": "Unit 6: Rational exponents and radicals",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-11-30-2",
+     "text": "Quiz 1",
+     "group": "Unit 6: Rational exponents and radicals",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 16,
+   "dateRange": "December 7 - 11",
+   "start": "2026-12-07",
+   "end": "2026-12-11",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2026-12-07-0",
+     "text": "Evaluating exponents & radicals",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-12-07-1",
+     "text": "Equivalent forms of exponential expressions",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-12-07-2",
+     "text": "Solving exponential equations using properties of exponents",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-12-07-3",
+     "text": "Quiz 2",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2026-12-07-4",
+     "text": "Complete Application Project #1 presentation",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 17,
+   "dateRange": "December 14 - 18",
+   "start": "2026-12-14",
+   "end": "2026-12-18",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2026-12-14-0",
+     "text": "Complete KA Unit 6 Certification test by 12/18",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "December 21 - 25",
+   "start": "2026-12-21",
+   "end": "2026-12-25",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Winter Break"
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "December 28 - January 1",
+   "start": "2026-12-28",
+   "end": "2027-01-01",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Winter Break"
+  },
+  {
+   "weekNumber": 18,
+   "dateRange": "January 4 - 8",
+   "start": "2027-01-04",
+   "end": "2027-01-08",
+   "isBreak": false,
+   "unit": null,
+   "notes": "Students return Tuesday · (Mon. Teacher Inservice)",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2027-01-04-0",
+     "text": "Interpreting the rate of change of exponential models",
+     "group": "Unit 7: Exponential models",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-01-04-1",
+     "text": "Constructing exponential models according to rate of change",
+     "group": "Unit 7: Exponential models",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-01-04-2",
+     "text": "Students return 1/7/25 for prep",
+     "group": "Unit 7: Exponential models",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-01-04-3",
+     "text": "digital",
+     "group": "Unit 7: Exponential models",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 19,
+   "dateRange": "January 11 - 15",
+   "start": "2027-01-11",
+   "end": "2027-01-15",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2027-01-11-0",
+     "text": "Advanced interpretation of exponential models",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-01-11-1",
+     "text": "Complete KA Unit 7 Certification test by 1/15",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 20,
+   "dateRange": "January 18 - 22",
+   "start": "2027-01-18",
+   "end": "2027-01-22",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · MLK Day · NWEA Testing NWEA testing in all live MS, HS Math, & Seminar sessons",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2027-01-18-0",
+     "text": "Introduction to logarithms",
+     "group": "Unit 8: Logarithms",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-01-18-1",
+     "text": "The constant e and the natural logarithm",
+     "group": "Unit 8: Logarithms",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-01-18-2",
+     "text": "Properties of logarithms",
+     "group": "Unit 8: Logarithms",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-01-18-3",
+     "text": "Quiz 1",
+     "group": "Unit 8: Logarithms",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 21,
+   "dateRange": "January 25 - 29",
+   "start": "2027-01-25",
+   "end": "2027-01-29",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2027-01-25-0",
+     "text": "The change of base formula for logarithms",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-01-25-1",
+     "text": "Solving exponential equations with logarithms",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-01-25-2",
+     "text": "Solving exponential models",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-01-25-3",
+     "text": "Quiz 2",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 22,
+   "dateRange": "February 1 - 5",
+   "start": "2027-02-01",
+   "end": "2027-02-05",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2027-02-01-0",
+     "text": "Complete KA Unit 8 Certification test by 2/5",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 23,
+   "dateRange": "February 8 - 12",
+   "start": "2027-02-08",
+   "end": "2027-02-12",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Friday · Teacher Inservice",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2027-02-08-0",
+     "text": "Shifting functions",
+     "group": "Unit 9: Transformations of functions",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-02-08-1",
+     "text": "Reflecting functions",
+     "group": "Unit 9: Transformations of functions",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-02-08-2",
+     "text": "Symmetry of functions",
+     "group": "Unit 9: Transformations of functions",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-02-08-3",
+     "text": "Quiz 1",
+     "group": "Unit 9: Transformations of functions",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 24,
+   "dateRange": "February 15 - 19",
+   "start": "2027-02-15",
+   "end": "2027-02-19",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · Presidents Day",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2027-02-15-0",
+     "text": "Scaling functions",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-02-15-1",
+     "text": "Putting it all together",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-02-15-2",
+     "text": "Quiz 2",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 25,
+   "dateRange": "February 22 - 26",
+   "start": "2027-02-22",
+   "end": "2027-02-26",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2027-02-22-0",
+     "text": "Graphs of square and cube root functions",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-02-22-1",
+     "text": "Graphs of exponential functions",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-02-22-2",
+     "text": "Graphs of logarithmic functions",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-02-22-3",
+     "text": "Quiz 3",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-02-22-4",
+     "text": "Complete KA Unit 9 Certification test by 2/26",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 26,
+   "dateRange": "March 1 - 5",
+   "start": "2027-03-01",
+   "end": "2027-03-05",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2027-03-01-0",
+     "text": "FLEX TIME (CATCH UP OR GET AHEAD)",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "March 8 - 12",
+   "start": "2027-03-08",
+   "end": "2027-03-12",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Spring Break"
+  },
+  {
+   "weekNumber": 27,
+   "dateRange": "March 15 - 19",
+   "start": "2027-03-15",
+   "end": "2027-03-19",
+   "isBreak": false,
+   "unit": null,
+   "notes": "Students return Tuesday · (Mon. Teacher In-Service)",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2027-03-15-0",
+     "text": "Rational equations",
+     "group": "Unit 10: Equations",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-03-15-1",
+     "text": "Square-root equations",
+     "group": "Unit 10: Equations",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-03-15-2",
+     "text": "Extraneous solutions",
+     "group": "Unit 10: Equations",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-03-15-3",
+     "text": "Cube-root equations",
+     "group": "Unit 10: Equations",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-03-15-4",
+     "text": "Quiz 1",
+     "group": "Unit 10: Equations",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 28,
+   "dateRange": "March 22 - 26",
+   "start": "2027-03-22",
+   "end": "2027-03-26",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing HS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2027-03-22-0",
+     "text": "Quadratic systems",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-03-22-1",
+     "text": "Solving equations by graphing",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-03-22-2",
+     "text": "Quiz 2",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-03-22-3",
+     "text": "Complete KA Unit 10 Certification test by 3/26",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 29,
+   "dateRange": "March 29 - April 2",
+   "start": "2027-03-29",
+   "end": "2027-04-02",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing HS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2027-03-29-0",
+     "text": "State Testing Week 1,",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 30,
+   "dateRange": "April 5 - 9",
+   "start": "2027-04-05",
+   "end": "2027-04-09",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2027-04-05-0",
+     "text": "Flex Time (Catch Up)",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 31,
+   "dateRange": "April 12 - 16",
+   "start": "2027-04-12",
+   "end": "2027-04-16",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing MS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2027-04-12-0",
+     "text": "State Testing Make Ups",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 32,
+   "dateRange": "April 19 - 23",
+   "start": "2027-04-19",
+   "end": "2027-04-23",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing MS · No school Monday · (Teacher In-Service)",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2027-04-19-0",
+     "text": "Unit circle introduction",
+     "group": "Unit 11: Trigonometry",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-04-19-1",
+     "text": "Radians",
+     "group": "Unit 11: Trigonometry",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-04-19-2",
+     "text": "The Pythagorean identity",
+     "group": "Unit 11: Trigonometry",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-04-19-3",
+     "text": "Trigonometric values of special angles",
+     "group": "Unit 11: Trigonometry",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-04-19-4",
+     "text": "Quiz 1",
+     "group": "Unit 11: Trigonometry",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-04-19-5",
+     "text": "Complete Application Project #2 presentation",
+     "group": "Unit 11: Trigonometry",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 33,
+   "dateRange": "April 26 - 30",
+   "start": "2027-04-26",
+   "end": "2027-04-30",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing MS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2027-04-26-0",
+     "text": "Graphs of sin(x), cos(x), and tan(x)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-04-26-1",
+     "text": "Amplitude, midline and period",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-04-26-2",
+     "text": "Transforming sinusoidal graphs",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-04-26-3",
+     "text": "Quiz 2",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-04-26-4",
+     "text": "Graphing sinusoidal functions",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-04-26-5",
+     "text": "Sinusoidal models",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-04-26-6",
+     "text": "Quiz 3",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-04-26-7",
+     "text": "Complete KA Unit 11 Certification test by 4/30",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 34,
+   "dateRange": "May 3 - 7",
+   "start": "2027-05-03",
+   "end": "2027-05-07",
+   "isBreak": false,
+   "unit": null,
+   "notes": "Last day for seniors Fri.",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2027-05-03-0",
+     "text": "5/9 Last day for Seniors at ASUPD",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-05-03-1",
+     "text": "Modeling with function combination",
+     "group": "Unit 12: Modeling",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-05-03-2",
+     "text": "Interpreting features of functions",
+     "group": "Unit 12: Modeling",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-05-03-3",
+     "text": "Manipulating formulas",
+     "group": "Unit 12: Modeling",
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-05-03-4",
+     "text": "Quiz 1",
+     "group": "Unit 12: Modeling",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 35,
+   "dateRange": "May 10 - 14",
+   "start": "2027-05-10",
+   "end": "2027-05-14",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NWEA testing in all live MS, HS Math, & Seminar sessons",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2027-05-10-0",
+     "text": "Modeling with two variables",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-05-10-1",
+     "text": "Modeling with multiple variables",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-05-10-2",
+     "text": "Quiz 2",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-05-10-3",
+     "text": "Complete KA Unit 12 Certification test by 5/14",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 36,
+   "dateRange": "May 17 - 21",
+   "start": "2027-05-17",
+   "end": "2027-05-21",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NO TUTORIALS · No School Friday",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "algebra-2-2027-05-17-0",
+     "text": "No KWS live sessions",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "algebra-2-2027-05-17-1",
+     "text": "Optional Office Hours",
+     "group": null,
+     "optional": true
+    },
+    {
+     "id": "algebra-2-2027-05-17-2",
+     "text": "Digital last day for students 5/22",
+     "group": null,
+     "optional": false
+    }
+   ]
+  }
+ ]
+}

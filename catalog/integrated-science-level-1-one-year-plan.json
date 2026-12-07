@@ -1,0 +1,535 @@
+{
+ "id": "integrated-science-level-1-one-year-plan",
+ "name": "Integrated Science Level 1",
+ "variant": "One-year plan",
+ "subject": "Science",
+ "description": "A shorter Level 1 plan that runs August to December.",
+ "relatedTo": "integrated-science-level-1",
+ "relation": "subset",
+ "version": 1,
+ "sourceTab": "Science Level 1 One Year Plan P",
+ "weeks": [
+  {
+   "weekNumber": 1,
+   "dateRange": "August 17 - 21",
+   "start": "2026-08-17",
+   "end": "2026-08-21",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-08-17-0",
+     "text": "6.1 Earthquakes",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-08-17-1",
+     "text": "6.2 Tsunami",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-08-17-2",
+     "text": "6.3 Earthquake Damage",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 2,
+   "dateRange": "August 24 - 28",
+   "start": "2026-08-24",
+   "end": "2026-08-28",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-08-24-0",
+     "text": "6.4 Volcanoes",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-08-24-1",
+     "text": "6.5 Volcanoes at Plate Boundaries",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 3,
+   "dateRange": "August 31 - September 4",
+   "start": "2026-08-31",
+   "end": "2026-09-04",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NWEA testing in all live MS, HS Math, & Seminar sessions",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-08-31-0",
+     "text": "6.6 Thunderstorms",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-08-31-1",
+     "text": "6.7 Tornadoes",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 4,
+   "dateRange": "September 7 - 11",
+   "start": "2026-09-07",
+   "end": "2026-09-11",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · Labor Day",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-09-07-0",
+     "text": "6.8 Hurricanes",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-09-07-1",
+     "text": "6.9 Blizzards",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-09-07-2",
+     "text": "6.10 Heat Waves and Droughts",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 5,
+   "dateRange": "September 14 - 18",
+   "start": "2026-09-14",
+   "end": "2026-09-18",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-09-14-0",
+     "text": "7.1 Characteristics of Life",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-09-14-1",
+     "text": "7.2 Organization of Living Things",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-09-14-2",
+     "text": "7.3 Cell Theory",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 6,
+   "dateRange": "September 21 - 25",
+   "start": "2026-09-21",
+   "end": "2026-09-25",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-09-21-0",
+     "text": "7.4 Prokaryotic and Eukaryotic Cells",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-09-21-1",
+     "text": "7.5 Cell Membrane",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-09-21-2",
+     "text": "7.6 Nucleus",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 7,
+   "dateRange": "September 28 - October 2",
+   "start": "2026-09-28",
+   "end": "2026-10-02",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-09-28-0",
+     "text": "LAB: Cell Size Lab",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 8,
+   "dateRange": "October 5 - 9",
+   "start": "2026-10-05",
+   "end": "2026-10-09",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-10-05-0",
+     "text": "7.7 Organelles",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-10-05-1",
+     "text": "7.8 Plant Cell Structure",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "October 12 - 16",
+   "start": "2026-10-12",
+   "end": "2026-10-16",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Fall Break"
+  },
+  {
+   "weekNumber": 9,
+   "dateRange": "October 19 - 23",
+   "start": "2026-10-19",
+   "end": "2026-10-23",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · Teacher In-Service",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-10-19-0",
+     "text": "TEST: Khan Academy Cells and organisms",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-10-19-1",
+     "text": "8.1 Element",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-10-19-2",
+     "text": "8.2 Compound",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 10,
+   "dateRange": "October 26 - 30",
+   "start": "2026-10-26",
+   "end": "2026-10-30",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-10-26-0",
+     "text": "8.3 Mixture",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-10-26-1",
+     "text": "8.4 Physical Change",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-10-26-2",
+     "text": "8.5 Chemical Change",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 11,
+   "dateRange": "November 2 - 6",
+   "start": "2026-11-02",
+   "end": "2026-11-06",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-11-02-0",
+     "text": "8.5 Chemical Change",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-11-02-1",
+     "text": "8.6 Conservation of Mass",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-11-02-2",
+     "text": "8.7 Atom",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 12,
+   "dateRange": "November 9 - 13",
+   "start": "2026-11-09",
+   "end": "2026-11-13",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Wednesday · Veterans Day",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-11-09-0",
+     "text": "8.8 Nucleus of the Atom",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-11-09-1",
+     "text": "8.9 Proton",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-11-09-2",
+     "text": "8.10 Neutron",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-11-09-3",
+     "text": "8.11 Electron",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 13,
+   "dateRange": "November 16 - 20",
+   "start": "2026-11-16",
+   "end": "2026-11-20",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-11-16-0",
+     "text": "8.12 Chemical Bond",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-11-16-1",
+     "text": "8.13 Chemistry of Compounds",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-11-16-2",
+     "text": "8.14 Chemical Formula",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 14,
+   "dateRange": "November 23 - 27",
+   "start": "2026-11-23",
+   "end": "2026-11-27",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NO TUTORIALS · No school Wednesday–Friday",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-11-23-0",
+     "text": "8.15 Chemical Reaction",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-11-23-1",
+     "text": "8.16 Reactants and Products",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-11-23-2",
+     "text": "8.17 Reversible and Irreversible Reactions",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-11-23-3",
+     "text": "8.18 Signs of Chemical Reactions",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 15,
+   "dateRange": "November 30 - December 4",
+   "start": "2026-11-30",
+   "end": "2026-12-04",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-11-30-0",
+     "text": "LAB: Chemical Reaction Lab",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 16,
+   "dateRange": "December 7 - 11",
+   "start": "2026-12-07",
+   "end": "2026-12-11",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-12-07-0",
+     "text": "9.1 Cellular Respiration",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-12-07-1",
+     "text": "9.2 Cellular Respiration Process",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-12-07-2",
+     "text": "9.3 Fermentation",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-12-07-3",
+     "text": "9.4 Cell Division",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 17,
+   "dateRange": "December 14 - 18",
+   "start": "2026-12-14",
+   "end": "2026-12-18",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-12-14-0",
+     "text": "9.5 Cell Cycle",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-12-14-1",
+     "text": "9.6 Reproduction",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-1-one-year-plan-2026-12-14-2",
+     "text": "TEST: Khan Academy Matter and energy in organisms",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "December 21 - 25",
+   "start": "2026-12-21",
+   "end": "2026-12-25",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Winter Break"
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "December 28 - January 1",
+   "start": "2026-12-28",
+   "end": "2027-01-01",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Winter Break"
+  }
+ ]
+}

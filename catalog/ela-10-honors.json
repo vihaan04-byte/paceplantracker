@@ -1,0 +1,1411 @@
+{
+ "id": "ela-10-honors",
+ "name": "ELA 10 Honors",
+ "variant": null,
+ "subject": "English",
+ "description": null,
+ "relatedTo": null,
+ "relation": null,
+ "version": 1,
+ "sourceTab": "ELA 10",
+ "weeks": [
+  {
+   "weekNumber": 1,
+   "dateRange": "August 17 - 21",
+   "start": "2026-08-17",
+   "end": "2026-08-21",
+   "isBreak": false,
+   "unit": "Module 0: Course Introduction",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2026-08-17-0",
+     "text": "ELA Reading Organizer",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-08-17-1",
+     "text": "Khan Academy: Grammar Unit 8",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-08-17-2",
+     "text": "Academic Integrity Knowledge Check",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-08-17-3",
+     "text": "Academic Integrity Acknowledgement",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 2,
+   "dateRange": "August 24 - 28",
+   "start": "2026-08-24",
+   "end": "2026-08-28",
+   "isBreak": false,
+   "unit": "Module 1: Poetry and Literature",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2026-08-24-0",
+     "text": "Khan Academy Unit 1",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-08-24-1",
+     "text": "Review Lit: Craft and Structure Organizer & watch Example",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-08-24-2",
+     "text": "Choose, check out / purchase your book, and begin reading!",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-08-24-3",
+     "text": "-The Power of Poetry",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-08-24-4",
+     "text": "-Review lessons/reading: Word Choice",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-08-24-5",
+     "text": "Begin collecting words for your Vocabulary Challenge #1",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 3,
+   "dateRange": "August 31 - September 4",
+   "start": "2026-08-31",
+   "end": "2026-09-04",
+   "isBreak": false,
+   "unit": "Module 1: Poetry and Literature",
+   "notes": "NWEA testing in all live MS, HS Math, & Seminar sessions",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2026-08-31-0",
+     "text": "Continue reading and annotating your book",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-08-31-1",
+     "text": "-Writing an Ode & Conference",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-08-31-2",
+     "text": "Poetry Writing Conference",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-08-31-3",
+     "text": "Poetry Prompt #1: Free Verse",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-08-31-4",
+     "text": "Poetry Prompt #2: Ballad",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-08-31-5",
+     "text": "Poetry Prompt  #3: Sestina",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-08-31-6",
+     "text": "Continue collecting words for your Vocabulary Challenge #1",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 4,
+   "dateRange": "September 7 - 11",
+   "start": "2026-09-07",
+   "end": "2026-09-11",
+   "isBreak": false,
+   "unit": "Module 1: Poetry and Literature",
+   "notes": "No School Monday · Labor Day",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2026-09-07-0",
+     "text": "Finish reading your book",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-09-07-1",
+     "text": "Fill out and submit your Lit: Craft and Structure graphic organizer",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-09-07-2",
+     "text": "Final Poetry Portfolio",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-09-07-3",
+     "text": "Record and submit your book talk",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-09-07-4",
+     "text": "Submit Vocabulary Challenge #1",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 5,
+   "dateRange": "September 14 - 18",
+   "start": "2026-09-14",
+   "end": "2026-09-18",
+   "isBreak": false,
+   "unit": "Module 2: Rhetorical Analysis and Reading Informational Texts",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2026-09-14-0",
+     "text": "Khan Academy: Unit 2",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-09-14-1",
+     "text": "Review Nonfiction: Key Ideas and Details organizer and watch example",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-09-14-2",
+     "text": "Choose, check out / purchase your book, and begin reading!",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-09-14-3",
+     "text": "Review lessons/readings: What is rhetoric?, What is a rhetorical analysis?, and rhetorical analysis prompt, The rheotrical situation: SPACECAT, The rhetorical triangle, Rhetorical appeals, Audience, and Example of a Rhetorical Analysis.",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-09-14-4",
+     "text": "Begin collecting words for your Vocabulary Challenge #2",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 6,
+   "dateRange": "September 21 - 25",
+   "start": "2026-09-21",
+   "end": "2026-09-25",
+   "isBreak": false,
+   "unit": "Module 2: Rhetorical Analysis and Reading Informational Texts",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2026-09-21-0",
+     "text": "Continue reading and annotating your book",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-09-21-1",
+     "text": "Continue collecting words for your Vocabulary Challenge #2",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-09-21-2",
+     "text": "Writing Warm Up: Identifying SPACE",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-09-21-3",
+     "text": "-Do First: Rhetorical Essay Topic",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 7,
+   "dateRange": "September 28 - October 2",
+   "start": "2026-09-28",
+   "end": "2026-10-02",
+   "isBreak": false,
+   "unit": "Module 2: Rhetorical Analysis and Reading Informational Texts",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2026-09-28-0",
+     "text": "Continue reading and annotating your book",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-09-28-1",
+     "text": "Continue collecting words for your Vocabulary Challenge #2",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-09-28-2",
+     "text": "-Rhetorical Analysis Draft #1",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-09-28-3",
+     "text": "-Review Feedback on Draft #1 and Revise",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-09-28-4",
+     "text": "Rhetorical Analysis Draft #2",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 8,
+   "dateRange": "October 5 - 9",
+   "start": "2026-10-05",
+   "end": "2026-10-09",
+   "isBreak": false,
+   "unit": "Module 2: Rhetorical Analysis and Reading Informational Texts",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2026-10-05-0",
+     "text": "Finish reading and annotating your book",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-10-05-1",
+     "text": "Submit your reading organizer",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-10-05-2",
+     "text": "Rhetorical Analysis Writing Conference AFTER you have reviewed feedback on Draft #2",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-10-05-3",
+     "text": "Continue collecting words for your Vocabulary Challenge #2",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-10-05-4",
+     "text": "Optional peer review",
+     "group": null,
+     "optional": true
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "October 12 - 16",
+   "start": "2026-10-12",
+   "end": "2026-10-16",
+   "isBreak": true,
+   "unit": "Module 2: Rhetorical Analysis and Reading Informational Texts",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Fall Break"
+  },
+  {
+   "weekNumber": 9,
+   "dateRange": "October 19 - 23",
+   "start": "2026-10-19",
+   "end": "2026-10-23",
+   "isBreak": false,
+   "unit": "Module 2: Rhetorical Analysis and Reading Informational Texts",
+   "notes": "No School Monday · Teacher Inservice",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2026-10-19-0",
+     "text": "Record and submit your book talk (using feedback from your organizer)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-10-19-1",
+     "text": "Revise and Submit Rhetorical Analysis Draft #3 using feedback",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-10-19-2",
+     "text": "Submit Vocabulary Challenge #2",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 10,
+   "dateRange": "October 26 - 30",
+   "start": "2026-10-26",
+   "end": "2026-10-30",
+   "isBreak": false,
+   "unit": "Module 3: Short Story and Reading Literature",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2026-10-26-0",
+     "text": "Khan Academy Unit 3",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-10-26-1",
+     "text": "Review Literature: Key Ideas and Details #1 organizer",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-10-26-2",
+     "text": "Choose, check out / purchase your book, and begin reading!",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-10-26-3",
+     "text": "Review lessons/reading: Short Story Writing, Writing dialogue, point of view, sense of place, \"50 Square Feet Within\", \"A Temporary Matter\". Graphic Novels and Stories. and Short Story Prompt",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-10-26-4",
+     "text": "Writing Warm-up",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-10-26-5",
+     "text": "Begin collecting words for your Vocabulary Challenge #3",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 11,
+   "dateRange": "November 2 - 6",
+   "start": "2026-11-02",
+   "end": "2026-11-06",
+   "isBreak": false,
+   "unit": "Module 3: Short Story and Reading Literature",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2026-11-02-0",
+     "text": "Continue reading and annotating your book",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-11-02-1",
+     "text": "Continue collecting words for your Vocabulary Challenge #3",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-11-02-2",
+     "text": "Short Story Draft #1",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-11-02-3",
+     "text": "Optional - Peer Review",
+     "group": null,
+     "optional": true
+    }
+   ]
+  },
+  {
+   "weekNumber": 12,
+   "dateRange": "November 9 - 13",
+   "start": "2026-11-09",
+   "end": "2026-11-13",
+   "isBreak": false,
+   "unit": "Module 3: Short Story and Reading Literature",
+   "notes": "No School Wednesday · Veterans Day",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2026-11-09-0",
+     "text": "Finish reading and annotating your book",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-11-09-1",
+     "text": "Submit your graphic organizer",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-11-09-2",
+     "text": "Continue collecting words for your Vocabulary Challenge #3",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-11-09-3",
+     "text": "Use revision resources to revise and submit Short Story Draft #2",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 13,
+   "dateRange": "November 16 - 20",
+   "start": "2026-11-16",
+   "end": "2026-11-20",
+   "isBreak": false,
+   "unit": "Module 3: Short Story and Reading Literature",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2026-11-16-0",
+     "text": "Record your book talk (using feedback from your organizer)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-11-16-1",
+     "text": "-Writing Conference",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-11-16-2",
+     "text": "Submit Vocabulary Challenge #3",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-11-16-3",
+     "text": "Short Story reflection and Self-Assessment",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-11-16-4",
+     "text": "Revise and Submit Short Story Draft #3",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 14,
+   "dateRange": "November 23 - 27",
+   "start": "2026-11-23",
+   "end": "2026-11-27",
+   "isBreak": false,
+   "unit": "Module 3: Short Story and Reading Literature",
+   "notes": "NO TUTORIALS · No school Wed.- Fri.",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2026-11-23-0",
+     "text": "US THANKSGIVING",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 15,
+   "dateRange": "November 30 - December 4",
+   "start": "2026-11-30",
+   "end": "2026-12-04",
+   "isBreak": false,
+   "unit": "Module 4: Literary Analysis",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2026-11-30-0",
+     "text": "Review Literature: Key Ideas and Details #2 Organizer and Literature Integration of Knowledge #1 Organizer (TWO BOOKS this Module)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-11-30-1",
+     "text": "Choose, check out/ purchase, and begin reading your books.",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-11-30-2",
+     "text": "Begin collecting words for your Vocabulary Challenge #4",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-11-30-3",
+     "text": "Review lessons/reading:  Rhetorical Devices and Informational Text Organization, Forest of Rhetoric, Literary Analysis, Writing a Thesis Statement, Developing Commentary, Analytical Verbs, Nouns to Focus, Literary Analysis Graphic Organizer, Literary Analysis Character Sample Essay, Literary Analysis Theme Sample Essay,",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-11-30-4",
+     "text": "Carefully review the literary analysis prompt and begin drafting your literary analysis",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 16,
+   "dateRange": "December 7 - 11",
+   "start": "2026-12-07",
+   "end": "2026-12-11",
+   "isBreak": false,
+   "unit": "Module 4: Literary Analysis",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2026-12-07-0",
+     "text": "Continue reading and annotating your book",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-12-07-1",
+     "text": "Continue collecting words for your Vocabulary Challenge #4",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-12-07-2",
+     "text": "Submit literary analysis draft #1",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-12-07-3",
+     "text": "Optional - Peer review",
+     "group": null,
+     "optional": true
+    },
+    {
+     "id": "ela-10-honors-2026-12-07-4",
+     "text": "Review feedback from Lit analysis draft #1",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 17,
+   "dateRange": "December 14 - 18",
+   "start": "2026-12-14",
+   "end": "2026-12-18",
+   "isBreak": false,
+   "unit": "Module 4: Literary Analysis",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2026-12-14-0",
+     "text": "Finish reading and annotating your book",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-12-14-1",
+     "text": "Submit your reading organizer",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-12-14-2",
+     "text": "Continue collecting words for your Vocabulary Challenge #4",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-12-14-3",
+     "text": "Revise and submit literary analysis draft #2",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-12-14-4",
+     "text": "-Submit book talk using feedback from graphic organizer",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-12-14-5",
+     "text": "-Begin reading and filling out the graphic organizer for Literature Integration of Knowledge #1",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2026-12-14-6",
+     "text": "Writing Conference",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "December 21 - 25",
+   "start": "2026-12-21",
+   "end": "2026-12-25",
+   "isBreak": true,
+   "unit": "Module 4: Literary Analysis",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Winter Break"
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "December 28 - January 1",
+   "start": "2026-12-28",
+   "end": "2027-01-01",
+   "isBreak": true,
+   "unit": "Module 4: Literary Analysis",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Winter Break"
+  },
+  {
+   "weekNumber": 18,
+   "dateRange": "January 4 - 8",
+   "start": "2027-01-04",
+   "end": "2027-01-08",
+   "isBreak": false,
+   "unit": "Module 4: Literary Analysis",
+   "notes": "Students return Tuesday · (Mon. Teacher Inservice)",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2027-01-04-0",
+     "text": "-Continue reading book choice for Literature Integration of Knowledge #1 and filling out graphic organizer",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-01-04-1",
+     "text": "Literary Analysis Reflection and Self-Assessment",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 19,
+   "dateRange": "January 11 - 15",
+   "start": "2027-01-11",
+   "end": "2027-01-15",
+   "isBreak": false,
+   "unit": "Module 4: Literary Analysis",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2027-01-11-0",
+     "text": "Reading Literature Discussion",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-01-11-1",
+     "text": "Revise and submit Literary Analysis Draft #3",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-01-11-2",
+     "text": "Continue reading and annotating your book",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-01-11-3",
+     "text": "Continue collecting words for your Vocabulary Challenge #4",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-01-11-4",
+     "text": "-Submit graphic organizer Literature Integration and Knowledge #1",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 20,
+   "dateRange": "January 18 - 22",
+   "start": "2027-01-18",
+   "end": "2027-01-22",
+   "isBreak": false,
+   "unit": "Module 4: Literary Analysis",
+   "notes": "No School Monday · MLK Day · NWEA Testing NWEA testing in all live MS, HS Math, & Seminar sessions",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2027-01-18-0",
+     "text": "Submit book talk Literature Integration of Knowledge #1 using feedback from graphic organizer",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-01-18-1",
+     "text": "-Sumbit Vocabulary Challenge #4",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 21,
+   "dateRange": "January 25 - 29",
+   "start": "2027-01-25",
+   "end": "2027-01-29",
+   "isBreak": false,
+   "unit": "Module 5: Informational Writing and Reading Nonfiction",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2027-01-25-0",
+     "text": "Review Nonfiction Key Ideas and Details #2 and Nonfiction: Integration of Knowledge and Ideas #1 organizers (There are TWO BOOKS in this Module)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-01-25-1",
+     "text": "Choose, check out / purchase your books, and begin reading!",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-01-25-2",
+     "text": "Begin collecting words for your Vocabulary Challenge #5",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-01-25-3",
+     "text": "Review lessons/reading: Informational & Expository Writing, Review writing, Review practice, Review Prompt",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-01-25-4",
+     "text": "Review Discussion",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-01-25-5",
+     "text": "-Writing Review Practice Assignment",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 22,
+   "dateRange": "February 1 - 5",
+   "start": "2027-02-01",
+   "end": "2027-02-05",
+   "isBreak": false,
+   "unit": "Module 5: Informational Writing and Reading Nonfiction",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2027-02-01-0",
+     "text": "Finish reading and annotating your book",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-02-01-1",
+     "text": "Submit your completed reading organizer Nonfiction Key Ideas and Details #2",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-02-01-2",
+     "text": "Continue collecting words for your Vocabulary Challenge #5",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-02-01-3",
+     "text": "Revise and submit your Review Draft #1",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-02-01-4",
+     "text": "Optional Peer Review",
+     "group": null,
+     "optional": true
+    }
+   ]
+  },
+  {
+   "weekNumber": 23,
+   "dateRange": "February 8 - 12",
+   "start": "2027-02-08",
+   "end": "2027-02-12",
+   "isBreak": false,
+   "unit": "Module 5: Informational Writing and Reading Nonfiction",
+   "notes": "No School Friday · Teacher Inservice",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2027-02-08-0",
+     "text": "Record your book talk Nonfiction Key Ideas and Details #2(using feedback from your organizer)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-02-08-1",
+     "text": "Continue collecting words for your Vocabulary Challenge #5",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-02-08-2",
+     "text": "Submit Review Draft #2",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 24,
+   "dateRange": "February 15 - 19",
+   "start": "2027-02-15",
+   "end": "2027-02-19",
+   "isBreak": false,
+   "unit": "Module 5: Informational Writing and Reading Nonfiction",
+   "notes": "No School Monday · Presidents Day",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2027-02-15-0",
+     "text": "Submit Informational/Expository Draft #1",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-02-15-1",
+     "text": "-Optional Peer Review",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-02-15-2",
+     "text": "Informational Writing Reflection",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-02-15-3",
+     "text": "Continue reading and filling out graphic organizer for Nonfiction: Integration of Knowledge and Ideas #1",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-02-15-4",
+     "text": "Continue collecting words for your Vocabulary Challenge #5",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-02-15-5",
+     "text": "-Submit graphic organizer for Nonfiction: Integration of Knowledge and Ideas #1",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 25,
+   "dateRange": "February 22 - 26",
+   "start": "2027-02-22",
+   "end": "2027-02-26",
+   "isBreak": false,
+   "unit": "Module 5: Informational Writing and Reading Nonfiction",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2027-02-22-0",
+     "text": "Submit Informational/Expository Draft #2 using feedback from Draft #1 to revise",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-02-22-1",
+     "text": "-Submit Annotated Expository Essay",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-02-22-2",
+     "text": "Continue collecting words for your Vocabulary Challenge #5",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-02-22-3",
+     "text": "Submit book talk Nonfiction: Integration of Knowledge and Ideas #1",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 26,
+   "dateRange": "March 1 - 5",
+   "start": "2027-03-01",
+   "end": "2027-03-05",
+   "isBreak": false,
+   "unit": "Module 6: Writing with Research and Reading Literature",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2027-03-01-0",
+     "text": "-Khan Academy Unit Four",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-03-01-1",
+     "text": "Review Organizer for Nonfiction Integration of Knowledge #2 Choose, check out / purchase, and begin reading your book!",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-03-01-2",
+     "text": "Review lessons/reading: Writing with Research, Research Essay Prompts, Student Writer Examples, Developing a Research question",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-03-01-3",
+     "text": "Continue collecting words for your Vocabulary Challenge #5",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-03-01-4",
+     "text": "Post your research question",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "March 8 - 12",
+   "start": "2027-03-08",
+   "end": "2027-03-12",
+   "isBreak": true,
+   "unit": "Module 6: Writing with Research and Reading Literature",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Spring Break"
+  },
+  {
+   "weekNumber": 27,
+   "dateRange": "March 15 - 19",
+   "start": "2027-03-15",
+   "end": "2027-03-19",
+   "isBreak": false,
+   "unit": "Module 6: Writing with Research and Reading Literature",
+   "notes": "Students return Tuesday · (Mon. Teacher In-Service)",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2027-03-15-0",
+     "text": "Review lessons: MLA Ciation Generator, Formatting your Papers, Research Tools and Databases, Evaluating Souces, Evaluating Sources Tutorial, Generating Keywords, Conducting Field Work",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-03-15-1",
+     "text": "-Research Proposal",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-03-15-2",
+     "text": "Reasearch Log #1",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-03-15-3",
+     "text": "-Research Log #2",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-03-15-4",
+     "text": "Continue collecting words for your Vocabulary Challenge #5",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 28,
+   "dateRange": "March 22 - 26",
+   "start": "2027-03-22",
+   "end": "2027-03-26",
+   "isBreak": false,
+   "unit": "Module 6: Writing with Research and Reading Literature",
+   "notes": "State Testing HS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2027-03-22-0",
+     "text": "Submit book reading graph organizer",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-03-22-1",
+     "text": "Submit research essay draft #1",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 29,
+   "dateRange": "March 29 - April 2",
+   "start": "2027-03-29",
+   "end": "2027-04-02",
+   "isBreak": false,
+   "unit": "Module 6: Writing with Research and Reading Literature",
+   "notes": "State Testing HS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2027-03-29-0",
+     "text": "Submit research essay draft #2 using feedback from draft #1",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-03-29-1",
+     "text": "Optional Peer Review",
+     "group": null,
+     "optional": true
+    },
+    {
+     "id": "ela-10-honors-2027-03-29-2",
+     "text": "Schedule Writing Conference",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-03-29-3",
+     "text": "-Submit Book Talk Nonfiction Integration of Knowledge #2",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-03-29-4",
+     "text": "Research essay reflection and self-assessment",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 30,
+   "dateRange": "April 5 - 9",
+   "start": "2027-04-05",
+   "end": "2027-04-09",
+   "isBreak": false,
+   "unit": "Module 6: Writing with Research and Reading Literature",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2027-04-05-0",
+     "text": "-Submit Vocabulary Challenge #5",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-04-05-1",
+     "text": "-Submit Research Essay Draft #3",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-04-05-2",
+     "text": "-Reading Informational Text Discussion",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 31,
+   "dateRange": "April 12 - 16",
+   "start": "2027-04-12",
+   "end": "2027-04-16",
+   "isBreak": false,
+   "unit": "Module 7: Personal Narrative and Reading Nonfiction",
+   "notes": "State Testing MS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2027-04-12-0",
+     "text": "-Khan Academy Unit 5",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-04-12-1",
+     "text": "Review graphic organizer Nonfiction Key Ideas and Details #3 and begin readin your book selection",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-04-12-2",
+     "text": "-Submit Writing Warm Up #1",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 32,
+   "dateRange": "April 19 - 23",
+   "start": "2027-04-19",
+   "end": "2027-04-23",
+   "isBreak": false,
+   "unit": "Module 7: Personal Narrative and Reading Nonfiction",
+   "notes": "State Testing MS · No school Monday · (Teacher In-Service)",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2027-04-19-0",
+     "text": "Submit Personal Narrative Draft #1",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-04-19-1",
+     "text": "-Continue reading",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-04-19-2",
+     "text": "-Submit graphic organizer for Nonfiction Key Ideas and Details #3",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-04-19-3",
+     "text": "-Submit Personal Narrative Draft #2 using feedback from Draft #1 to revise",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 33,
+   "dateRange": "April 26 - 30",
+   "start": "2027-04-26",
+   "end": "2027-04-30",
+   "isBreak": false,
+   "unit": "Module 7: Personal Narrative and Reading Nonfiction",
+   "notes": "State Testing MS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2027-04-26-0",
+     "text": "-Optional Peer Review",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-04-26-1",
+     "text": "-Schedule Writing Conference",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-04-26-2",
+     "text": "-Submit Personal Narrative Reflection and Self-Assessment",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-04-26-3",
+     "text": "-Submit Personal Narrative Draft #3 using feedback from draft #2",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-04-26-4",
+     "text": "-Submit book talk Nonfiction Key Ideas and Details #3",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 34,
+   "dateRange": "May 3 - 7",
+   "start": "2027-05-03",
+   "end": "2027-05-07",
+   "isBreak": false,
+   "unit": "Module 8: Final Book Talk, Vocabulary, and Reflection Module",
+   "notes": "Last day for seniors Fri.",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2027-05-03-0",
+     "text": "Khan Academy Unit 6",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-05-03-1",
+     "text": "-Review Literature Integration of Knowledge and Ideas #2 graphic organizer and read book",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-05-03-2",
+     "text": "-Khan Academy Grammar Unit 9",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 35,
+   "dateRange": "May 10 - 14",
+   "start": "2027-05-10",
+   "end": "2027-05-14",
+   "isBreak": false,
+   "unit": "Module 8: Final Book Talk, Vocabulary, and Reflection Module",
+   "notes": "NWEA testing in all live MS, HS Math, & Seminar sessions",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2027-05-10-0",
+     "text": "-Submit graphic organizer",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-05-10-1",
+     "text": "-Submit Final Vocab Challenge",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 36,
+   "dateRange": "May 17 - 21",
+   "start": "2027-05-17",
+   "end": "2027-05-21",
+   "isBreak": false,
+   "unit": "Module 8: Final Book Talk, Vocabulary, and Reflection Module",
+   "notes": "NO TUTORIALS · No School Friday",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "ela-10-honors-2027-05-17-0",
+     "text": "-Submit Book Talk",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "ela-10-honors-2027-05-17-1",
+     "text": "-Submit Final Letter",
+     "group": null,
+     "optional": false
+    }
+   ]
+  }
+ ]
+}

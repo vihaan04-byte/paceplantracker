@@ -1,0 +1,2317 @@
+{
+ "id": "integrated-math-level-2",
+ "name": "Integrated Math Level 2",
+ "variant": null,
+ "subject": "Math",
+ "description": "Full Integrated Math Level 2.",
+ "relatedTo": null,
+ "relation": null,
+ "version": 1,
+ "sourceTab": "Math L2",
+ "weeks": [
+  {
+   "weekNumber": 1,
+   "dateRange": "August 17 - 21",
+   "start": "2026-08-17",
+   "end": "2026-08-21",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2026-08-17-0",
+     "text": "Factor pairs",
+     "group": "PA Unit 1: Factors & Multiples",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-08-17-1",
+     "text": "Identify factors",
+     "group": "PA Unit 1: Factors & Multiples",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-08-17-2",
+     "text": "Relate factors and multiples",
+     "group": "PA Unit 1: Factors & Multiples",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-08-17-3",
+     "text": "Identify multiples",
+     "group": "PA Unit 1: Factors & Multiples",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-08-17-4",
+     "text": "Identify prime numbers",
+     "group": "PA Unit 1: Factors & Multiples",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-08-17-5",
+     "text": "Identify composite numbers",
+     "group": "PA Unit 1: Factors & Multiples",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-08-17-6",
+     "text": "Prime and composite numbers",
+     "group": "PA Unit 1: Factors & Multiples",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-08-17-7",
+     "text": "Prime factorization",
+     "group": "PA Unit 1: Factors & Multiples",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-08-17-8",
+     "text": "PA Unit 1 Skill Summary",
+     "group": "PA Unit 1: Factors & Multiples",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-08-17-9",
+     "text": "PA Unit 1 Test Recording",
+     "group": "PA Unit 1: Factors & Multiples",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 2,
+   "dateRange": "August 24 - 28",
+   "start": "2026-08-24",
+   "end": "2026-08-28",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2026-08-24-0",
+     "text": "Patterns with numbers",
+     "group": "PA Unit 2: Patterns",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-08-24-1",
+     "text": "Patterns with shapes",
+     "group": "PA Unit 2: Patterns",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-08-24-2",
+     "text": "Evaluate expressions with parentheses",
+     "group": "PA Unit 2: Patterns",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-08-24-3",
+     "text": "Translate expressions with parentheses",
+     "group": "PA Unit 2: Patterns",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-08-24-4",
+     "text": "Create expressions with parentheses",
+     "group": "PA Unit 2: Patterns",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-08-24-5",
+     "text": "Rules that relate 2 variables",
+     "group": "PA Unit 2: Patterns",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-08-24-6",
+     "text": "Tables from rules that relate 2 variables",
+     "group": "PA Unit 2: Patterns",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 3,
+   "dateRange": "August 31 - September 4",
+   "start": "2026-08-31",
+   "end": "2026-09-04",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NWEA testing in all live MS, HS Math, & Seminar sessons",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2026-08-31-0",
+     "text": "Graphs of rules that relate 2 variables",
+     "group": "PA Unit 2: Patterns Begin PA Unit 3: Ratios & Rates",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-08-31-1",
+     "text": "Extend patterns",
+     "group": "PA Unit 2: Patterns Begin PA Unit 3: Ratios & Rates",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-08-31-2",
+     "text": "Relationships between 2 patterns",
+     "group": "PA Unit 2: Patterns Begin PA Unit 3: Ratios & Rates",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-08-31-3",
+     "text": "PA Unit 2 Skill Summary",
+     "group": "PA Unit 2: Patterns Begin PA Unit 3: Ratios & Rates",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-08-31-4",
+     "text": "PA Unit 2 Test Recording",
+     "group": "PA Unit 2: Patterns Begin PA Unit 3: Ratios & Rates",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-08-31-5",
+     "text": "Begin Unit 3",
+     "group": "PA Unit 2: Patterns Begin PA Unit 3: Ratios & Rates",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-08-31-6",
+     "text": "Basic ratios",
+     "group": "PA Unit 2: Patterns Begin PA Unit 3: Ratios & Rates",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-08-31-7",
+     "text": "Ratios with tape diagrams",
+     "group": "PA Unit 2: Patterns Begin PA Unit 3: Ratios & Rates",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-08-31-8",
+     "text": "Equivalent ratios with equal groups",
+     "group": "PA Unit 2: Patterns Begin PA Unit 3: Ratios & Rates",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-08-31-9",
+     "text": "Create double number lines",
+     "group": "PA Unit 2: Patterns Begin PA Unit 3: Ratios & Rates",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 4,
+   "dateRange": "September 7 - 11",
+   "start": "2026-09-07",
+   "end": "2026-09-11",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · Labor Day",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2026-09-07-0",
+     "text": "Ratios with double number lines",
+     "group": "PA Unit 3: Ratios & Rates",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-07-1",
+     "text": "Relate double number lines and ratio tables",
+     "group": "PA Unit 3: Ratios & Rates",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-07-2",
+     "text": "Ratio tables",
+     "group": "PA Unit 3: Ratios & Rates",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-07-3",
+     "text": "Equivalent ratios",
+     "group": "PA Unit 3: Ratios & Rates",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-07-4",
+     "text": "Equivalent ratio word problems",
+     "group": "PA Unit 3: Ratios & Rates",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-07-5",
+     "text": "Equivalent ratios in the real world",
+     "group": "PA Unit 3: Ratios & Rates",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-07-6",
+     "text": "Understand equivalent ratios in the real world",
+     "group": "PA Unit 3: Ratios & Rates",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-07-7",
+     "text": "Ratios on coordinate plane",
+     "group": "PA Unit 3: Ratios & Rates",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 5,
+   "dateRange": "September 14 - 18",
+   "start": "2026-09-14",
+   "end": "2026-09-18",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2026-09-14-0",
+     "text": "Ratios and units of measurement",
+     "group": "PA Unit 3: Ratios & Rates",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-14-1",
+     "text": "Part-part-whole ratios",
+     "group": "PA Unit 3: Ratios & Rates",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-14-2",
+     "text": "Unit rates",
+     "group": "PA Unit 3: Ratios & Rates",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-14-3",
+     "text": "Rate problems",
+     "group": "PA Unit 3: Ratios & Rates",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-14-4",
+     "text": "Comparing rates",
+     "group": "PA Unit 3: Ratios & Rates",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-14-5",
+     "text": "PA Unit 3 Skill Summary",
+     "group": "PA Unit 3: Ratios & Rates",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-14-6",
+     "text": "PA Unit 3 Test Recording",
+     "group": "PA Unit 3: Ratios & Rates",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 6,
+   "dateRange": "September 21 - 25",
+   "start": "2026-09-21",
+   "end": "2026-09-25",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2026-09-21-0",
+     "text": "Intro to percents",
+     "group": "PA Unit 4: Percentages",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-21-1",
+     "text": "Percents from fraction models",
+     "group": "PA Unit 4: Percentages",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-21-2",
+     "text": "Find percents visually",
+     "group": "PA Unit 4: Percentages",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-21-3",
+     "text": "Equivalent representations of percent problems",
+     "group": "PA Unit 4: Percentages",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-21-4",
+     "text": "Benchmark percents",
+     "group": "PA Unit 4: Percentages",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-21-5",
+     "text": "Finding percents",
+     "group": "PA Unit 4: Percentages",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-21-6",
+     "text": "Percent word problems",
+     "group": "PA Unit 4: Percentages",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-21-7",
+     "text": "PA Unit 4 Skill Summary",
+     "group": "PA Unit 4: Percentages",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-21-8",
+     "text": "PA Unit 4 Test Recording",
+     "group": "PA Unit 4: Percentages",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 7,
+   "dateRange": "September 28 - October 2",
+   "start": "2026-09-28",
+   "end": "2026-10-02",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2026-09-28-0",
+     "text": "Meaning of exponents",
+     "group": "PA Unit 5: Exponents Intro & Order of Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-28-1",
+     "text": "Powers of whole numbers",
+     "group": "PA Unit 5: Exponents Intro & Order of Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-28-2",
+     "text": "Powers of fractions & decimals",
+     "group": "PA Unit 5: Exponents Intro & Order of Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-28-3",
+     "text": "Order of operations (no exponents)",
+     "group": "PA Unit 5: Exponents Intro & Order of Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-28-4",
+     "text": "Order of operations",
+     "group": "PA Unit 5: Exponents Intro & Order of Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-28-5",
+     "text": "Order of operations with fractions and exponents",
+     "group": "PA Unit 5: Exponents Intro & Order of Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-28-6",
+     "text": "PA Unit 5 Skill Summary",
+     "group": "PA Unit 5: Exponents Intro & Order of Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-09-28-7",
+     "text": "PA Unit 5 Test Recording",
+     "group": "PA Unit 5: Exponents Intro & Order of Operations",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 8,
+   "dateRange": "October 5 - 9",
+   "start": "2026-10-05",
+   "end": "2026-10-09",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2026-10-05-0",
+     "text": "Parts of algebraic expressions",
+     "group": "PA Unit 6: Variables & Expressions",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-10-05-1",
+     "text": "Evaluating expressions with one variable",
+     "group": "PA Unit 6: Variables & Expressions",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-10-05-2",
+     "text": "Variable expressions with exponents",
+     "group": "PA Unit 6: Variables & Expressions",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-10-05-3",
+     "text": "Evaluating expressions with multiple variables",
+     "group": "PA Unit 6: Variables & Expressions",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-10-05-4",
+     "text": "Evaluating expressions w/ multiple variables: fractions & decimals",
+     "group": "PA Unit 6: Variables & Expressions",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-10-05-5",
+     "text": "Expression value intuition",
+     "group": "PA Unit 6: Variables & Expressions",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-10-05-6",
+     "text": "Evaluating expressions with variables word problems",
+     "group": "PA Unit 6: Variables & Expressions",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-10-05-7",
+     "text": "Writing basic expressions with variables",
+     "group": "PA Unit 6: Variables & Expressions",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "October 12 - 16",
+   "start": "2026-10-12",
+   "end": "2026-10-16",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Fall Break"
+  },
+  {
+   "weekNumber": 9,
+   "dateRange": "October 19 - 23",
+   "start": "2026-10-19",
+   "end": "2026-10-23",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · Teacher In-Service",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2026-10-19-0",
+     "text": "Writing expressions with variables",
+     "group": "PA Unit 6: Variables & Expressions",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-10-19-1",
+     "text": "Writing basic expressions word problems",
+     "group": "PA Unit 6: Variables & Expressions",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-10-19-2",
+     "text": "Distributive property with variables",
+     "group": "PA Unit 6: Variables & Expressions",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-10-19-3",
+     "text": "Create equivalent expressions by factoring",
+     "group": "PA Unit 6: Variables & Expressions",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-10-19-4",
+     "text": "Factor with distributive property (variables)",
+     "group": "PA Unit 6: Variables & Expressions",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-10-19-5",
+     "text": "Combining like terms",
+     "group": "PA Unit 6: Variables & Expressions",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-10-19-6",
+     "text": "Equivalent expressions",
+     "group": "PA Unit 6: Variables & Expressions",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-10-19-7",
+     "text": "PA Unit 6 Skill Summary",
+     "group": "PA Unit 6: Variables & Expressions",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-10-19-8",
+     "text": "PA Unit 6 Test Recording",
+     "group": "PA Unit 6: Variables & Expressions",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 10,
+   "dateRange": "October 26 - 30",
+   "start": "2026-10-26",
+   "end": "2026-10-30",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2026-10-26-0",
+     "text": "Testing solutions to equations",
+     "group": "PA Unit 7: Equations & Inequalities Introduction",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-10-26-1",
+     "text": "Identify equations from visual models (tape diagrams)",
+     "group": "PA Unit 7: Equations & Inequalities Introduction",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-10-26-2",
+     "text": "Identify equations from visual models (hanger diagrams)",
+     "group": "PA Unit 7: Equations & Inequalities Introduction",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-10-26-3",
+     "text": "Solve equations from visual models",
+     "group": "PA Unit 7: Equations & Inequalities Introduction",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-10-26-4",
+     "text": "One-step addition & subtraction equations",
+     "group": "PA Unit 7: Equations & Inequalities Introduction",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-10-26-5",
+     "text": "One-step addition & subtraction equations: fractions & decimals",
+     "group": "PA Unit 7: Equations & Inequalities Introduction",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-10-26-6",
+     "text": "One-step multiplication & division equations",
+     "group": "PA Unit 7: Equations & Inequalities Introduction",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-10-26-7",
+     "text": "One-step multiplication & division equations: fractions & decimals,",
+     "group": "PA Unit 7: Equations & Inequalities Introduction",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-10-26-8",
+     "text": "Find the mistake in one-step equations",
+     "group": "PA Unit 7: Equations & Inequalities Introduction",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-10-26-9",
+     "text": "Translate one-step equations and solve",
+     "group": "PA Unit 7: Equations & Inequalities Introduction",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 11,
+   "dateRange": "November 2 - 6",
+   "start": "2026-11-02",
+   "end": "2026-11-06",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2026-11-02-0",
+     "text": "Model with one-step equations",
+     "group": "PA Unit 7: Equations & Inequalities Introduction",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-02-1",
+     "text": "Model with one-step equations and solve",
+     "group": "PA Unit 7: Equations & Inequalities Introduction",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-02-2",
+     "text": "Testing solutions to inequalities (basic)",
+     "group": "PA Unit 7: Equations & Inequalities Introduction",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-02-3",
+     "text": "Graphing basic inequalities",
+     "group": "PA Unit 7: Equations & Inequalities Introduction",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-02-4",
+     "text": "Inequality from graph",
+     "group": "PA Unit 7: Equations & Inequalities Introduction",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-02-5",
+     "text": "Plotting inequalities",
+     "group": "PA Unit 7: Equations & Inequalities Introduction",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-02-6",
+     "text": "Inequalities word problems",
+     "group": "PA Unit 7: Equations & Inequalities Introduction",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-02-7",
+     "text": "Independent versus dependent variables",
+     "group": "PA Unit 7: Equations & Inequalities Introduction",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-02-8",
+     "text": "Tables from equations with two variables",
+     "group": "PA Unit 7: Equations & Inequalities Introduction",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-02-9",
+     "text": "Match equations to coordinates on a graph",
+     "group": "PA Unit 7: Equations & Inequalities Introduction",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 12,
+   "dateRange": "November 9 - 13",
+   "start": "2026-11-09",
+   "end": "2026-11-13",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Wednesday · Veterans Day",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2026-11-09-0",
+     "text": "Relationships between quantities in equations",
+     "group": "PA Unit 7: Equations & Inequalities Introduction",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-09-1",
+     "text": "Analyze relationships between variables",
+     "group": "PA Unit 7: Equations & Inequalities Introduction",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-09-2",
+     "text": "PA Unit 7 Skill Summary",
+     "group": "PA Unit 7: Equations & Inequalities Introduction",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-09-3",
+     "text": "PA Unit 7 Test Recording",
+     "group": "PA Unit 7: Equations & Inequalities Introduction",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 13,
+   "dateRange": "November 16 - 20",
+   "start": "2026-11-16",
+   "end": "2026-11-20",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2026-11-16-0",
+     "text": "Equivalent expressions with percent problems",
+     "group": "PA Unit 8: Percents & Rational Number Word Problems PA Unit 9: Proportional Relationships",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-16-1",
+     "text": "Percent problems",
+     "group": "PA Unit 8: Percents & Rational Number Word Problems PA Unit 9: Proportional Relationships",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-16-2",
+     "text": "Tax and tip word problems",
+     "group": "PA Unit 8: Percents & Rational Number Word Problems PA Unit 9: Proportional Relationships",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-16-3",
+     "text": "Discount, markup, and commission word problems",
+     "group": "PA Unit 8: Percents & Rational Number Word Problems PA Unit 9: Proportional Relationships",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-16-4",
+     "text": "Rational number word problems,",
+     "group": "PA Unit 8: Percents & Rational Number Word Problems PA Unit 9: Proportional Relationships",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-16-5",
+     "text": "PA Unit 8 Skill Summary",
+     "group": "PA Unit 8: Percents & Rational Number Word Problems PA Unit 9: Proportional Relationships",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-16-6",
+     "text": "PA Unit 8Test Recording",
+     "group": "PA Unit 8: Percents & Rational Number Word Problems PA Unit 9: Proportional Relationships",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-16-7",
+     "text": "Begin Unit 9",
+     "group": "PA Unit 8: Percents & Rational Number Word Problems PA Unit 9: Proportional Relationships",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-16-8",
+     "text": "Rates with fractions",
+     "group": "PA Unit 8: Percents & Rational Number Word Problems PA Unit 9: Proportional Relationships",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-16-9",
+     "text": "Constant of proportionality from graphs",
+     "group": "PA Unit 8: Percents & Rational Number Word Problems PA Unit 9: Proportional Relationships",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-16-10",
+     "text": "Constant of proportionality from equations",
+     "group": "PA Unit 8: Percents & Rational Number Word Problems PA Unit 9: Proportional Relationships",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 14,
+   "dateRange": "November 23 - 27",
+   "start": "2026-11-23",
+   "end": "2026-11-27",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NO TUTORIALS · No school Wed.- Fri.",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2026-11-23-0",
+     "text": "Constant of proportionality from tables",
+     "group": "PA Unit 9: Proportional Relationships",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-23-1",
+     "text": "Constant of proportionality from tables (with equations)",
+     "group": "PA Unit 9: Proportional Relationships",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-23-2",
+     "text": "Compare constants of proportionality",
+     "group": "PA Unit 9: Proportional Relationships",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-23-3",
+     "text": "Interpret constants of proportionality",
+     "group": "PA Unit 9: Proportional Relationships",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-23-4",
+     "text": "Interpret constant of proportionality in graphs",
+     "group": "PA Unit 9: Proportional Relationships",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 15,
+   "dateRange": "November 30 - December 4",
+   "start": "2026-11-30",
+   "end": "2026-12-04",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2026-11-30-0",
+     "text": "Identify proportional relationships",
+     "group": "PA Unit 9: Proportional Relationships",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-30-1",
+     "text": "Proportional relationships",
+     "group": "PA Unit 9: Proportional Relationships",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-30-2",
+     "text": "Identify proportional relationships from graphs",
+     "group": "PA Unit 9: Proportional Relationships",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-30-3",
+     "text": "Interpreting graphs of proportional relationships",
+     "group": "PA Unit 9: Proportional Relationships",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-30-4",
+     "text": "Solving proportions",
+     "group": "PA Unit 9: Proportional Relationships",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-30-5",
+     "text": "Writing proportions",
+     "group": "PA Unit 9: Proportional Relationships",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-30-6",
+     "text": "Proportion word problems",
+     "group": "PA Unit 9: Proportional Relationships",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-30-7",
+     "text": "Writing proportional equations from tables,",
+     "group": "PA Unit 9: Proportional Relationships",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-30-8",
+     "text": "Writing proportional equations",
+     "group": "PA Unit 9: Proportional Relationships",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-30-9",
+     "text": "PA Unit 9 Skill Summary",
+     "group": "PA Unit 9: Proportional Relationships",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-11-30-10",
+     "text": "PA Unit 9 Test Recording",
+     "group": "PA Unit 9: Proportional Relationships",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 16,
+   "dateRange": "December 7 - 11",
+   "start": "2026-12-07",
+   "end": "2026-12-11",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2026-12-07-0",
+     "text": "Combining like terms with negative coefficients",
+     "group": "PA Unit 10: One & Two Step Equations/Inequalities",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-12-07-1",
+     "text": "Combining like terms with negative coefficients & distribution",
+     "group": "PA Unit 10: One & Two Step Equations/Inequalities",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-12-07-2",
+     "text": "Combining like terms with rational coefficients,",
+     "group": "PA Unit 10: One & Two Step Equations/Inequalities",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-12-07-3",
+     "text": "Distributive property with variables (negative numbers)",
+     "group": "PA Unit 10: One & Two Step Equations/Inequalities",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-12-07-4",
+     "text": "Equivalent expressions: negative numbers & distribution",
+     "group": "PA Unit 10: One & Two Step Equations/Inequalities",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-12-07-5",
+     "text": "Interpreting linear expressions",
+     "group": "PA Unit 10: One & Two Step Equations/Inequalities",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-12-07-6",
+     "text": "Writing expressions word problems",
+     "group": "PA Unit 10: One & Two Step Equations/Inequalities",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-12-07-7",
+     "text": "Two-step equations",
+     "group": "PA Unit 10: One & Two Step Equations/Inequalities",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-12-07-8",
+     "text": "Two-step equations with decimals and fractions",
+     "group": "PA Unit 10: One & Two Step Equations/Inequalities",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-12-07-9",
+     "text": "Find the mistake: two-step equations",
+     "group": "PA Unit 10: One & Two Step Equations/Inequalities",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 17,
+   "dateRange": "December 14 - 18",
+   "start": "2026-12-14",
+   "end": "2026-12-18",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2026-12-14-0",
+     "text": "Interpret two-step equation word problems",
+     "group": "PA Unit 10: One & Two Step Equations/Inequalities",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-12-14-1",
+     "text": "Two-step equations word problems",
+     "group": "PA Unit 10: One & Two Step Equations/Inequalities",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-12-14-2",
+     "text": "Testing solutions to inequalities",
+     "group": "PA Unit 10: One & Two Step Equations/Inequalities",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-12-14-3",
+     "text": "One-step inequalities",
+     "group": "PA Unit 10: One & Two Step Equations/Inequalities",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-12-14-4",
+     "text": "Two-step inequalities",
+     "group": "PA Unit 10: One & Two Step Equations/Inequalities",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-12-14-5",
+     "text": "Two-step inequality word problems",
+     "group": "PA Unit 10: One & Two Step Equations/Inequalities",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-12-14-6",
+     "text": "PA Unit 10 Skill Summary",
+     "group": "PA Unit 10: One & Two Step Equations/Inequalities",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2026-12-14-7",
+     "text": "PA Unit 10 Test Recording",
+     "group": "PA Unit 10: One & Two Step Equations/Inequalities",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "December 21 - 25",
+   "start": "2026-12-21",
+   "end": "2026-12-25",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Winter Break"
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "December 28 - January 1",
+   "start": "2026-12-28",
+   "end": "2027-01-01",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Winter Break"
+  },
+  {
+   "weekNumber": 18,
+   "dateRange": "January 4 - 8",
+   "start": "2027-01-04",
+   "end": "2027-01-08",
+   "isBreak": false,
+   "unit": null,
+   "notes": "Students return Tuesday · (Mon. Teacher In-Service)",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2027-01-04-0",
+     "text": "Square roots",
+     "group": "PA Unit 11: Roots, Exponents & Scientific Notation",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-04-1",
+     "text": "Cube roots",
+     "group": "PA Unit 11: Roots, Exponents & Scientific Notation",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-04-2",
+     "text": "Equations with square roots & cube roots",
+     "group": "PA Unit 11: Roots, Exponents & Scientific Notation",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-04-3",
+     "text": "Roots of decimals & fractions",
+     "group": "PA Unit 11: Roots, Exponents & Scientific Notation",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-04-4",
+     "text": "Equations with square roots: decimals & fractions",
+     "group": "PA Unit 11: Roots, Exponents & Scientific Notation",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-04-5",
+     "text": "Square and cube challenge",
+     "group": "PA Unit 11: Roots, Exponents & Scientific Notation",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-04-6",
+     "text": "Multiply powers",
+     "group": "PA Unit 11: Roots, Exponents & Scientific Notation",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-04-7",
+     "text": "Powers of powers",
+     "group": "PA Unit 11: Roots, Exponents & Scientific Notation",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-04-8",
+     "text": "Divide powers",
+     "group": "PA Unit 11: Roots, Exponents & Scientific Notation",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-04-9",
+     "text": "Powers of products & quotients",
+     "group": "PA Unit 11: Roots, Exponents & Scientific Notation",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 19,
+   "dateRange": "January 11 - 15",
+   "start": "2027-01-11",
+   "end": "2027-01-15",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2027-01-11-0",
+     "text": "Negative exponents",
+     "group": "PA Unit 11: Roots, Exponents & Scientific Notation",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-11-1",
+     "text": "Multiply & divide powers (integer exponents)",
+     "group": "PA Unit 11: Roots, Exponents & Scientific Notation",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-11-2",
+     "text": "Powers of products & quotients (integer exponents)",
+     "group": "PA Unit 11: Roots, Exponents & Scientific Notation",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-11-3",
+     "text": "Multiplication and division with powers of ten",
+     "group": "PA Unit 11: Roots, Exponents & Scientific Notation",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-11-4",
+     "text": "Approximating with powers of 10",
+     "group": "PA Unit 11: Roots, Exponents & Scientific Notation",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-11-5",
+     "text": "Scientific notation",
+     "group": "PA Unit 11: Roots, Exponents & Scientific Notation",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-11-6",
+     "text": "Multiplying & dividing in scientific notation",
+     "group": "PA Unit 11: Roots, Exponents & Scientific Notation",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-11-7",
+     "text": "Adding & subtracting in scientific notation",
+     "group": "PA Unit 11: Roots, Exponents & Scientific Notation",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-11-8",
+     "text": "Scientific notation word problems",
+     "group": "PA Unit 11: Roots, Exponents & Scientific Notation",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-11-9",
+     "text": "PA Unit 11 Skill Summary",
+     "group": "PA Unit 11: Roots, Exponents & Scientific Notation",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-11-10",
+     "text": "PA Unit 11 Test Recording",
+     "group": "PA Unit 11: Roots, Exponents & Scientific Notation",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 20,
+   "dateRange": "January 18 - 22",
+   "start": "2027-01-18",
+   "end": "2027-01-22",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · MLK Day · NWEA Testing NWEA testing in all live MS, HS Math, & Seminar sessons",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2027-01-18-0",
+     "text": "Equations with variables on both sides",
+     "group": "PA Unit 12: Multi-Step Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-18-1",
+     "text": "Equations with variables on both sides: decimals & fractions",
+     "group": "PA Unit 12: Multi-Step Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-18-2",
+     "text": "Equations with parentheses",
+     "group": "PA Unit 12: Multi-Step Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-18-3",
+     "text": "Equations with parentheses: decimals & fractions",
+     "group": "PA Unit 12: Multi-Step Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-18-4",
+     "text": "Number of solutions to equations",
+     "group": "PA Unit 12: Multi-Step Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-18-5",
+     "text": "Number of solutions to equations challenge",
+     "group": "PA Unit 12: Multi-Step Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-18-6",
+     "text": "Sums of consecutive integers",
+     "group": "PA Unit 12: Multi-Step Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-18-7",
+     "text": "PA Unit 12 Skill Summary",
+     "group": "PA Unit 12: Multi-Step Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-18-8",
+     "text": "PA Unit 12 Test Recording",
+     "group": "PA Unit 12: Multi-Step Equations",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 21,
+   "dateRange": "January 25 - 29",
+   "start": "2027-01-25",
+   "end": "2027-01-29",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2027-01-25-0",
+     "text": "Rates & proportional relationships",
+     "group": "PA Unit 13: Two-Variable Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-25-1",
+     "text": "Graphing proportional relationships,",
+     "group": "PA Unit 13: Two-Variable Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-25-2",
+     "text": "Solutions to 2-variable equations",
+     "group": "PA Unit 13: Two-Variable Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-25-3",
+     "text": "Complete solutions to 2-variable equations,",
+     "group": "PA Unit 13: Two-Variable Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-25-4",
+     "text": "Intercepts from a graph",
+     "group": "PA Unit 13: Two-Variable Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-25-5",
+     "text": "Intercepts from an equation",
+     "group": "PA Unit 13: Two-Variable Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-25-6",
+     "text": "Slope from graph",
+     "group": "PA Unit 13: Two-Variable Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-25-7",
+     "text": "Slope from two points",
+     "group": "PA Unit 13: Two-Variable Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-01-25-8",
+     "text": "Slope from equation",
+     "group": "PA Unit 13: Two-Variable Equations",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 22,
+   "dateRange": "February 1 - 5",
+   "start": "2027-02-01",
+   "end": "2027-02-05",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2027-02-01-0",
+     "text": "Slope-intercept intro,",
+     "group": "PA Unit 13: Two-Variable Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-01-1",
+     "text": "Graph from slope-intercept form,",
+     "group": "PA Unit 13: Two-Variable Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-01-2",
+     "text": "Slope-intercept equation from graph,",
+     "group": "PA Unit 13: Two-Variable Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-01-3",
+     "text": "Slope-intercept from two points,",
+     "group": "PA Unit 13: Two-Variable Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-01-4",
+     "text": "PA Unit 13 Skill Summary",
+     "group": "PA Unit 13: Two-Variable Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-01-5",
+     "text": "PA Unit 13 Test Recording",
+     "group": "PA Unit 13: Two-Variable Equations",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 23,
+   "dateRange": "February 8 - 12",
+   "start": "2027-02-08",
+   "end": "2027-02-12",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Friday · Teacher In-Service",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2027-02-08-0",
+     "text": "Evaluate functions",
+     "group": "PA Unit 14: Functions & Linear Models",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-08-1",
+     "text": "Evaluate functions from their graph",
+     "group": "PA Unit 14: Functions & Linear Models",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-08-2",
+     "text": "Function rules from equations",
+     "group": "PA Unit 14: Functions & Linear Models",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-08-3",
+     "text": "Linear equations word problems: graphs",
+     "group": "PA Unit 14: Functions & Linear Models",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-08-4",
+     "text": "Linear equations word problems",
+     "group": "PA Unit 14: Functions & Linear Models",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-08-5",
+     "text": "Linear models word problems",
+     "group": "PA Unit 14: Functions & Linear Models",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-08-6",
+     "text": "Compare linear functions",
+     "group": "PA Unit 14: Functions & Linear Models",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-08-7",
+     "text": "Comparing linear functions word problems",
+     "group": "PA Unit 14: Functions & Linear Models",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-08-8",
+     "text": "Graphing linear relationships word problems",
+     "group": "PA Unit 14: Functions & Linear Models",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-08-9",
+     "text": "Writing linear functions word problems",
+     "group": "PA Unit 14: Functions & Linear Models",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 24,
+   "dateRange": "February 15 - 19",
+   "start": "2027-02-15",
+   "end": "2027-02-19",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · Presidents Day",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2027-02-15-0",
+     "text": "Recognize functions from tables",
+     "group": "PA Unit 14: Functions & Linear Models",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-15-1",
+     "text": "Recognize functions from graphs",
+     "group": "PA Unit 14: Functions & Linear Models",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-15-2",
+     "text": "Linear & nonlinear functions",
+     "group": "PA Unit 14: Functions & Linear Models",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-15-3",
+     "text": "Interpreting graphs of functions",
+     "group": "PA Unit 14: Functions & Linear Models",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-15-4",
+     "text": "PA Unit 14 Skill Summary",
+     "group": "PA Unit 14: Functions & Linear Models",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-15-5",
+     "text": "PA Unit 14 Test Recording",
+     "group": "PA Unit 14: Functions & Linear Models",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 25,
+   "dateRange": "February 22 - 26",
+   "start": "2027-02-22",
+   "end": "2027-02-26",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2027-02-22-0",
+     "text": "Writing fractions as repeating decimals",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-22-1",
+     "text": "Converting repeating decimals to fractions",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-22-2",
+     "text": "Converting multi-digit repeating decimals to fractions",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-22-3",
+     "text": "Square roots",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-22-4",
+     "text": "Cube roots",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-22-5",
+     "text": "Equations with square roots & cube roots",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-22-6",
+     "text": "Roots of decimals & fractions",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-22-7",
+     "text": "Equations with square roots: decimals & fractions",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-22-8",
+     "text": "Square and cube challenge",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-22-9",
+     "text": "Classify numbers: rational & irrational",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-22-10",
+     "text": "Classify numbers",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-02-22-11",
+     "text": "Approximating square roots",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 26,
+   "dateRange": "March 1 - 5",
+   "start": "2027-03-01",
+   "end": "2027-03-05",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2027-03-01-0",
+     "text": "Comparing irrational numbers",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-03-01-1",
+     "text": "Comparing irrational numbers with a calculator",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-03-01-2",
+     "text": "Exponents with integer bases",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-03-01-3",
+     "text": "Exponents with negative fractional bases",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-03-01-4",
+     "text": "Signs of expressions challenge",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "March 8 - 12",
+   "start": "2027-03-08",
+   "end": "2027-03-12",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Spring Break"
+  },
+  {
+   "weekNumber": 27,
+   "dateRange": "March 15 - 19",
+   "start": "2027-03-15",
+   "end": "2027-03-19",
+   "isBreak": false,
+   "unit": null,
+   "notes": "Students return Tuesday · (Mon. Teacher In-Service)",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2027-03-15-0",
+     "text": "Multiply powers",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-03-15-1",
+     "text": "Powers of powers",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-03-15-2",
+     "text": "Divide powers",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-03-15-3",
+     "text": "Powers of products & quotients",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-03-15-4",
+     "text": "Negative exponents,",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-03-15-5",
+     "text": "Multiply & divide powers (integer exponents),",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-03-15-6",
+     "text": "Powers of products & quotients (integer exponents)",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 28,
+   "dateRange": "March 22 - 26",
+   "start": "2027-03-22",
+   "end": "2027-03-26",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing HS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2027-03-22-0",
+     "text": "Multiplication and division with powers of ten",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-03-22-1",
+     "text": "Approximating with powers of 10",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-03-22-2",
+     "text": "Scientific notation",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-03-22-3",
+     "text": "Multiplying & dividing in scientific notation",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-03-22-4",
+     "text": "Adding & subtracting in scientific notation",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-03-22-5",
+     "text": "Scientific notation word problems",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-03-22-6",
+     "text": "G8 Unit 1 Skill Summary",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-03-22-7",
+     "text": "G8 Unit 1 Test Recording",
+     "group": "G8 Unit 1: Numbers and Operations",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 29,
+   "dateRange": "March 29 - April 2",
+   "start": "2027-03-29",
+   "end": "2027-04-02",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing HS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2027-03-29-0",
+     "text": "Solutions of systems of equations",
+     "group": "G8 Unit 4: Systems of Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-03-29-1",
+     "text": "Systems of equations with graphing",
+     "group": "G8 Unit 4: Systems of Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-03-29-2",
+     "text": "Systems of equations with substitution",
+     "group": "G8 Unit 4: Systems of Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-03-29-3",
+     "text": "Number of solutions to a system of equations graphically",
+     "group": "G8 Unit 4: Systems of Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-03-29-4",
+     "text": "Number of solutions to a system of equations algebraically",
+     "group": "G8 Unit 4: Systems of Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-03-29-5",
+     "text": "Age word problems",
+     "group": "G8 Unit 4: Systems of Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-03-29-6",
+     "text": "Systems of equations word problems",
+     "group": "G8 Unit 4: Systems of Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-03-29-7",
+     "text": "G8 Unit 4 Skill Summary",
+     "group": "G8 Unit 4: Systems of Equations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-03-29-8",
+     "text": "G8 Unit 4 Test Recording",
+     "group": "G8 Unit 4: Systems of Equations",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 30,
+   "dateRange": "April 5 - 9",
+   "start": "2027-04-05",
+   "end": "2027-04-09",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2027-04-05-0",
+     "text": "Angle relationships with parallel lines,",
+     "group": "G8 Unit 5: Geometry",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-04-05-1",
+     "text": "Equation practice with angle addition,",
+     "group": "G8 Unit 5: Geometry",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-04-05-2",
+     "text": "Equation practice with angles,",
+     "group": "G8 Unit 5: Geometry",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-04-05-3",
+     "text": "Find angles in triangles,",
+     "group": "G8 Unit 5: Geometry",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-04-05-4",
+     "text": "Find angles in isosceles triangles",
+     "group": "G8 Unit 5: Geometry",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-04-05-5",
+     "text": "Finding angle measures using triangles,",
+     "group": "G8 Unit 5: Geometry",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 31,
+   "dateRange": "April 12 - 16",
+   "start": "2027-04-12",
+   "end": "2027-04-16",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing MS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2027-04-12-0",
+     "text": "Use Pythagorean theorem to find right triangle side lengths",
+     "group": "G8 Unit 5: Geometry",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-04-12-1",
+     "text": "Use Pythagorean theorem to find isosceles triangle side lengths",
+     "group": "G8 Unit 5: Geometry",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-04-12-2",
+     "text": "Right triangle side lengths",
+     "group": "G8 Unit 5: Geometry",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-04-12-3",
+     "text": "Use area of squares to visualize Pythagorean theorem",
+     "group": "G8 Unit 5: Geometry",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-04-12-4",
+     "text": "Use Pythagorean theorem to find the perimeter",
+     "group": "G8 Unit 5: Geometry",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-04-12-5",
+     "text": "Use Pythagorean theorem to find area",
+     "group": "G8 Unit 5: Geometry",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 32,
+   "dateRange": "April 19 - 23",
+   "start": "2027-04-19",
+   "end": "2027-04-23",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing MS · No school Monday · (Teacher In-Service)",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2027-04-19-0",
+     "text": "Pythagorean theorem word problems",
+     "group": "G8 Unit 5: Geometry",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-04-19-1",
+     "text": "Pythagorean theorem in 3D",
+     "group": "G8 Unit 5: Geometry",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-04-19-2",
+     "text": "Distance between two points",
+     "group": "G8 Unit 5: Geometry",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-04-19-3",
+     "text": "Volume of cylinders",
+     "group": "G8 Unit 5: Geometry",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-04-19-4",
+     "text": "Volume of spheres",
+     "group": "G8 Unit 5: Geometry",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-04-19-5",
+     "text": "Volume of cones",
+     "group": "G8 Unit 5: Geometry",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-04-19-6",
+     "text": "Volume of cylinders, spheres, and cones word problems",
+     "group": "G8 Unit 5: Geometry",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-04-19-7",
+     "text": "G8 Unit 5 Skill Summary",
+     "group": "G8 Unit 5: Geometry",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-04-19-8",
+     "text": "G8 Unit 5 Test Recording",
+     "group": "G8 Unit 5: Geometry",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 33,
+   "dateRange": "April 26 - 30",
+   "start": "2027-04-26",
+   "end": "2027-04-30",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing MS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2027-04-26-0",
+     "text": "Identify transformations",
+     "group": "G8 Unit 6: Geometric Transformations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-04-26-1",
+     "text": "Translate points",
+     "group": "G8 Unit 6: Geometric Transformations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-04-26-2",
+     "text": "Translate shapes",
+     "group": "G8 Unit 6: Geometric Transformations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-04-26-3",
+     "text": "Determine translations",
+     "group": "G8 Unit 6: Geometric Transformations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-04-26-4",
+     "text": "Rotate points (basic)",
+     "group": "G8 Unit 6: Geometric Transformations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-04-26-5",
+     "text": "Determine rotations (basic)",
+     "group": "G8 Unit 6: Geometric Transformations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-04-26-6",
+     "text": "Reflect points",
+     "group": "G8 Unit 6: Geometric Transformations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-04-26-7",
+     "text": "Reflect shapes",
+     "group": "G8 Unit 6: Geometric Transformations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-04-26-8",
+     "text": "Determine reflections",
+     "group": "G8 Unit 6: Geometric Transformations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-04-26-9",
+     "text": "Find measures using rigid transformations",
+     "group": "G8 Unit 6: Geometric Transformations",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 34,
+   "dateRange": "May 3 - 7",
+   "start": "2027-05-03",
+   "end": "2027-05-07",
+   "isBreak": false,
+   "unit": null,
+   "notes": "Last day for seniors Fri.",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2027-05-03-0",
+     "text": "Rigid transformations: preserved properties",
+     "group": "G8 Unit 6: Geometric Transformations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-05-03-1",
+     "text": "Mapping shapes",
+     "group": "G8 Unit 6: Geometric Transformations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-05-03-2",
+     "text": "Dilate points",
+     "group": "G8 Unit 6: Geometric Transformations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-05-03-3",
+     "text": "Dilations: scale factor",
+     "group": "G8 Unit 6: Geometric Transformations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-05-03-4",
+     "text": "Dilate triangles",
+     "group": "G8 Unit 6: Geometric Transformations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-05-03-5",
+     "text": "Dilations and properties,",
+     "group": "G8 Unit 6: Geometric Transformations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-05-03-6",
+     "text": "Congruence & transformations,",
+     "group": "G8 Unit 6: Geometric Transformations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-05-03-7",
+     "text": "Similarity & transformations,",
+     "group": "G8 Unit 6: Geometric Transformations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-05-03-8",
+     "text": "G8 Unit 6 Skill Summary",
+     "group": "G8 Unit 6: Geometric Transformations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-05-03-9",
+     "text": "G8 Unit 6 Test Recording",
+     "group": "G8 Unit 6: Geometric Transformations",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 35,
+   "dateRange": "May 10 - 14",
+   "start": "2027-05-10",
+   "end": "2027-05-14",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NWEA testing in all live MS, HS Math, & Seminar sessons",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2027-05-10-0",
+     "text": "Constructing scatter plots",
+     "group": "G8 Unit 7: Data and Modeling",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-05-10-1",
+     "text": "Making appropriate scatter plots",
+     "group": "G8 Unit 7: Data and Modeling",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-05-10-2",
+     "text": "Positive and negative linear associations from scatter plots",
+     "group": "G8 Unit 7: Data and Modeling",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-05-10-3",
+     "text": "Describing trends in scatterplots",
+     "group": "G8 Unit 7: Data and Modeling",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-05-10-4",
+     "text": "Eyeballing the line of best fit",
+     "group": "G8 Unit 7: Data and Modeling",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-05-10-5",
+     "text": "Estimating slope of line of best fit",
+     "group": "G8 Unit 7: Data and Modeling",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-05-10-6",
+     "text": "Estimating equations of lines of best fit, & using them to make predictions",
+     "group": "G8 Unit 7: Data and Modeling",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-05-10-7",
+     "text": "Interpreting slope and y-intercept for linear models",
+     "group": "G8 Unit 7: Data and Modeling",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 36,
+   "dateRange": "May 17 - 21",
+   "start": "2027-05-17",
+   "end": "2027-05-21",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NO TUTORIALS · No School Friday",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-2-2027-05-17-0",
+     "text": "Read two-way frequency tables",
+     "group": "G8 Unit 7: Data and Modeling",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-05-17-1",
+     "text": "Create two-way frequency tables",
+     "group": "G8 Unit 7: Data and Modeling",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-05-17-2",
+     "text": "Analyze two-way frequency tables",
+     "group": "G8 Unit 7: Data and Modeling",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-05-17-3",
+     "text": "Create two-way relative frequency tables",
+     "group": "G8 Unit 7: Data and Modeling",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-05-17-4",
+     "text": "Interpret two-way tables",
+     "group": "G8 Unit 7: Data and Modeling",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-05-17-5",
+     "text": "G8 Unit 7 Skill Summary",
+     "group": "G8 Unit 7: Data and Modeling",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-05-17-6",
+     "text": "G8 Unit 7 Test Recording",
+     "group": "G8 Unit 7: Data and Modeling",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-2-2027-05-17-7",
+     "text": "Revise and Resubmit any skill summaries, or tests you are missing or have IP on",
+     "group": "G8 Unit 7: Data and Modeling",
+     "optional": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1501 @@
+{
+ "id": "world-history",
+ "name": "World History",
+ "variant": null,
+ "subject": "History & Social Studies",
+ "description": null,
+ "relatedTo": null,
+ "relation": null,
+ "version": 1,
+ "sourceTab": "World History",
+ "weeks": [
+  {
+   "weekNumber": 1,
+   "dateRange": "August 17 - 21",
+   "start": "2026-08-17",
+   "end": "2026-08-21",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2026-08-17-0",
+     "text": "View ALL pages in the Welcome Module",
+     "group": "Complete Welcome Module",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-08-17-1",
+     "text": "Pace Plan / Syllabus / Student Success Toolkit / Academic Integrity",
+     "group": "Complete Welcome Module",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-08-17-2",
+     "text": "Familiarize yourself with my Canvas shell",
+     "group": "Complete Welcome Module",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-08-17-3",
+     "text": "Complete ASUPD Honor Code & Attestation form",
+     "group": "Complete Welcome Module",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-08-17-4",
+     "text": "View ALL pages in the Week One module",
+     "group": "Finish Week One Module",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-08-17-5",
+     "text": "You should also look through the Mastery Exams Overview",
+     "group": "Finish Week One Module",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-08-17-6",
+     "text": "Complete CER Practice",
+     "group": "Finish Week One Module",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-08-17-7",
+     "text": "Take and PASS the Proficiency Test",
+     "group": "Finish Week One Module",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 2,
+   "dateRange": "August 24 - 28",
+   "start": "2026-08-24",
+   "end": "2026-08-28",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2026-08-24-0",
+     "text": "Lesson 1.1",
+     "group": "Begin working through Unit 1 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-08-24-1",
+     "text": "Lesson 1.2",
+     "group": "Begin working through Unit 1 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-08-24-2",
+     "text": "You might start Lesson 1.3",
+     "group": "Begin working through Unit 1 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-08-24-3",
+     "text": "Unit 1 Overview",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 3,
+   "dateRange": "August 31 - September 4",
+   "start": "2026-08-31",
+   "end": "2026-09-04",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NWEA testing in all live MS, HS Math, & Seminar sessons",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2026-08-31-0",
+     "text": "Lesson 1.3",
+     "group": "Finish Unit 1 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-08-31-1",
+     "text": "Lesson 1.4",
+     "group": "Finish Unit 1 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-08-31-2",
+     "text": "Score at least Proficient on your Unit Test",
+     "group": "Finish Unit 1 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-08-31-3",
+     "text": "Historical Frames Overview",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-08-31-4",
+     "text": "Unit 1 Comprehension",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-08-31-5",
+     "text": "Unit 1 Skill Summary & Unit 1 Test",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 4,
+   "dateRange": "September 7 - 11",
+   "start": "2026-09-07",
+   "end": "2026-09-11",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · Labor Day",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2026-09-07-0",
+     "text": "Lesson 2.1",
+     "group": "Begin working through Unit 2 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-09-07-1",
+     "text": "Lesson 2.2",
+     "group": "Begin working through Unit 2 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-09-07-2",
+     "text": "Lesson 2.3 (As a 4-day week, this lesson might stretch into next week)",
+     "group": "Begin working through Unit 2 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-09-07-3",
+     "text": "Unit 2 Overview",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 5,
+   "dateRange": "September 14 - 18",
+   "start": "2026-09-14",
+   "end": "2026-09-18",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2026-09-14-0",
+     "text": "Lesson 2.3",
+     "group": "Finish Unit 2 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-09-14-1",
+     "text": "Lesson 2.4",
+     "group": "Finish Unit 2 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-09-14-2",
+     "text": "Lesson 2.5",
+     "group": "Finish Unit 2 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-09-14-3",
+     "text": "Score at least Proficient on your Unit Test",
+     "group": "Finish Unit 2 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-09-14-4",
+     "text": "Unit 2 CER",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-09-14-5",
+     "text": "Unit 2 Skill Summary & Unit 2 Test",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 6,
+   "dateRange": "September 21 - 25",
+   "start": "2026-09-21",
+   "end": "2026-09-25",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2026-09-21-0",
+     "text": "Lesson 3.1",
+     "group": "Begin working through Unit 3 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-09-21-1",
+     "text": "Lesson 3.2",
+     "group": "Begin working through Unit 3 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-09-21-2",
+     "text": "Lesson 3.3",
+     "group": "Begin working through Unit 3 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-09-21-3",
+     "text": "Unit 3 Overview",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 7,
+   "dateRange": "September 28 - October 2",
+   "start": "2026-09-28",
+   "end": "2026-10-02",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2026-09-28-0",
+     "text": "Lesson 3.4",
+     "group": "Continue working through Unit 3 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-09-28-1",
+     "text": "Lesson 3.5",
+     "group": "Continue working through Unit 3 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-09-28-2",
+     "text": "Unit 3 New Technology, Expanding Networks (Builds off lesson 3.4)",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 8,
+   "dateRange": "October 5 - 9",
+   "start": "2026-10-05",
+   "end": "2026-10-09",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2026-10-05-0",
+     "text": "Lesson 3.6",
+     "group": "Continue working through Unit 3 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-10-05-1",
+     "text": "Lesson 3.7",
+     "group": "Continue working through Unit 3 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-10-05-2",
+     "text": "Lesson 3.8",
+     "group": "Continue working through Unit 3 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-10-05-3",
+     "text": "Lesson 3.9",
+     "group": "Continue working through Unit 3 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-10-05-4",
+     "text": "Unit 3 Comparison: Early Agrarian Societies (You might not finish this week)",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "October 12 - 16",
+   "start": "2026-10-12",
+   "end": "2026-10-16",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Fall Break"
+  },
+  {
+   "weekNumber": 9,
+   "dateRange": "October 19 - 23",
+   "start": "2026-10-19",
+   "end": "2026-10-23",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · Teacher Inservice",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2026-10-19-0",
+     "text": "Lesson 3.10",
+     "group": "Finish Unit 3 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-10-19-1",
+     "text": "Lesson 3.11",
+     "group": "Finish Unit 3 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-10-19-2",
+     "text": "Lesson 3.12 (There are no resources to review in this lesson)",
+     "group": "Finish Unit 3 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-10-19-3",
+     "text": "Score at least Proficient on your Unit Test",
+     "group": "Finish Unit 3 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-10-19-4",
+     "text": "Unit 3 Comparison: Early Agrarian Societies (Finish this if it's not already)",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-10-19-5",
+     "text": "Early Agrarian Societies Discussion",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-10-19-6",
+     "text": "Unit 3 Skill Summary & Unit 3 Test",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 10,
+   "dateRange": "October 26 - 30",
+   "start": "2026-10-26",
+   "end": "2026-10-30",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2026-10-26-0",
+     "text": "Lesson 4.1",
+     "group": "Begin working through Unit 4 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-10-26-1",
+     "text": "Lesson 4.2",
+     "group": "Begin working through Unit 4 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-10-26-2",
+     "text": "Lesson 4.3",
+     "group": "Begin working through Unit 4 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-10-26-3",
+     "text": "You might start Lesson 4.4",
+     "group": "Begin working through Unit 4 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-10-26-4",
+     "text": "Unit 4 Overview",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 11,
+   "dateRange": "November 2 - 6",
+   "start": "2026-11-02",
+   "end": "2026-11-06",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2026-11-02-0",
+     "text": "Lesson 4.4 (It would be wise to start this during Week 10)",
+     "group": "Continue working through Unit 4 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-11-02-1",
+     "text": "Lesson 4.5",
+     "group": "Continue working through Unit 4 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-11-02-2",
+     "text": "Lesson 4.6",
+     "group": "Continue working through Unit 4 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-11-02-3",
+     "text": "Lesson 4.7 (There are no resources to review in this lesson)",
+     "group": "Continue working through Unit 4 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-11-02-4",
+     "text": "Lesson 4.8 (There is only ONE resource to review in this lesson)",
+     "group": "Continue working through Unit 4 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-11-02-5",
+     "text": "Unit 4 Sourcing (You might not finish this week)",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 12,
+   "dateRange": "November 9 - 13",
+   "start": "2026-11-09",
+   "end": "2026-11-13",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Wesnesday · Veterans Day",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2026-11-09-0",
+     "text": "Lesson 4.9",
+     "group": "Continue working through Unit 4 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-11-09-1",
+     "text": "Lesson 4.10",
+     "group": "Continue working through Unit 4 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-11-09-2",
+     "text": "Lesson 4.11",
+     "group": "Continue working through Unit 4 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-11-09-3",
+     "text": "Lesson 4.12 (There are no resources to review in this lesson)",
+     "group": "Continue working through Unit 4 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-11-09-4",
+     "text": "Unit 4 Sourcing (Finish this if it's not already)",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-11-09-5",
+     "text": "Unit 4 Empire Building",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 13,
+   "dateRange": "November 16 - 20",
+   "start": "2026-11-16",
+   "end": "2026-11-20",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2026-11-16-0",
+     "text": "Lesson 4.13",
+     "group": "Finish Unit 4 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-11-16-1",
+     "text": "Lesson 4.14",
+     "group": "Finish Unit 4 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-11-16-2",
+     "text": "Lesson 4.15",
+     "group": "Finish Unit 4 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-11-16-3",
+     "text": "Score at least Proficient on your Unit Test",
+     "group": "Finish Unit 4 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-11-16-4",
+     "text": "Unit 4 CER",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-11-16-5",
+     "text": "Marketing Challenge - Roman or Han?",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-11-16-6",
+     "text": "Unit 4 Skill Summary & Unit 4 Test",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 14,
+   "dateRange": "November 23 - 27",
+   "start": "2026-11-23",
+   "end": "2026-11-27",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NO TUTORIALS · No school Wed.- Fri.",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2026-11-23-0",
+     "text": "There are only 2 working days this week, so use the time to catch up to this point in the pace plan.",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 15,
+   "dateRange": "November 30 - December 4",
+   "start": "2026-11-30",
+   "end": "2026-12-04",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2026-11-30-0",
+     "text": "Lesson 5.1",
+     "group": "Begin working through Unit 5 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-11-30-1",
+     "text": "Lesson 5.2",
+     "group": "Begin working through Unit 5 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-11-30-2",
+     "text": "Unit 5 Overview",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-11-30-3",
+     "text": "Unit 5 Frames Timeline",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 16,
+   "dateRange": "December 7 - 11",
+   "start": "2026-12-07",
+   "end": "2026-12-11",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2026-12-07-0",
+     "text": "Lesson 5.3",
+     "group": "Continue working through Unit 5 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-12-07-1",
+     "text": "Lesson 5.4",
+     "group": "Continue working through Unit 5 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-12-07-2",
+     "text": "You might start Lesson 5.5",
+     "group": "Continue working through Unit 5 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-12-07-3",
+     "text": "Unit 5 Frames Timeline (If not already complete)",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 17,
+   "dateRange": "December 14 - 18",
+   "start": "2026-12-14",
+   "end": "2026-12-18",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2026-12-14-0",
+     "text": "Lesson 5.5",
+     "group": "Continue working through Unit 5 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-12-14-1",
+     "text": "Lesson 5.6",
+     "group": "Continue working through Unit 5 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-12-14-2",
+     "text": "You might start Lesson 5.7",
+     "group": "Continue working through Unit 5 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2026-12-14-3",
+     "text": "Unit 5 Inquiry (If not already complete)",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "December 21 - 25",
+   "start": "2026-12-21",
+   "end": "2026-12-25",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Winter Break"
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "December 28 - January 1",
+   "start": "2026-12-28",
+   "end": "2027-01-01",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Winter Break"
+  },
+  {
+   "weekNumber": 18,
+   "dateRange": "January 4 - 8",
+   "start": "2027-01-04",
+   "end": "2027-01-08",
+   "isBreak": false,
+   "unit": null,
+   "notes": "Students return Tuesday · (Mon. Teacher Inservice)",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2027-01-04-0",
+     "text": "Lesson 5.7",
+     "group": "Finish Unit 5 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-01-04-1",
+     "text": "Lesson 5.8",
+     "group": "Finish Unit 5 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-01-04-2",
+     "text": "Score at least Proficient on your Unit Test",
+     "group": "Finish Unit 5 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-01-04-3",
+     "text": "Unit 5 Comparison: the Silk and Wool trades",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-01-04-4",
+     "text": "Unit 5 Skill Summary & Unit 5 Test",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 19,
+   "dateRange": "January 11 - 15",
+   "start": "2027-01-11",
+   "end": "2027-01-15",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2027-01-11-0",
+     "text": "Lesson 6.1",
+     "group": "Begin working through Unit 6 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-01-11-1",
+     "text": "Lesson 6.2",
+     "group": "Begin working through Unit 6 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-01-11-2",
+     "text": "Lesson 6.3",
+     "group": "Begin working through Unit 6 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-01-11-3",
+     "text": "Unit 6 Overview",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 20,
+   "dateRange": "January 18 - 22",
+   "start": "2027-01-18",
+   "end": "2027-01-22",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · MLK Day · NWEA Testing NWEA testing in all live MS, HS Math, & Seminar sessons",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2027-01-18-0",
+     "text": "Lesson 6.4",
+     "group": "Continue working through Unit 6 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-01-18-1",
+     "text": "Lesson 6.5",
+     "group": "Continue working through Unit 6 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-01-18-2",
+     "text": "You might start Lesson 6.6",
+     "group": "Continue working through Unit 6 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-01-18-3",
+     "text": "Time Traveler's Journal",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-01-18-4",
+     "text": "Unit 6 Sourcing (Depending on which one you choose, you could do this now)",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 21,
+   "dateRange": "January 25 - 29",
+   "start": "2027-01-25",
+   "end": "2027-01-29",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2027-01-25-0",
+     "text": "Lesson 6.6",
+     "group": "Continue working through Unit 6 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-01-25-1",
+     "text": "Lesson 6.7",
+     "group": "Continue working through Unit 6 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-01-25-2",
+     "text": "Lesson 6.8",
+     "group": "Continue working through Unit 6 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-01-25-3",
+     "text": "Time Traveler's Journal (If you haven't already finished this)",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-01-25-4",
+     "text": "Unit 6 Sourcing (Depending on which one you choose, you could do this now)",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 22,
+   "dateRange": "February 1 - 5",
+   "start": "2027-02-01",
+   "end": "2027-02-05",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2027-02-01-0",
+     "text": "Lesson 6.9",
+     "group": "Finish Unit 6 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-02-01-1",
+     "text": "Lesson 6.10",
+     "group": "Finish Unit 6 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-02-01-2",
+     "text": "Score at least Proficient on your Unit Test",
+     "group": "Finish Unit 6 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-02-01-3",
+     "text": "Unit 6 CER",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-02-01-4",
+     "text": "Unit 6 Sourcing (Depending on which one you choose, you could do this now)",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-02-01-5",
+     "text": "Unit 6 Skill Summary & Unit 6 Test",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 23,
+   "dateRange": "February 8 - 12",
+   "start": "2027-02-08",
+   "end": "2027-02-12",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Friday · Teacher Inservice",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2027-02-08-0",
+     "text": "Lesson 7.1",
+     "group": "Begin working through Unit 7 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-02-08-1",
+     "text": "Lesson 7.2",
+     "group": "Begin working through Unit 7 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-02-08-2",
+     "text": "You might start Lesson 7.3",
+     "group": "Begin working through Unit 7 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-02-08-3",
+     "text": "Unit 7 Overview",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 24,
+   "dateRange": "February 15 - 19",
+   "start": "2027-02-15",
+   "end": "2027-02-19",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · Presidents Day",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2027-02-15-0",
+     "text": "Lesson 7.3",
+     "group": "Continue working through Unit 7 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-02-15-1",
+     "text": "Lesson 7.4",
+     "group": "Continue working through Unit 7 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-02-15-2",
+     "text": "Unit 7 Comparison",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 25,
+   "dateRange": "February 22 - 26",
+   "start": "2027-02-22",
+   "end": "2027-02-26",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2027-02-22-0",
+     "text": "Lesson 7.5",
+     "group": "Continue working through Unit 7 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-02-22-1",
+     "text": "Lesson 7.6",
+     "group": "Continue working through Unit 7 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-02-22-2",
+     "text": "Lesson 7.7",
+     "group": "Continue working through Unit 7 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-02-22-3",
+     "text": "Unit 7 Discussion: What If?",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-02-22-4",
+     "text": "Unit 7 Pyramids of Society",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 26,
+   "dateRange": "March 1 - 5",
+   "start": "2027-03-01",
+   "end": "2027-03-05",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2027-03-01-0",
+     "text": "Lesson 7.8",
+     "group": "Finish Unit 7 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-03-01-1",
+     "text": "Lesson 7.9",
+     "group": "Finish Unit 7 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-03-01-2",
+     "text": "Lesson 7.10",
+     "group": "Finish Unit 7 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-03-01-3",
+     "text": "Score at least Proficient on your Unit Test",
+     "group": "Finish Unit 7 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-03-01-4",
+     "text": "Unit 7 Inquiry",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-03-01-5",
+     "text": "Unit 7 Comprehension",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-03-01-6",
+     "text": "Unit 7 Skill Summary & Unit 7 Test",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "March 8 - 12",
+   "start": "2027-03-08",
+   "end": "2027-03-12",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Spring Break"
+  },
+  {
+   "weekNumber": 27,
+   "dateRange": "March 15 - 19",
+   "start": "2027-03-15",
+   "end": "2027-03-19",
+   "isBreak": false,
+   "unit": null,
+   "notes": "Students return Tuesday · (Mon. Teacher In-Service)",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2027-03-15-0",
+     "text": "Lesson 8.1",
+     "group": "Begin working through Unit 8 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-03-15-1",
+     "text": "Lesson 8.2",
+     "group": "Begin working through Unit 8 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-03-15-2",
+     "text": "Unit 8 Overview",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-03-15-3",
+     "text": "Unit 8 MAIN Causes of WWI (You might not finish this week)",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 28,
+   "dateRange": "March 22 - 26",
+   "start": "2027-03-22",
+   "end": "2027-03-26",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing HS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2027-03-22-0",
+     "text": "Lesson 8.3",
+     "group": "Continue working through Unit 8 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-03-22-1",
+     "text": "You might start Lesson 8.4",
+     "group": "Continue working through Unit 8 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-03-22-2",
+     "text": "Unit 8 MAIN Causes of WWI (Please finish if you didn't already)",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 29,
+   "dateRange": "March 29 - April 2",
+   "start": "2027-03-29",
+   "end": "2027-04-02",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing HS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2027-03-29-0",
+     "text": "Lesson 8.4",
+     "group": "Continue working through Unit 8 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-03-29-1",
+     "text": "Lesson 8.5",
+     "group": "Continue working through Unit 8 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-03-29-2",
+     "text": "Unit 8 Inquiry (Depending on which one you choose, you could do this now)",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-03-29-3",
+     "text": "Unit 8 Sourcing (Depending on which one you choose, you could do this now)",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 30,
+   "dateRange": "April 5 - 9",
+   "start": "2027-04-05",
+   "end": "2027-04-09",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2027-04-05-0",
+     "text": "Lesson 8.6",
+     "group": "Continue working through Unit 8 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-04-05-1",
+     "text": "Lesson 8.7",
+     "group": "Continue working through Unit 8 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-04-05-2",
+     "text": "You might start Lesson 8.8",
+     "group": "Continue working through Unit 8 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-04-05-3",
+     "text": "Unit 8 Inquiry (If you didn't already complete this)",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-04-05-4",
+     "text": "Unit 8 Sourcing (Depending on which one you choose, you could do this now)",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 31,
+   "dateRange": "April 12 - 16",
+   "start": "2027-04-12",
+   "end": "2027-04-16",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing MS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2027-04-12-0",
+     "text": "Lesson 8.8",
+     "group": "Finish Unit 8 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-04-12-1",
+     "text": "Lesson 8.9",
+     "group": "Finish Unit 8 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-04-12-2",
+     "text": "Score at least Proficient on your Unit Test",
+     "group": "Finish Unit 8 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-04-12-3",
+     "text": "Breaking News Discussion",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-04-12-4",
+     "text": "Unit 8 Sourcing (Please finish if you didn't already)",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-04-12-5",
+     "text": "Unit 8 Skill Summary & Unit 8 Test",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 32,
+   "dateRange": "April 19 - 23",
+   "start": "2027-04-19",
+   "end": "2027-04-23",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing MS · No school Monday · (Teacher In-Service)",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2027-04-19-0",
+     "text": "Lesson 9.1",
+     "group": "Begin working through Unit 9 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-04-19-1",
+     "text": "Lesson 9.2",
+     "group": "Begin working through Unit 9 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-04-19-2",
+     "text": "Lesson 9.3",
+     "group": "Begin working through Unit 9 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-04-19-3",
+     "text": "Unit 9 Overview",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 33,
+   "dateRange": "April 26 - 30",
+   "start": "2027-04-26",
+   "end": "2027-04-30",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing MS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2027-04-26-0",
+     "text": "Lesson 9.4",
+     "group": "Continue working through Unit 9 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-04-26-1",
+     "text": "Lesson 9.5",
+     "group": "Continue working through Unit 9 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-04-26-2",
+     "text": "You might start Lesson 9.6",
+     "group": "Continue working through Unit 9 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-04-26-3",
+     "text": "Human Rights under Review",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-04-26-4",
+     "text": "Unit 9 CER (You could start this now or after the unit)",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 34,
+   "dateRange": "May 3 - 7",
+   "start": "2027-05-03",
+   "end": "2027-05-07",
+   "isBreak": false,
+   "unit": null,
+   "notes": "Last day for seniors Fri.",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2027-05-03-0",
+     "text": "Lesson 9.6",
+     "group": "Finish Unit 9 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-05-03-1",
+     "text": "Lesson 9.7",
+     "group": "Finish Unit 9 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-05-03-2",
+     "text": "Lesson 9.8",
+     "group": "Finish Unit 9 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-05-03-3",
+     "text": "Score at least Proficient on your Unit Test",
+     "group": "Finish Unit 9 in KA",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-05-03-4",
+     "text": "Unit 9 CER (Please complete if not already finished)",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-05-03-5",
+     "text": "Unit 9 Make a Prediction",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    },
+    {
+     "id": "world-history-2027-05-03-6",
+     "text": "Unit 9 Skill Summary & Unit 9 Test",
+     "group": "In Canvas, complete the corresponding assignments..",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 35,
+   "dateRange": "May 10 - 14",
+   "start": "2027-05-10",
+   "end": "2027-05-14",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NWEA testing in all live MS, HS Math, & Seminar sessons",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2027-05-10-0",
+     "text": "to FINISH the course",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 36,
+   "dateRange": "May 17 - 21",
+   "start": "2027-05-17",
+   "end": "2027-05-21",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NO TUTORIALS · No School Friday",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "world-history-2027-05-17-0",
+     "text": "to FINISH the course",
+     "group": null,
+     "optional": false
+    }
+   ]
+  }
+ ]
+}

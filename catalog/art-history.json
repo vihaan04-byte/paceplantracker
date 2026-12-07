@@ -1,0 +1,1477 @@
+{
+ "id": "art-history",
+ "name": "Art History",
+ "variant": null,
+ "subject": "Arts",
+ "description": null,
+ "relatedTo": null,
+ "relation": null,
+ "version": 1,
+ "sourceTab": "Art History",
+ "weeks": [
+  {
+   "weekNumber": 1,
+   "dateRange": "August 17 - 21",
+   "start": "2026-08-17",
+   "end": "2026-08-21",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2026-08-17-0",
+     "text": "Welcome and Start Here Module",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-08-17-1",
+     "text": "What is Art History Module",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-08-17-2",
+     "text": "Looking at Art",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-08-17-3",
+     "text": "Why Art Matters",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-08-17-4",
+     "text": "Elements of Art",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-08-17-5",
+     "text": "Principles of Composition",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-08-17-6",
+     "text": "Approaches to Art History",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 2,
+   "dateRange": "August 24 - 28",
+   "start": "2026-08-24",
+   "end": "2026-08-28",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2026-08-24-0",
+     "text": "An Introduction to Art History",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-08-24-1",
+     "text": "The Language of Art History",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-08-24-2",
+     "text": "Methods of Art History",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-08-24-3",
+     "text": "Brief Histories of Art and Culture",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-08-24-4",
+     "text": "Questions in Art History and Current Issues",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-08-24-5",
+     "text": "Tools for Understanding Museums",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-08-24-6",
+     "text": "Tools for Understanding Religion in Art",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 3,
+   "dateRange": "August 31 - September 4",
+   "start": "2026-08-31",
+   "end": "2026-09-04",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NWEA testing in all live MS, HS Math, & Seminar sessons",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2026-08-31-0",
+     "text": "Unit 1 - Empire Building & Image Making c. 1375-1700",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-08-31-1",
+     "text": "1.1 The Mexica and the Makings of Empire c. 1325-1550",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-08-31-2",
+     "text": "1.1a The Mexica and Makings of an Empire Quiz",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-08-31-3",
+     "text": "1.1b Introduction to Aztecs (Mexica)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-08-31-4",
+     "text": "1.1b The Aztec Feathered Headdress",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-08-31-5",
+     "text": "1.2 The Inka and their Imperial Reach c. 1438-1532",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 4,
+   "dateRange": "September 7 - 11",
+   "start": "2026-09-07",
+   "end": "2026-09-11",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · Labor Day",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2026-09-07-0",
+     "text": "1.2a Inka and Andean Culture",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-09-07-1",
+     "text": "1.2a Inka & Andean Culture Quiz",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-09-07-2",
+     "text": "1.2a Machu Picchu",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-09-07-3",
+     "text": "1.3 The Renaissances of 15th-Century Europe",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 5,
+   "dateRange": "September 14 - 18",
+   "start": "2026-09-14",
+   "end": "2026-09-18",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2026-09-14-0",
+     "text": "1.3a The Renaissances of 15th-Century Europe Quiz",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-09-14-1",
+     "text": "1.3b The Medieval and Renaissance Altarpiece",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-09-14-2",
+     "text": "1.3b Commissioning Work & the Northern Renaissance of the 15th Century",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-09-14-3",
+     "text": "1.3b Lucas Cranach",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-09-14-4",
+     "text": "1.3c Introduction to 15th Century Flanders",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 6,
+   "dateRange": "September 21 - 25",
+   "start": "2026-09-21",
+   "end": "2026-09-25",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2026-09-21-0",
+     "text": "1.3c Workshop of Campin (Merode Altarpiece)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-09-21-1",
+     "text": "1.3c Jan van Eyck, The Arnolfini Portrait",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-09-21-2",
+     "text": "1.3c Rogier van der Weyden, Deposition",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-09-21-3",
+     "text": "1.3c Bruegel, Hunters in the Snow (Winter)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-09-21-4",
+     "text": "1.3d The Renaissance in Spain",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 7,
+   "dateRange": "September 28 - October 2",
+   "start": "2026-09-28",
+   "end": "2026-10-02",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2026-09-28-0",
+     "text": "1.3d 15th Century Spanish Painting",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-09-28-1",
+     "text": "1.3d Gil de Siloé & Bartolomé Bermejo",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-09-28-2",
+     "text": "1.3e How to Recognize Italian Renaissance Art",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-09-28-3",
+     "text": "1.3e Alberti's Revolution in Painting",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-09-28-4",
+     "text": "1.3e Brunelleschi’s and Ghiberti’s Sacrifice",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 8,
+   "dateRange": "October 5 - 9",
+   "start": "2026-10-05",
+   "end": "2026-10-09",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2026-10-05-0",
+     "text": "1.3e Brunelleschi, Dome of Cathedral of Florence",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-10-05-1",
+     "text": "1.3e Orsanmichele and Donatello’s Saint Mark",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-10-05-2",
+     "text": "1.3e Masaccio, Holy Trinity Video Masaccio",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-10-05-3",
+     "text": "1.3e FrLippi, Madonna, Child, Two Angels",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-10-05-4",
+     "text": "1.4 The Legacy of Europe in the 16th Century",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "October 12 - 16",
+   "start": "2026-10-12",
+   "end": "2026-10-16",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Fall Break"
+  },
+  {
+   "weekNumber": 9,
+   "dateRange": "October 19 - 23",
+   "start": "2026-10-19",
+   "end": "2026-10-23",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · Teacher Inservice",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2026-10-19-0",
+     "text": "1.4a Bringing the Figure to Life, Berruguete",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-10-19-1",
+     "text": "1.4a Alejo Fernández, The Virgin of the Navigators",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-10-19-2",
+     "text": "1.4b Leonardo da Vinci",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-10-19-3",
+     "text": "1.4b Da Vinci, The Last Supper",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 10,
+   "dateRange": "October 26 - 30",
+   "start": "2026-10-26",
+   "end": "2026-10-30",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2026-10-26-0",
+     "text": "1.4c Who was Michelangelo?",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-10-26-1",
+     "text": "1.4c Michelangelo, David",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-10-26-2",
+     "text": "1.4c Michelangelo, Ceiling of the Sistine Chapel",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-10-26-3",
+     "text": "1.4d An Introduction to the Northern Renaissance in the Sixteenth Century",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-10-26-4",
+     "text": "1.4d Albrecht Dürer, Self Portrait (1500)",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 11,
+   "dateRange": "November 2 - 6",
+   "start": "2026-11-02",
+   "end": "2026-11-06",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2026-11-02-0",
+     "text": "1.4d Raphael, School of Athens",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-11-02-1",
+     "text": "1.4e Mannerism, an introduction",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-11-02-2",
+     "text": "1.4e Pontormo, The Entombment of Christ",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-11-02-3",
+     "text": "1.4f Renaissance Woman: Isabella d’Este",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-11-02-4",
+     "text": "1.4f Isabella d’Este Archive: Virtual Studio",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 12,
+   "dateRange": "November 9 - 13",
+   "start": "2026-11-09",
+   "end": "2026-11-13",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Wednesday · Veterans Day",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2026-11-09-0",
+     "text": "1.5 Renaissances of the Islamic World: The Art of the Safavids & the Ottomans in the 16th & 17th Century",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-11-09-1",
+     "text": "1.5a Arts of the Islamic World",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-11-09-2",
+     "text": "1.5a Hagia Sophia",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-11-09-3",
+     "text": "1.5b Introduction to the Court Carpets of the Ottoman, Safavid, and Mughal Empires",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 13,
+   "dateRange": "November 16 - 20",
+   "start": "2026-11-16",
+   "end": "2026-11-20",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2026-11-16-0",
+     "text": "1.5b The Ardabil Carpet",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-11-16-1",
+     "text": "1.5c The Safavids, an introduction",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-11-16-2",
+     "text": "1.5c Qa'a: The Damascus Room",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-11-16-3",
+     "text": "1.6 The Mughal Empire and the Mayak Dynasty in the 16th & 17th Century",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-11-16-4",
+     "text": "1.6a Hindu Temples",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 14,
+   "dateRange": "November 23 - 27",
+   "start": "2026-11-23",
+   "end": "2026-11-27",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NO TUTORIALS · No school Wed.- Fri.",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2026-11-23-0",
+     "text": "1.6b Art & Architecture of Vijayanagara",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-11-23-1",
+     "text": "1.6c The Taj Mahal",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 15,
+   "dateRange": "November 30 - December 4",
+   "start": "2026-11-30",
+   "end": "2026-12-04",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2026-11-30-0",
+     "text": "1.7 Joseon Dynasty (Korea), the Ming Dynasty (China), & the Muromachi Period (Japan) 15th-17th Centuries",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-11-30-1",
+     "text": "1.7a Zen Buddhism",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-11-30-2",
+     "text": "1.8 Europe Invades the Americas",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-11-30-3",
+     "text": "1.8a Missions & Murals in New Spain",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-11-30-4",
+     "text": "1.8b The Medici Collect the Americas",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 16,
+   "dateRange": "December 7 - 11",
+   "start": "2026-12-07",
+   "end": "2026-12-11",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2026-12-07-0",
+     "text": "1.9 Empires & Transculturalism in Western & Eastern Africa, 15th-17th Centuries",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-12-07-1",
+     "text": "1.9a Aesthetics",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-12-07-2",
+     "text": "1.9b An Ethiopian Icon",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-12-07-3",
+     "text": "1.9b Julie Mehretu, Stadia II",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-12-07-4",
+     "text": "1.9c Ghana, El Anatsui",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 17,
+   "dateRange": "December 14 - 18",
+   "start": "2026-12-14",
+   "end": "2026-12-18",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2026-12-14-0",
+     "text": "1.9c El Anatsui, Old Man's Cloth",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-12-14-1",
+     "text": "1.9d Nigeria, Yinka Shonibare, The Swing",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-12-14-2",
+     "text": "1.9e Cross Curricular Mastery Task",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-12-14-3",
+     "text": "Visual Art Capstone Step 1",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-12-14-4",
+     "text": "Collect and Curate",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2026-12-14-5",
+     "text": "Submit Capstone Idea & Findings",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "December 21 - 25",
+   "start": "2026-12-21",
+   "end": "2026-12-25",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Winter Break"
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "December 28 - January 1",
+   "start": "2026-12-28",
+   "end": "2027-01-01",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Winter Break"
+  },
+  {
+   "weekNumber": 18,
+   "dateRange": "January 4 - 8",
+   "start": "2027-01-04",
+   "end": "2027-01-08",
+   "isBreak": false,
+   "unit": null,
+   "notes": "Students return Tuesday · (Mon. Teacher Inservice)",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2027-01-04-0",
+     "text": "Unit 2 - Experimentation, exploitation, and the negotiation of traditions, c. 1700-1900",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-01-04-1",
+     "text": "2.0 Baroque & Rococo 17th & 18th Century",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-01-04-2",
+     "text": "2.0a Italy - Bernini, David",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-01-04-3",
+     "text": "2.0b Italy - Caravaggio, Calling of St. Matthew",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-01-04-4",
+     "text": "2.0c Vermeer, Woman Holding a Balance",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 19,
+   "dateRange": "January 11 - 15",
+   "start": "2027-01-11",
+   "end": "2027-01-15",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2027-01-11-0",
+     "text": "2.0d Spain & Portugal - Valazquez, Las Meninas",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-01-11-1",
+     "text": "2.0e France - Versailles",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-01-11-2",
+     "text": "2.0f Rococo Art",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-01-11-3",
+     "text": "2.0f Antoine Watteau, Pilgrimage to Cythera",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-01-11-4",
+     "text": "2.0f Fragonard, The Swing",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 20,
+   "dateRange": "January 18 - 22",
+   "start": "2027-01-18",
+   "end": "2027-01-22",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · MLK Day · NWEA Testing NWEA testing in all live MS, HS Math, & Seminar sessons",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2027-01-18-0",
+     "text": "2.0g Neoclassicism",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-01-18-1",
+     "text": "2.0g David's Oath of the Horatii",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-01-18-2",
+     "text": "2.1 Romanticism",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-01-18-3",
+     "text": "2.1a Romanticism in France",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 21,
+   "dateRange": "January 25 - 29",
+   "start": "2027-01-25",
+   "end": "2027-01-29",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2027-01-25-0",
+     "text": "2.1a Gros, Napoleon Bonaparte in Jaffa",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-01-25-1",
+     "text": "2.1a Ingre's La Grande Odalisque",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-01-25-2",
+     "text": "2.1a Géricault, Raft of the Medusa",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-01-25-3",
+     "text": "2.1a Delacroix, Liberty Leading the People",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-01-25-4",
+     "text": "2.1b Spain: Goya",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 22,
+   "dateRange": "February 1 - 5",
+   "start": "2027-02-01",
+   "end": "2027-02-05",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2027-02-01-0",
+     "text": "2.1c England: Romanticism & The Victorian Era",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-02-01-1",
+     "text": "2.1c Henry Fuseli, The Nightmare",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-02-01-2",
+     "text": "2.1c Constable, View on the Stour near Dedham",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-02-01-3",
+     "text": "2.1c JMW Turner",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-02-01-4",
+     "text": "2.1d Germany: Friedrich",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 23,
+   "dateRange": "February 8 - 12",
+   "start": "2027-02-08",
+   "end": "2027-02-12",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Friday · Teacher Inservice",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2027-02-08-0",
+     "text": "2.1e Culture & Depictions",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-02-08-1",
+     "text": "2.2 West and Southwestern Art of the U.S., 1800–early 20th century",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-02-08-2",
+     "text": "2.2a Plains and Plateau Tribes",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-02-08-3",
+     "text": "2.2a Custer’s Last Stand, a Lakota view",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 24,
+   "dateRange": "February 15 - 19",
+   "start": "2027-02-15",
+   "end": "2027-02-19",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · Presidents Day",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2027-02-15-0",
+     "text": "2.2a Southwestern Cultures Presentations",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-02-15-1",
+     "text": "2.3 Northwest Coastal and Arctic/Subarctic Art",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-02-15-2",
+     "text": "2.3a Northwest Coastal and Arctic/Subarctic Art",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-02-15-3",
+     "text": "2.4 Introduction to Japan",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 25,
+   "dateRange": "February 22 - 26",
+   "start": "2027-02-22",
+   "end": "2027-02-26",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2027-02-22-0",
+     "text": "2.4a Nara Period & Todai-ji",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-02-22-1",
+     "text": "2.4b Heian Period & Ryoanji",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-02-22-2",
+     "text": "2.4c Edo Period",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-02-22-3",
+     "text": "2.5 South Asia",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-02-22-4",
+     "text": "2.5a Studying South Asian Art",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 26,
+   "dateRange": "March 1 - 5",
+   "start": "2027-03-01",
+   "end": "2027-03-05",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2027-03-01-0",
+     "text": "2.6 Art of Modern Life: Impressionism and Beyond",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-03-01-1",
+     "text": "2.6a Art and the French State",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-03-01-2",
+     "text": "2.6b Realism",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-03-01-3",
+     "text": "2.6c Impressionism",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-03-01-4",
+     "text": "2.6d Post Impressionism",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "March 8 - 12",
+   "start": "2027-03-08",
+   "end": "2027-03-12",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Spring Break"
+  },
+  {
+   "weekNumber": 27,
+   "dateRange": "March 15 - 19",
+   "start": "2027-03-15",
+   "end": "2027-03-19",
+   "isBreak": false,
+   "unit": null,
+   "notes": "Students return Tuesday · (Mon. Teacher In-Service)",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2027-03-15-0",
+     "text": "2.7 Art Nouveau",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-03-15-1",
+     "text": "2.7a Art Nouveau",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-03-15-2",
+     "text": "Visual Art Capstone Step 2",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-03-15-3",
+     "text": "Submit Exhibition Plan & Narrative",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-03-15-4",
+     "text": "Unit 3 - Moving toward the world of today 1900-present",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-03-15-5",
+     "text": "3.0 Modern Art & Primitivism",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 28,
+   "dateRange": "March 22 - 26",
+   "start": "2027-03-22",
+   "end": "2027-03-26",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing HS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2027-03-22-0",
+     "text": "3.0a Primitivism in Modern Art",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-03-22-1",
+     "text": "3.1 Fauvism",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-03-22-2",
+     "text": "3.1a Monet, The Gare Saint-Lazare",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-03-22-3",
+     "text": "3.2 Cubism",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 29,
+   "dateRange": "March 29 - April 2",
+   "start": "2027-03-29",
+   "end": "2027-04-02",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing HS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2027-03-29-0",
+     "text": "3.2a Braque, The Portuguese",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-03-29-1",
+     "text": "3.3 Brazilian Modernism",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-03-29-2",
+     "text": "3.3a Tarsila do Amaral, Abaporu",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-03-29-3",
+     "text": "3.4 Dada",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 30,
+   "dateRange": "April 5 - 9",
+   "start": "2027-04-05",
+   "end": "2027-04-09",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2027-04-05-0",
+     "text": "3.4a Duchamp, The Fountain",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-04-05-1",
+     "text": "3.5 Surrealism",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-04-05-2",
+     "text": "3.5a Meret Oppenheim, Object",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-04-05-3",
+     "text": "3.5b Surrealism & Women",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-04-05-4",
+     "text": "3.5c Frida Kahlo",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 31,
+   "dateRange": "April 12 - 16",
+   "start": "2027-04-12",
+   "end": "2027-04-16",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing MS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2027-04-12-0",
+     "text": "3.5d Mexican Muralism",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-04-12-1",
+     "text": "3.6 Abstraction",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-04-12-2",
+     "text": "3.7 Photography in the 20th Century",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-04-12-3",
+     "text": "3.7a Shirin Neshat",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-04-12-4",
+     "text": "3.7b Dorothea Lange & Poverty in America",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 32,
+   "dateRange": "April 19 - 23",
+   "start": "2027-04-19",
+   "end": "2027-04-23",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing MS · No school Monday · (Teacher In-Service)",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2027-04-19-0",
+     "text": "3.8 Contemporary Art & Minimalism",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-04-19-1",
+     "text": "3.8a Robert Smithson, Spiral Jetty",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-04-19-2",
+     "text": "3.9 Pop Art",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-04-19-3",
+     "text": "3.9a Andy Warhol",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 33,
+   "dateRange": "April 26 - 30",
+   "start": "2027-04-26",
+   "end": "2027-04-30",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing MS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2027-04-26-0",
+     "text": "3.10 Performance & Conceptual Art",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-04-26-1",
+     "text": "3.10a Marina Abramović",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-04-26-2",
+     "text": "3.10b Ai Weiwei",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 34,
+   "dateRange": "May 3 - 7",
+   "start": "2027-05-03",
+   "end": "2027-05-07",
+   "isBreak": false,
+   "unit": null,
+   "notes": "Last day for seniors Fri.",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2027-05-03-0",
+     "text": "Visual Art Capstone Step 3",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-05-03-1",
+     "text": "Exhibition Presentation",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 35,
+   "dateRange": "May 10 - 14",
+   "start": "2027-05-10",
+   "end": "2027-05-14",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NWEA testing in all live MS, HS Math, & Seminar sessons",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2027-05-10-0",
+     "text": "Submit Exhibition Responses & Feedback",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-05-10-1",
+     "text": "Visual Art Capstone Step 4",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "art-history-2027-05-10-2",
+     "text": "Submit Plan for Artistic Response",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 36,
+   "dateRange": "May 17 - 21",
+   "start": "2027-05-17",
+   "end": "2027-05-21",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NO TUTORIALS · No School Friday",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "art-history-2027-05-17-0",
+     "text": "Submit Final Original Artwork",
+     "group": null,
+     "optional": false
+    }
+   ]
+  }
+ ]
+}

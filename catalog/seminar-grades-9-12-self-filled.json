@@ -1,0 +1,13 @@
+{
+ "id": "seminar-grades-9-12-self-filled",
+ "name": "Seminar",
+ "variant": null,
+ "subject": "Seminar",
+ "description": "Self-paced: you fill in your own tasks all year, week by week.",
+ "relatedTo": null,
+ "relation": null,
+ "version": 1,
+ "sourceTab": "Seminar 1-4",
+ "weeks": [],
+ "manual": true
+}

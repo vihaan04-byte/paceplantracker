@@ -1,0 +1,1185 @@
+{
+ "id": "humanities-i",
+ "name": "Humanities I",
+ "variant": null,
+ "subject": "Humanities",
+ "description": null,
+ "relatedTo": null,
+ "relation": null,
+ "version": 1,
+ "sourceTab": "Humanities I ",
+ "weeks": [
+  {
+   "weekNumber": 1,
+   "dateRange": "August 17 - 21",
+   "start": "2026-08-17",
+   "end": "2026-08-21",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "humanities-i-2026-08-17-0",
+     "text": "Start Here Module & Academic Integrity",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-08-17-1",
+     "text": "0.1 Your Definition of Humanities Discussion",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-08-17-2",
+     "text": "0.2 KA Lesson: History and Prehistory",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-08-17-3",
+     "text": "0.3 DE Investigation: Earliest Humans",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 2,
+   "dateRange": "August 24 - 28",
+   "start": "2026-08-24",
+   "end": "2026-08-28",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": "📚Choose your book for Book Talk #1 and start reading",
+   "tasks": [
+    {
+     "id": "humanities-i-2026-08-24-0",
+     "text": "0.4 Quick Write: What Do You Think?",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-08-24-1",
+     "text": "0.5 NP Activity Civilizations",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-08-24-2",
+     "text": "1.1 Assignment: Summarizing",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-08-24-3",
+     "text": "1.2 KA Lesson: Neolithic Revolution and Birth of Agriculture",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 3,
+   "dateRange": "August 31 - September 4",
+   "start": "2026-08-31",
+   "end": "2026-09-04",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "humanities-i-2026-08-31-0",
+     "text": "1.3 DE Ancient Mesopotamia Lesson & Notes",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-08-31-1",
+     "text": "1.4 DE Ancient Egypt Lesson & Notes",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-08-31-2",
+     "text": "1.5 DE Investigation: Geography of Egypt",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 4,
+   "dateRange": "September 7 - 11",
+   "start": "2026-09-07",
+   "end": "2026-09-11",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": "💡 Start planning for your mastery project",
+   "tasks": [
+    {
+     "id": "humanities-i-2026-09-07-0",
+     "text": "1.6 KA Lesson: Ancient India",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-09-07-1",
+     "text": "1.7 KA Lesson: Ancient Americas",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-09-07-2",
+     "text": "1.8 DE Ancient China Lesson & Notes",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 5,
+   "dateRange": "September 14 - 18",
+   "start": "2026-09-14",
+   "end": "2026-09-18",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": "💬 Start on a grammar unit",
+   "tasks": [
+    {
+     "id": "humanities-i-2026-09-14-0",
+     "text": "1.9 DE Investigation: Geography of India",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-09-14-1",
+     "text": "1.10 DE Ancient Civilizations of Mexico and South America Lesson & Notes",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-09-14-2",
+     "text": "1.11 DE Investigation: Geography of Africa",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-09-14-3",
+     "text": "1.12 Ancient Civilizations Discussion",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 6,
+   "dateRange": "September 21 - 25",
+   "start": "2026-09-21",
+   "end": "2026-09-25",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "humanities-i-2026-09-21-0",
+     "text": "1.13 Writing Artifact: Summary & Analysis",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-09-21-1",
+     "text": "1.14 Mastery Project",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 7,
+   "dateRange": "September 28 - October 2",
+   "start": "2026-09-28",
+   "end": "2026-10-02",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "humanities-i-2026-09-28-0",
+     "text": "KA Grammar #1",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-09-28-1",
+     "text": "2.1 DE Investigation: Geography of Ancient Greece",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-09-28-2",
+     "text": "2.2 DE Ancient Greece Lesson & Notes",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-09-28-3",
+     "text": "2.3 KA Lesson: Greek Society and Culture",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 8,
+   "dateRange": "October 5 - 9",
+   "start": "2026-10-05",
+   "end": "2026-10-09",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "humanities-i-2026-10-05-0",
+     "text": "2.4 DE Investigation: Greek Society",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-10-05-1",
+     "text": "2.5 DE Investigation: Temple of Apollo at Delphi",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-10-05-2",
+     "text": "Book Talk #1",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "October 12 - 16",
+   "start": "2026-10-12",
+   "end": "2026-10-16",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "tasks": [],
+   "lookAhead": null,
+   "label": "Fall Break"
+  },
+  {
+   "weekNumber": 9,
+   "dateRange": "October 19 - 23",
+   "start": "2026-10-19",
+   "end": "2026-10-23",
+   "isBreak": false,
+   "unit": "FALL BREAK",
+   "notes": null,
+   "lookAhead": "📚Choose your book for Book Talk #2 and start reading\n💡Start planning for your mastery project",
+   "tasks": [
+    {
+     "id": "humanities-i-2026-10-19-0",
+     "text": "2.6 KA Lesson: The Rise and Fall of Empires",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-10-19-1",
+     "text": "2.7 Discussion: How Great Was Alexander?",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-10-19-2",
+     "text": "2.8 DE Ancient Rome Lesson & Notes",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 10,
+   "dateRange": "October 26 - 30",
+   "start": "2026-10-26",
+   "end": "2026-10-30",
+   "isBreak": false,
+   "unit": "FALL BREAK",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "humanities-i-2026-10-26-0",
+     "text": "2.9 DE Investigation: All Roads Lead to Rome",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-10-26-1",
+     "text": "2.10 DE Investigation: Transportation & Trade",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-10-26-2",
+     "text": "2.11 DE Lesson Aqueducts & Colosseum",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-10-26-3",
+     "text": "2.12 DE Lesson The Harder They Fall",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 11,
+   "dateRange": "November 2 - 6",
+   "start": "2026-11-02",
+   "end": "2026-11-06",
+   "isBreak": false,
+   "unit": "FALL BREAK",
+   "notes": null,
+   "lookAhead": "💬Start on a grammar unit",
+   "tasks": [
+    {
+     "id": "humanities-i-2026-11-02-0",
+     "text": "2.13 Writing Artifact: Greek & Roman Myths",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-11-02-1",
+     "text": "2.14 Mastery Project",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 12,
+   "dateRange": "November 9 - 13",
+   "start": "2026-11-09",
+   "end": "2026-11-13",
+   "isBreak": false,
+   "unit": "FALL BREAK",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "humanities-i-2026-11-09-0",
+     "text": "3.1 NP Assignment: Judaism",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-11-09-1",
+     "text": "3.2 KA Lesson: Judaism Develops",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-11-09-2",
+     "text": "3.3 DE Hanukkah Lesson & Notes",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-11-09-3",
+     "text": "N1-NP: Narrative Writing Assignment",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 13,
+   "dateRange": "November 16 - 20",
+   "start": "2026-11-16",
+   "end": "2026-11-20",
+   "isBreak": false,
+   "unit": "FALL BREAK",
+   "notes": null,
+   "lookAhead": "✍️Start writng your Narrative",
+   "tasks": [
+    {
+     "id": "humanities-i-2026-11-16-0",
+     "text": "N1-NP: Dialogue",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-11-16-1",
+     "text": "3.4 NP Assignment: Christianity",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-11-16-2",
+     "text": "3.5 KA Lesson: Christianity in the Roman Empire",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-11-16-3",
+     "text": "3.6 DE Investigation: New Religion Takes Wing",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 14,
+   "dateRange": "November 23 - 27",
+   "start": "2026-11-23",
+   "end": "2026-11-27",
+   "isBreak": false,
+   "unit": "FALL BREAK",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "humanities-i-2026-11-23-0",
+     "text": "3.7 KA Lesson: Hinduism & Buddhism",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-11-23-1",
+     "text": "Grammar #2",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 15,
+   "dateRange": "November 30 - December 4",
+   "start": "2026-11-30",
+   "end": "2026-12-04",
+   "isBreak": false,
+   "unit": "FALL BREAK",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "humanities-i-2026-11-30-0",
+     "text": "N5: Narrative Writing Submission",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-11-30-1",
+     "text": "3.8 NP Hinduism and Buddhism",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 16,
+   "dateRange": "December 7 - 11",
+   "start": "2026-12-07",
+   "end": "2026-12-11",
+   "isBreak": false,
+   "unit": "FALL BREAK",
+   "notes": null,
+   "lookAhead": "💡 Start planning for your mastery project",
+   "tasks": [
+    {
+     "id": "humanities-i-2026-12-07-0",
+     "text": "3.9 DE Diwali Lesson &Notes",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-12-07-1",
+     "text": "3.10 DE Investigation: Roots of Islam",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-12-07-2",
+     "text": "3.11 KA Lesson: Introduction to Islam",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-12-07-3",
+     "text": "3.12 Quick Write: Islam",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 17,
+   "dateRange": "December 14 - 18",
+   "start": "2026-12-14",
+   "end": "2026-12-18",
+   "isBreak": false,
+   "unit": "FALL BREAK",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "humanities-i-2026-12-14-0",
+     "text": "3.13 DE Lesson: Ramadan",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-12-14-1",
+     "text": "3.14 Discussion: Sikhism",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2026-12-14-2",
+     "text": "Book Talk #2",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "December 21 - 25",
+   "start": "2026-12-21",
+   "end": "2026-12-25",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "tasks": [],
+   "lookAhead": null,
+   "label": "Winter Break"
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "December 28 - January 1",
+   "start": "2026-12-28",
+   "end": "2027-01-01",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "tasks": [],
+   "lookAhead": null,
+   "label": "Winter Break"
+  },
+  {
+   "weekNumber": 18,
+   "dateRange": "January 4 - 8",
+   "start": "2027-01-04",
+   "end": "2027-01-08",
+   "isBreak": false,
+   "unit": "WINTER BREAK",
+   "notes": null,
+   "lookAhead": "📚 Choose your book for Book Talk #3 and start reading",
+   "tasks": [
+    {
+     "id": "humanities-i-2027-01-04-0",
+     "text": "3.15Writing Artifact",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-01-04-1",
+     "text": "3.16 Mastery Project",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 19,
+   "dateRange": "January 11 - 15",
+   "start": "2027-01-11",
+   "end": "2027-01-15",
+   "isBreak": false,
+   "unit": "WINTER BREAK",
+   "notes": null,
+   "lookAhead": "💬 Start on a grammar unit",
+   "tasks": [
+    {
+     "id": "humanities-i-2027-01-11-0",
+     "text": "4.1 KA Lesson: Byzantine Empire",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-01-11-1",
+     "text": "4.2 OER Christendom & Byzantium",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-01-11-2",
+     "text": "4.3 Quick Write: Byzantine Influence",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-01-11-3",
+     "text": "4.4 KA Lesson: European Middle Ages",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 20,
+   "dateRange": "January 18 - 22",
+   "start": "2027-01-18",
+   "end": "2027-01-22",
+   "isBreak": false,
+   "unit": "WINTER BREAK",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "humanities-i-2027-01-18-0",
+     "text": "E1-NP: Expository Writing Assignment",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-01-18-1",
+     "text": "E1-NP: Signal Phrases and Citations",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-01-18-2",
+     "text": "4.5 DE Medieval Europe Lesson & notes",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 21,
+   "dateRange": "January 25 - 29",
+   "start": "2027-01-25",
+   "end": "2027-01-29",
+   "isBreak": false,
+   "unit": "WINTER BREAK",
+   "notes": null,
+   "lookAhead": "💡Start planning for your mastery project",
+   "tasks": [
+    {
+     "id": "humanities-i-2027-01-25-0",
+     "text": "E2: Topic & Research Question",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-01-25-1",
+     "text": "4.6 NP Lesson: Middle Ages & Systems of Government",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-01-25-2",
+     "text": "4.7 KA Lesson: Rise of Islam",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-01-25-3",
+     "text": "4.8 NP Islamic Empires",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-01-25-4",
+     "text": "Grammar #3",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 22,
+   "dateRange": "February 1 - 5",
+   "start": "2027-02-01",
+   "end": "2027-02-05",
+   "isBreak": false,
+   "unit": "WINTER BREAK",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "humanities-i-2027-02-01-0",
+     "text": "E3: Research & Works Cited",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-02-01-1",
+     "text": "4.9 Discussion: Islamic Technology",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-02-01-2",
+     "text": "4.10 KA Lesson: Great Schism & the Crusades",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-02-01-3",
+     "text": "4.11 NP Crusades: Cause & Effect",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 23,
+   "dateRange": "February 8 - 12",
+   "start": "2027-02-08",
+   "end": "2027-02-12",
+   "isBreak": false,
+   "unit": "WINTER BREAK",
+   "notes": null,
+   "lookAhead": "✍️ Work on your Expository Essay",
+   "tasks": [
+    {
+     "id": "humanities-i-2027-02-08-0",
+     "text": "E4: Thesis & Outline",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-02-08-1",
+     "text": "4.12 KA Lesson: Mongols, S. China, & Medieval Japan",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-02-08-2",
+     "text": "4.13 NP Mongolian Queen",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 24,
+   "dateRange": "February 15 - 19",
+   "start": "2027-02-15",
+   "end": "2027-02-19",
+   "isBreak": false,
+   "unit": "WINTER BREAK",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "humanities-i-2027-02-15-0",
+     "text": "E5: Expository Essay Best Draft",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-02-15-1",
+     "text": "4.14 NP Rise & Fall of Mongol Empire",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 25,
+   "dateRange": "February 22 - 26",
+   "start": "2027-02-22",
+   "end": "2027-02-26",
+   "isBreak": false,
+   "unit": "WINTER BREAK",
+   "notes": null,
+   "lookAhead": "💬 Start on a grammar unit",
+   "tasks": [
+    {
+     "id": "humanities-i-2027-02-22-0",
+     "text": "4.15 Writing Artifact: King Arthur Comparison",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-02-22-1",
+     "text": "4.16 Mastery Project",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 26,
+   "dateRange": "March 1 - 5",
+   "start": "2027-03-01",
+   "end": "2027-03-05",
+   "isBreak": false,
+   "unit": "WINTER BREAK",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "humanities-i-2027-03-01-0",
+     "text": "Book Talk #3",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-03-01-1",
+     "text": "5.1 NP Lesson: The Renaissance",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-03-01-2",
+     "text": "5.2 DE Lesson: Tour of Renaissance Europe",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "March 8 - 12",
+   "start": "2027-03-08",
+   "end": "2027-03-12",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "tasks": [],
+   "lookAhead": null,
+   "label": "Spring Break"
+  },
+  {
+   "weekNumber": 27,
+   "dateRange": "March 15 - 19",
+   "start": "2027-03-15",
+   "end": "2027-03-19",
+   "isBreak": false,
+   "unit": "SPRING BREAK",
+   "notes": null,
+   "lookAhead": "📚 Choose your book for Book Talk #4 and start reading",
+   "tasks": [
+    {
+     "id": "humanities-i-2027-03-15-0",
+     "text": "P1-NP: Persuasive Writing Assignment",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-03-15-1",
+     "text": "P1-NP: Transitions",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-03-15-2",
+     "text": "P2: Topic & Research Question",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-03-15-3",
+     "text": "5.3 NP Lesson: Renaissance: Art, Science, & Education",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 28,
+   "dateRange": "March 22 - 26",
+   "start": "2027-03-22",
+   "end": "2027-03-26",
+   "isBreak": false,
+   "unit": "SPRING BREAK",
+   "notes": null,
+   "lookAhead": "💡Start planning for your mastery project",
+   "tasks": [
+    {
+     "id": "humanities-i-2027-03-22-0",
+     "text": "P3: Research & Works Cited",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-03-22-1",
+     "text": "5.4 Discussion: School of Athens",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-03-22-2",
+     "text": "5.5 NP Lesson: Text Structure",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-03-22-3",
+     "text": "Grammar #4",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 29,
+   "dateRange": "March 29 - April 2",
+   "start": "2027-03-29",
+   "end": "2027-04-02",
+   "isBreak": false,
+   "unit": "SPRING BREAK",
+   "notes": null,
+   "lookAhead": "💬Start on a grammar unit\n✍️ Work on your Persuasive Essay",
+   "tasks": [
+    {
+     "id": "humanities-i-2027-03-29-0",
+     "text": "P4: Thesis & Outline",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-03-29-1",
+     "text": "5.6 Quick Write Mona Lisa",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-03-29-2",
+     "text": "5.7 NP Lesson: The Scientific Revolution",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-03-29-3",
+     "text": "5.8 Discussion: Scientific Revolution",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 30,
+   "dateRange": "April 5 - 9",
+   "start": "2027-04-05",
+   "end": "2027-04-09",
+   "isBreak": false,
+   "unit": "SPRING BREAK",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "humanities-i-2027-04-05-0",
+     "text": "P5: Persuasive Essay Best Draft",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-04-05-1",
+     "text": "5.9 NP Lesson: The Enlightenment",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 31,
+   "dateRange": "April 12 - 16",
+   "start": "2027-04-12",
+   "end": "2027-04-16",
+   "isBreak": false,
+   "unit": "SPRING BREAK",
+   "notes": null,
+   "lookAhead": null,
+   "autoSplit": true,
+   "tasks": [
+    {
+     "id": "humanities-i-2027-04-12-0",
+     "text": "5.10 Writing Artifact: Poetry Analysis",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-04-12-1",
+     "text": "5.11 Mastery Project",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 32,
+   "dateRange": "April 19 - 23",
+   "start": "2027-04-19",
+   "end": "2027-04-23",
+   "isBreak": false,
+   "unit": "SPRING BREAK",
+   "notes": "Combined with previous week in the source plan",
+   "lookAhead": null,
+   "autoSplit": true,
+   "tasks": [
+    {
+     "id": "humanities-i-2027-04-19-0",
+     "text": "Grammar #5",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-04-19-1",
+     "text": "6.1 KA Lesson: Environment & Trade",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 33,
+   "dateRange": "April 26 - 30",
+   "start": "2027-04-26",
+   "end": "2027-04-30",
+   "isBreak": false,
+   "unit": "SPRING BREAK",
+   "notes": null,
+   "lookAhead": "💡Start planning for your mastery project",
+   "tasks": [
+    {
+     "id": "humanities-i-2027-04-26-0",
+     "text": "6.2 KA Lesson: Human Migration",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-04-26-1",
+     "text": "6.3 KA Lesson: New Trading Cities",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-04-26-2",
+     "text": "6.4 KA Lesson: Cultural Interactions & Trade Routes",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-04-26-3",
+     "text": "6.5 Discussion: Valuable Exports & Trade",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-04-26-4",
+     "text": "6.6 KA Lesson: Financial Institutions",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 34,
+   "dateRange": "May 3 - 7",
+   "start": "2027-05-03",
+   "end": "2027-05-07",
+   "isBreak": false,
+   "unit": "SPRING BREAK",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "humanities-i-2027-05-03-0",
+     "text": "Book Talk #4",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-05-03-1",
+     "text": "6.7 KA Lesson: Disease and Demography",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-05-03-2",
+     "text": "6.8 DE Lesson: Black Death",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-05-03-3",
+     "text": "6.9 Quick Write: Black Death",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 35,
+   "dateRange": "May 10 - 14",
+   "start": "2027-05-10",
+   "end": "2027-05-14",
+   "isBreak": false,
+   "unit": "SPRING BREAK",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "humanities-i-2027-05-10-0",
+     "text": "6.10 Writing Artifact: Analyzing Data",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-05-10-1",
+     "text": "6.11 Mastery Project",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 36,
+   "dateRange": "May 17 - 21",
+   "start": "2027-05-17",
+   "end": "2027-05-21",
+   "isBreak": false,
+   "unit": "SPRING BREAK",
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "humanities-i-2027-05-17-0",
+     "text": "Last week of School",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-05-17-1",
+     "text": "Resubmit assignments for proficiency or mastery",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "humanities-i-2027-05-17-2",
+     "text": "Complete any assignments that are In Progress",
+     "group": null,
+     "optional": false
+    }
+   ]
+  }
+ ]
+}

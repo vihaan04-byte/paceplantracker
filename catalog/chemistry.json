@@ -1,0 +1,1681 @@
+{
+ "id": "chemistry",
+ "name": "Chemistry",
+ "variant": null,
+ "subject": "Science",
+ "description": null,
+ "relatedTo": null,
+ "relation": null,
+ "version": 1,
+ "sourceTab": "Chemistry",
+ "weeks": [
+  {
+   "weekNumber": 1,
+   "dateRange": "August 17 - 21",
+   "start": "2026-08-17",
+   "end": "2026-08-21",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2026-08-17-0",
+     "text": "1.1  Scope of Chemistry",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-08-17-1",
+     "text": "1.2  History of Chemistry",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-08-17-2",
+     "text": "1.3  Energy in Chemistry",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-08-17-3",
+     "text": "1.4  SI Base Units",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-08-17-4",
+     "text": "1.5  Metric Prefixes",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 2,
+   "dateRange": "August 24 - 28",
+   "start": "2026-08-24",
+   "end": "2026-08-28",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2026-08-24-0",
+     "text": "1.6  Metric Unit Conversions",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-08-24-1",
+     "text": "1.7  Dimensional Analysis",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-08-24-2",
+     "text": "1.8  Significant Figures",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-08-24-3",
+     "text": "1.9  Accuracy and Precision",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 3,
+   "dateRange": "August 31 - September 4",
+   "start": "2026-08-31",
+   "end": "2026-09-04",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NWEA testing in all live MS, HS Math, & Seminar sessons",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2026-08-31-0",
+     "text": "2.1  Matter, Mass, and Volume",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-08-31-1",
+     "text": "2.2  Pure Substance",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-08-31-2",
+     "text": "2.3  Physical Properties",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-08-31-3",
+     "text": "2.4  Extensive and Intensive Properties",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-08-31-4",
+     "text": "2.5  States of Matter",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-08-31-5",
+     "text": "2.6  Physical Change",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-08-31-6",
+     "text": "LAB 1 - Steel Wool Rust",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 4,
+   "dateRange": "September 7 - 11",
+   "start": "2026-09-07",
+   "end": "2026-09-11",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · Labor Day",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2026-09-07-0",
+     "text": "2.7  Element",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-09-07-1",
+     "text": "2.8  Compound",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-09-07-2",
+     "text": "2.9  Chemical Reaction",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-09-07-3",
+     "text": "2.10  Chemical Change",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-09-07-4",
+     "text": "2.11  Chemical Symbols and Formulas",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 5,
+   "dateRange": "September 14 - 18",
+   "start": "2026-09-14",
+   "end": "2026-09-18",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2026-09-14-0",
+     "text": "3.1  Alchemy",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-09-14-1",
+     "text": "3.2  Democritus' Idea of the Atom",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-09-14-2",
+     "text": "3.3  Law of Conservation of Mass",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-09-14-3",
+     "text": "3.4  Law of Multiple Proportions",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-09-14-4",
+     "text": "3.5  Law of Definite Proportions",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 6,
+   "dateRange": "September 21 - 25",
+   "start": "2026-09-21",
+   "end": "2026-09-25",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2026-09-21-0",
+     "text": "3.6  Mass Ratio Calculation",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-09-21-1",
+     "text": "3.7  Dalton's Atomic Theory",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-09-21-2",
+     "text": "3.8  Atom",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-09-21-3",
+     "text": "3.9  Electron",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-09-21-4",
+     "text": "3.10  Proton",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-09-21-5",
+     "text": "3.11  Neutron",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 7,
+   "dateRange": "September 28 - October 2",
+   "start": "2026-09-28",
+   "end": "2026-10-02",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2026-09-28-0",
+     "text": "3.12  Cathode Ray Tube",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-09-28-1",
+     "text": "3.13  Oil Drop Experiment",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-09-28-2",
+     "text": "3.14  Plum Pudding Atomic Model",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-09-28-3",
+     "text": "3.15  Gold Foil Experiment",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-09-28-4",
+     "text": "LAB 2 - Baking Soda Heating",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 8,
+   "dateRange": "October 5 - 9",
+   "start": "2026-10-05",
+   "end": "2026-10-09",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2026-10-05-0",
+     "text": "3.16  Atomic Nucleus",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-10-05-1",
+     "text": "3.17  Atomic Number",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-10-05-2",
+     "text": "3.18  Mass Number",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-10-05-3",
+     "text": "3.19  Isotope",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-10-05-4",
+     "text": "3.20  Atomic Mass Unit",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "October 12 - 16",
+   "start": "2026-10-12",
+   "end": "2026-10-16",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Fall Break"
+  },
+  {
+   "weekNumber": 9,
+   "dateRange": "October 19 - 23",
+   "start": "2026-10-19",
+   "end": "2026-10-23",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · Teacher Inservice",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2026-10-19-0",
+     "text": "4.1  Electromagnetic Spectrum",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-10-19-1",
+     "text": "4.2  Wavelength and Frequency Calculations",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-10-19-2",
+     "text": "4.3  Quantization of Energy",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-10-19-3",
+     "text": "4.4  Photoelectric Effect",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-10-19-4",
+     "text": "4.5  Atomic Emission Spectra",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-10-19-5",
+     "text": "Design Your Own Lab: Check #1",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 10,
+   "dateRange": "October 26 - 30",
+   "start": "2026-10-26",
+   "end": "2026-10-30",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2026-10-26-0",
+     "text": "4.6  Bohr's Atomic Model",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-10-26-1",
+     "text": "4.7  Spectral Lines of Hydrogen",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-10-26-2",
+     "text": "4.8  de Broglie Wave Equation",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-10-26-3",
+     "text": "4.9  Quantum Mechanics",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-10-26-4",
+     "text": "4.10  Heisenberg Uncertainty Principle",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 11,
+   "dateRange": "November 2 - 6",
+   "start": "2026-11-02",
+   "end": "2026-11-06",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2026-11-02-0",
+     "text": "4.11  Quantum Mechanical Atomic Model",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-11-02-1",
+     "text": "4.12  Energy Level",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-11-02-2",
+     "text": "4.13  Orbital",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-11-02-3",
+     "text": "4.14  Electron Configurations",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-11-02-4",
+     "text": "4.15  Valence Electrons",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-11-02-5",
+     "text": "4.16  Noble Gas Configuration",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 12,
+   "dateRange": "November 9 - 13",
+   "start": "2026-11-09",
+   "end": "2026-11-13",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Wesnesday · Veterans Day",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2026-11-09-0",
+     "text": "5.1  Early History of the Periodic Table",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-11-09-1",
+     "text": "5.2  Mendeleev's Periodic Table",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-11-09-2",
+     "text": "5.3  Periodic Law",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-11-09-3",
+     "text": "5.4  Modern Periodic Table",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-11-09-4",
+     "text": "LAB 3 - Salt Dissolution",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 13,
+   "dateRange": "November 16 - 20",
+   "start": "2026-11-16",
+   "end": "2026-11-20",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2026-11-16-0",
+     "text": "5.5  Metals",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-11-16-1",
+     "text": "5.6  Nonmetals",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-11-16-2",
+     "text": "5.7  Metalloids",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-11-16-3",
+     "text": "5.8  Blocks of the Periodic Table",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 14,
+   "dateRange": "November 23 - 27",
+   "start": "2026-11-23",
+   "end": "2026-11-27",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NO TUTORIALS · No school Wed.- Fri.",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2026-11-23-0",
+     "text": "5.9  Hydrogen and Alkali Metals",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-11-23-1",
+     "text": "5.10  Alkaline Earth Metals",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-11-23-2",
+     "text": "5.11  Noble Gases",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-11-23-3",
+     "text": "5.12  Halogens",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-11-23-4",
+     "text": "5.13  Transition Metals",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-11-23-5",
+     "text": "KA - Atomic Models and Periodicity",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 15,
+   "dateRange": "November 30 - December 4",
+   "start": "2026-11-30",
+   "end": "2026-12-04",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2026-11-30-0",
+     "text": "6.1  Octet Rule",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-11-30-1",
+     "text": "6.2  Electron Dot Diagrams",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-11-30-2",
+     "text": "6.3  Ionic Bond",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-11-30-3",
+     "text": "6.4  Cation",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-11-30-4",
+     "text": "6.5  Cation Formation",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-11-30-5",
+     "text": "Design Your Own Lab: Check #2",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 16,
+   "dateRange": "December 7 - 11",
+   "start": "2026-12-07",
+   "end": "2026-12-11",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2026-12-07-0",
+     "text": "6.6  Anion",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-12-07-1",
+     "text": "6.7  Anion Formation",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-12-07-2",
+     "text": "KA - Atoms, Isotopes, and Ions",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-12-07-3",
+     "text": "6.8  Transition Metal Ion Formation",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-12-07-4",
+     "text": "6.9  Ionic Crystal Structure",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-12-07-5",
+     "text": "6.10  Coordination Number",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 17,
+   "dateRange": "December 14 - 18",
+   "start": "2026-12-14",
+   "end": "2026-12-18",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2026-12-14-0",
+     "text": "6.11  Physical Properties of Ionic Compounds",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-12-14-1",
+     "text": "6.12  The Stock System of Nomenclature",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-12-14-2",
+     "text": "6.13  Naming Binary Ionic Compounds",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-12-14-3",
+     "text": "6.14  Formulas for Binary Ionic Compounds",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2026-12-14-4",
+     "text": "6.15  Polyatomic Ions - Naming and Formulas",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "December 21 - 25",
+   "start": "2026-12-21",
+   "end": "2026-12-25",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Winter Break"
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "December 28 - January 1",
+   "start": "2026-12-28",
+   "end": "2027-01-01",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Winter Break"
+  },
+  {
+   "weekNumber": 18,
+   "dateRange": "January 4 - 8",
+   "start": "2027-01-04",
+   "end": "2027-01-08",
+   "isBreak": false,
+   "unit": null,
+   "notes": "Students return Tuesday · (Mon. Teacher Inservice)",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2027-01-04-0",
+     "text": "7.1  Chemical Bond",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-01-04-1",
+     "text": "7.2  Covalent Bond",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-01-04-2",
+     "text": "7.3  Molecular Compounds",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-01-04-3",
+     "text": "7.4  Energy and Covalent Bond Formation",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-01-04-4",
+     "text": "7.5  Lewis Electron-Dot Structures",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-01-04-5",
+     "text": "LAB 4 - Microwave Water",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 19,
+   "dateRange": "January 11 - 15",
+   "start": "2027-01-11",
+   "end": "2027-01-15",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2027-01-11-0",
+     "text": "7.6  Single Covalent Bonds",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-01-11-1",
+     "text": "7.7  Multiple Covalent Bonds",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-01-11-2",
+     "text": "7.8  Coordinate Covalent Bond",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-01-11-3",
+     "text": "7.9  Covalent Bonding in Polyatomic Ions",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-01-11-4",
+     "text": "7.10  Resonance",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 20,
+   "dateRange": "January 18 - 22",
+   "start": "2027-01-18",
+   "end": "2027-01-22",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · MLK Day · NWEA Testing NWEA testing in all live MS, HS Math, & Seminar sessons",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2027-01-18-0",
+     "text": "7.11  Exceptions to the Octet Rule",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-01-18-1",
+     "text": "7.12  Binary Molecular Compounds - Naming and Formulas",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-01-18-2",
+     "text": "7.13  Bond Energy",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-01-18-3",
+     "text": "7.14  Bond Polarity",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-01-18-4",
+     "text": "7.15  Polar Molecules",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 21,
+   "dateRange": "January 25 - 29",
+   "start": "2027-01-25",
+   "end": "2027-01-29",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2027-01-25-0",
+     "text": "7.16  Van der Waals Forces",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-01-25-1",
+     "text": "7.17  Hydrogen Bonding",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-01-25-2",
+     "text": "7.18  Physical Properties and Intermolecular Forces",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-01-25-3",
+     "text": "7.19  Valence Bond Theory",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-01-25-4",
+     "text": "KA - Chemical Bonding",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 22,
+   "dateRange": "February 1 - 5",
+   "start": "2027-02-01",
+   "end": "2027-02-05",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2027-02-01-0",
+     "text": "8.1  Avogadro's Number",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-02-01-1",
+     "text": "8.2  Conversions Between Moles and Atoms",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-02-01-2",
+     "text": "8.3  Molar Mass",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-02-01-3",
+     "text": "8.4  Conversions Between Moles and Mass",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-02-01-4",
+     "text": "8.5  Conversions Between Mass and Number of Particles",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 23,
+   "dateRange": "February 8 - 12",
+   "start": "2027-02-08",
+   "end": "2027-02-12",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Friday · Teacher Inservice",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2027-02-08-0",
+     "text": "8.6  Word Equations",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-02-08-1",
+     "text": "8.7  Writing Chemical Equations",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-02-08-2",
+     "text": "8.8  Balancing Equations",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-02-08-3",
+     "text": "8.9  Combination Reactions",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-02-08-4",
+     "text": "8.10  Decomposition Reactions",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-02-08-5",
+     "text": "8.11  Combustion Reaction",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-02-08-6",
+     "text": "KA - Chemical Reactions",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-02-08-7",
+     "text": "LAB 5 - Copper Plating",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 24,
+   "dateRange": "February 15 - 19",
+   "start": "2027-02-15",
+   "end": "2027-02-19",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · Presidents Day",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2027-02-15-0",
+     "text": "8.12  Single-Replacement Reactions",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-02-15-1",
+     "text": "8.13  Everyday Stoichiometry",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-02-15-2",
+     "text": "8.14  Mole Ratios",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-02-15-3",
+     "text": "8.15  Mass-Mole Stoichiometry",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-02-15-4",
+     "text": "8.16  Mass-Mass Stoichiometry",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-02-15-5",
+     "text": "8.17  Limiting Reactant",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-02-15-6",
+     "text": "KA - Stoichiometry and the Mole",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 25,
+   "dateRange": "February 22 - 26",
+   "start": "2027-02-22",
+   "end": "2027-02-26",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2027-02-22-0",
+     "text": "9.1  Average Kinetic Energy and Temperature",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-02-22-1",
+     "text": "9.2  Surface Tension",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-02-22-2",
+     "text": "9.3  Evaporation",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-02-22-3",
+     "text": "9.4  Vapor Pressure",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-02-22-4",
+     "text": "9.5  Boiling",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-02-22-5",
+     "text": "Design Your Own Lab: Check #3",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 26,
+   "dateRange": "March 1 - 5",
+   "start": "2027-03-01",
+   "end": "2027-03-05",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2027-03-01-0",
+     "text": "9.6  Vapor Pressure Curves",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-03-01-1",
+     "text": "9.7  Melting",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-03-01-2",
+     "text": "9.8  Kinetic Molecular Theory",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-03-01-3",
+     "text": "9.9  Phase Diagrams",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-03-01-4",
+     "text": "9.10  Phase Diagram for Water",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-03-01-5",
+     "text": "KA - States of Matter",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "March 8 - 12",
+   "start": "2027-03-08",
+   "end": "2027-03-12",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Spring Break"
+  },
+  {
+   "weekNumber": 27,
+   "dateRange": "March 15 - 19",
+   "start": "2027-03-15",
+   "end": "2027-03-19",
+   "isBreak": false,
+   "unit": null,
+   "notes": "Students return Tuesday · (Mon. Teacher In-Service)",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2027-03-15-0",
+     "text": "10.1  Compressibility",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-03-15-1",
+     "text": "10.2  Factors Affecting Gas Pressure",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-03-15-2",
+     "text": "10.3  Boyle's Law",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-03-15-3",
+     "text": "10.4  Charles's Law",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-03-15-4",
+     "text": "10.5  Gay-Lussac's Law",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-03-15-5",
+     "text": "LAB 6 - Water Bottle",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 28,
+   "dateRange": "March 22 - 26",
+   "start": "2027-03-22",
+   "end": "2027-03-26",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing HS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2027-03-22-0",
+     "text": "10.6  Combined Gas Law",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-03-22-1",
+     "text": "10.7  Avogadro's Law",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-03-22-2",
+     "text": "10.8  Ideal Gas Law",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-03-22-3",
+     "text": "10.9  Real and Ideal Gases",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 29,
+   "dateRange": "March 29 - April 2",
+   "start": "2027-03-29",
+   "end": "2027-04-02",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing HS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2027-03-29-0",
+     "text": "11.1  Chemical Potential Energy",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-03-29-1",
+     "text": "11.2  Heat",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-03-29-2",
+     "text": "11.3  Exothermic Reaction",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-03-29-3",
+     "text": "11.4  Endothermic Reaction",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-03-29-4",
+     "text": "11.5  Exothermic and Endothermic Processes",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 30,
+   "dateRange": "April 5 - 9",
+   "start": "2027-04-05",
+   "end": "2027-04-09",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2027-04-05-0",
+     "text": "11.6  Heat Capacity and Specific Heat",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-04-05-1",
+     "text": "11.7  Specific Heat Calculations",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-04-05-2",
+     "text": "11.8  Enthalpy",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-04-05-3",
+     "text": "11.9  Calorimetry",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-04-05-4",
+     "text": "KA - Thermochemistry",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 31,
+   "dateRange": "April 12 - 16",
+   "start": "2027-04-12",
+   "end": "2027-04-16",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing MS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2027-04-12-0",
+     "text": "12.1  Reversible Reaction",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-04-12-1",
+     "text": "12.2  Chemical Equilibrium",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-04-12-2",
+     "text": "12.3  Equilibrium Constant (Keq)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-04-12-3",
+     "text": "12.4  Calculations with Equilibrium Constants",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-04-12-4",
+     "text": "12.5  Nonreversible Reactions",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-04-12-5",
+     "text": "12.6  Le Châtelier's Principle",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-04-12-6",
+     "text": "KA - Reaction Rates and Equilibrium",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-04-12-7",
+     "text": "Design Your Own Lab: Final Presentation",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 32,
+   "dateRange": "April 19 - 23",
+   "start": "2027-04-19",
+   "end": "2027-04-23",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing MS · No school Monday · (Teacher In-Service)",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2027-04-19-0",
+     "text": "13.1  Acid",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-04-19-1",
+     "text": "13.2  Acids - Naming and Formulas",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-04-19-2",
+     "text": "13.3  Base",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-04-19-3",
+     "text": "13.4  Bases - Naming and Formulas",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-04-19-4",
+     "text": "LAB 7 - Carbonic Acid Equilibrium",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 33,
+   "dateRange": "April 26 - 30",
+   "start": "2027-04-26",
+   "end": "2027-04-30",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing MS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2027-04-26-0",
+     "text": "13.5  Arrhenius Acids",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-04-26-1",
+     "text": "13.6  Arrhenius Bases",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-04-26-2",
+     "text": "13.7  Brønsted-Lowry Acids and Bases",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-04-26-3",
+     "text": "13.8  Brønsted-Lowry Acid-Base Reactions",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-04-26-4",
+     "text": "13.9  Self-Ionization of Water (Kw)",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 34,
+   "dateRange": "May 3 - 7",
+   "start": "2027-05-03",
+   "end": "2027-05-07",
+   "isBreak": false,
+   "unit": null,
+   "notes": "Last day for seniors Fri.",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2027-05-03-0",
+     "text": "13.10  pH",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-05-03-1",
+     "text": "13.11  Calculating pH",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-05-03-2",
+     "text": "13.12  pOH Scale and Calculations",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-05-03-3",
+     "text": "13.13  Indicators",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-05-03-4",
+     "text": "KA - Solutions, Acids, and Bases",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 35,
+   "dateRange": "May 10 - 14",
+   "start": "2027-05-10",
+   "end": "2027-05-14",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NWEA testing in all live MS, HS Math, & Seminar sessons",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2027-05-10-0",
+     "text": "14.1  Radioactivity",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-05-10-1",
+     "text": "14.2  Types of Radioactive Decay",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-05-10-2",
+     "text": "14.3  Half-Life",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-05-10-3",
+     "text": "14.4  Nuclear Fission",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-05-10-4",
+     "text": "14.5  Nuclear Fusion",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 36,
+   "dateRange": "May 17 - 21",
+   "start": "2027-05-17",
+   "end": "2027-05-21",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NO TUTORIALS · No School Friday",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "chemistry-2027-05-17-0",
+     "text": "14.6  Nuclear Power",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-05-17-1",
+     "text": "14.7  Penetrating Ability of Emissions",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-05-17-2",
+     "text": "14.8  Effects of Radiation",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-05-17-3",
+     "text": "KA - Nuclear Chemistry",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-05-17-4",
+     "text": "Research Paper (Chemistry & ELA)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "chemistry-2027-05-17-5",
+     "text": "KA - Course Challenge",
+     "group": null,
+     "optional": false
+    }
+   ]
+  }
+ ]
+}

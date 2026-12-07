@@ -1,0 +1,1105 @@
+{
+ "id": "integrated-science-level-2-7th-grade-only",
+ "name": "Integrated Science Level 2",
+ "variant": "7th grade only",
+ "subject": "Science",
+ "description": "Only the 7th grade units of Level 2, across the full year.",
+ "relatedTo": "integrated-science-level-2",
+ "relation": "subset",
+ "version": 1,
+ "sourceTab": "Science L2 7th8th Only",
+ "weeks": [
+  {
+   "weekNumber": 1,
+   "dateRange": "August 17 - 21",
+   "start": "2026-08-17",
+   "end": "2026-08-21",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-08-17-0",
+     "text": "1.1  Photosynthesis",
+     "group": "Unit 1: Matter Cycling & Photosynthesis",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-08-17-1",
+     "text": "1.2  Light Reactions",
+     "group": "Unit 1: Matter Cycling & Photosynthesis",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-08-17-2",
+     "text": "1.3  Cellular Respiration and Photosynthesis",
+     "group": "Unit 1: Matter Cycling & Photosynthesis",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-08-17-3",
+     "text": "1.4  Carbon Cycle",
+     "group": "Unit 1: Matter Cycling & Photosynthesis",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-08-17-4",
+     "text": "1.5  Nitrogen Cycle",
+     "group": "Unit 1: Matter Cycling & Photosynthesis",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 2,
+   "dateRange": "August 24 - 28",
+   "start": "2026-08-24",
+   "end": "2026-08-28",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-08-24-0",
+     "text": "1.4  Carbon Cycle",
+     "group": "Unit 1: Matter Cycling & Photosynthesis",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-08-24-1",
+     "text": "1.5  Nitrogen Cycle",
+     "group": "Unit 1: Matter Cycling & Photosynthesis",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-08-24-2",
+     "text": "TEST: Matter and Energy in Ecosystems",
+     "group": "Unit 1: Matter Cycling & Photosynthesis",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 3,
+   "dateRange": "August 31 - September 4",
+   "start": "2026-08-31",
+   "end": "2026-09-04",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · Labor Day · NWEA testing in all live MS, HS Math, & Seminar sessons",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-08-31-0",
+     "text": "2.1  Ecology Overview",
+     "group": "Unit 2: Ecosystem Dynamics & Biodiversity",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-08-31-1",
+     "text": "2.2  Ecological Organization",
+     "group": "Unit 2: Ecosystem Dynamics & Biodiversity",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-08-31-2",
+     "text": "2.3  Population",
+     "group": "Unit 2: Ecosystem Dynamics & Biodiversity",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 4,
+   "dateRange": "September 7 - 11",
+   "start": "2026-09-07",
+   "end": "2026-09-11",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-09-07-0",
+     "text": "2.4  Population Growth Patterns",
+     "group": "Unit 2: Ecosystem Dynamics & Biodiversity",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-09-07-1",
+     "text": "2.5  Population Growth Limits",
+     "group": "Unit 2: Ecosystem Dynamics & Biodiversity",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-09-07-2",
+     "text": "LAB: Design Your Own Lab #1",
+     "group": "Unit 2: Ecosystem Dynamics & Biodiversity",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 5,
+   "dateRange": "September 14 - 18",
+   "start": "2026-09-14",
+   "end": "2026-09-18",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-09-14-0",
+     "text": "2.6  Human Population",
+     "group": "Unit 2: Ecosystem Dynamics & Biodiversity",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-09-14-1",
+     "text": "2.7  Ecosystems",
+     "group": "Unit 2: Ecosystem Dynamics & Biodiversity",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-09-14-2",
+     "text": "2.8  Habitat and Niche",
+     "group": "Unit 2: Ecosystem Dynamics & Biodiversity",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 6,
+   "dateRange": "September 21 - 25",
+   "start": "2026-09-21",
+   "end": "2026-09-25",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-09-21-0",
+     "text": "TEST: Khan Academy Interactions in ecosystems",
+     "group": "Unit 2: Ecosystem Dynamics & Biodiversity",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-09-21-1",
+     "text": "2.9  Biome",
+     "group": "Unit 2: Ecosystem Dynamics & Biodiversity",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-09-21-2",
+     "text": "2.10  Biosphere",
+     "group": "Unit 2: Ecosystem Dynamics & Biodiversity",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 7,
+   "dateRange": "September 28 - October 2",
+   "start": "2026-09-28",
+   "end": "2026-10-02",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-09-28-0",
+     "text": "2.11  Producer",
+     "group": "Unit 2: Ecosystem Dynamics & Biodiversity",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-09-28-1",
+     "text": "2.12  Consumers and Decomposers",
+     "group": "Unit 2: Ecosystem Dynamics & Biodiversity",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-09-28-2",
+     "text": "2.13  Food Chain",
+     "group": "Unit 2: Ecosystem Dynamics & Biodiversity",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 8,
+   "dateRange": "October 5 - 9",
+   "start": "2026-10-05",
+   "end": "2026-10-09",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-10-05-0",
+     "text": "LAB: Population Dynamics",
+     "group": "Unit 2: Ecosystem Dynamics & Biodiversity",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-10-05-1",
+     "text": "2.14  Energy Flow",
+     "group": "Unit 2: Ecosystem Dynamics & Biodiversity",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-10-05-2",
+     "text": "2.15  Conservation",
+     "group": "Unit 2: Ecosystem Dynamics & Biodiversity",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "October 12 - 16",
+   "start": "2026-10-12",
+   "end": "2026-10-16",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Fall Break"
+  },
+  {
+   "weekNumber": 9,
+   "dateRange": "October 19 - 23",
+   "start": "2026-10-19",
+   "end": "2026-10-23",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · Teacher In-service",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-10-19-0",
+     "text": "2.16  Habitat Destruction",
+     "group": "Unit 2: Ecosystem Dynamics & Biodiversity",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-10-19-1",
+     "text": "2.17  Importance of Biodiversity",
+     "group": "Unit 2: Ecosystem Dynamics & Biodiversity",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-10-19-2",
+     "text": "TEST: Khan Academy Ecosystems and Biodiversity *video required",
+     "group": "Unit 2: Ecosystem Dynamics & Biodiversity",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 10,
+   "dateRange": "October 26 - 30",
+   "start": "2026-10-26",
+   "end": "2026-10-30",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-10-26-0",
+     "text": "Catch-up and revisions as-needed",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 11,
+   "dateRange": "November 2 - 6",
+   "start": "2026-11-02",
+   "end": "2026-11-06",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-11-02-0",
+     "text": "3.1  Materials Humans Use",
+     "group": "Unit 3: Earth's Resources & Human Impact",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-11-02-1",
+     "text": "3.2  Environmental Impacts of Mining",
+     "group": "Unit 3: Earth's Resources & Human Impact",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-11-02-2",
+     "text": "3.3  Hazardous Waste",
+     "group": "Unit 3: Earth's Resources & Human Impact",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 12,
+   "dateRange": "November 9 - 13",
+   "start": "2026-11-09",
+   "end": "2026-11-13",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Wednesday · Veterans Day",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-11-09-0",
+     "text": "3.4  Preventing Hazardous Waste Problems",
+     "group": "Unit 3: Earth's Resources & Human Impact",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-11-09-1",
+     "text": "3.5  Availability of Natural Resources",
+     "group": "Unit 3: Earth's Resources & Human Impact",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-11-09-2",
+     "text": "3.6  Natural Resource Conservation",
+     "group": "Unit 3: Earth's Resources & Human Impact",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 13,
+   "dateRange": "November 16 - 20",
+   "start": "2026-11-16",
+   "end": "2026-11-20",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-11-16-0",
+     "text": "3.7  Energy Resources",
+     "group": "Unit 3: Earth's Resources & Human Impact",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-11-16-1",
+     "text": "LAB: Cookie Mining",
+     "group": "Unit 3: Earth's Resources & Human Impact",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-11-16-2",
+     "text": "LAB: Design Your Own Lab #2",
+     "group": "Unit 3: Earth's Resources & Human Impact",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 14,
+   "dateRange": "November 23 - 27",
+   "start": "2026-11-23",
+   "end": "2026-11-27",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NO TUTORIALS · No school Wed.- Fri.",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-11-23-0",
+     "text": "3.8  Obtaining Energy Resources",
+     "group": "Unit 3: Earth's Resources & Human Impact",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-11-23-1",
+     "text": "3.9  Renewable vs. Nonrenewable Energy Resources",
+     "group": "Unit 3: Earth's Resources & Human Impact",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-11-23-2",
+     "text": "3.10  Energy Conservation",
+     "group": "Unit 3: Earth's Resources & Human Impact",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 15,
+   "dateRange": "November 30 - December 4",
+   "start": "2026-11-30",
+   "end": "2026-12-04",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-11-30-0",
+     "text": "3.11  Global Warming",
+     "group": "Unit 3: Earth's Resources & Human Impact",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-11-30-1",
+     "text": "3.12  Causes and Effects of Global Warming",
+     "group": "Unit 3: Earth's Resources & Human Impact",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 16,
+   "dateRange": "December 7 - 11",
+   "start": "2026-12-07",
+   "end": "2026-12-11",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-12-07-0",
+     "text": "3.13  Impact of Continued Global Warming",
+     "group": "Unit 3: Earth's Resources & Human Impact",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-12-07-1",
+     "text": "3.14  Reducing Greenhouse Gas Pollution",
+     "group": "Unit 3: Earth's Resources & Human Impact",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-12-07-2",
+     "text": "3.15  Growth of Human Populations",
+     "group": "Unit 3: Earth's Resources & Human Impact",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 17,
+   "dateRange": "December 14 - 18",
+   "start": "2026-12-14",
+   "end": "2026-12-18",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-12-14-0",
+     "text": "3.16  Agriculture and Human Population Growth",
+     "group": "Unit 3: Earth's Resources & Human Impact",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-12-14-1",
+     "text": "3.17  Revolutions in Human Population Growth",
+     "group": "Unit 3: Earth's Resources & Human Impact",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2026-12-14-2",
+     "text": "3.18  Overpopulation and Over-Consumption",
+     "group": "Unit 3: Earth's Resources & Human Impact",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "December 21 - 25",
+   "start": "2026-12-21",
+   "end": "2026-12-25",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Winter Break"
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "December 28 - January 1",
+   "start": "2026-12-28",
+   "end": "2027-01-01",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Winter Break"
+  },
+  {
+   "weekNumber": 18,
+   "dateRange": "January 4 - 8",
+   "start": "2027-01-04",
+   "end": "2027-01-08",
+   "isBreak": false,
+   "unit": null,
+   "notes": "Students return Tuesday · (Mon. Teacher Inservice)",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-01-04-0",
+     "text": "3.19  Future Human Population Growth",
+     "group": "Unit 3: Earth's Resources & Human Impact",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-01-04-1",
+     "text": "3.20  Sustainable Development",
+     "group": "Unit 3: Earth's Resources & Human Impact",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-01-04-2",
+     "text": "TEST: Khan Academy Earth and society *video required",
+     "group": "Unit 3: Earth's Resources & Human Impact",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 19,
+   "dateRange": "January 11 - 15",
+   "start": "2027-01-11",
+   "end": "2027-01-15",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-01-11-0",
+     "text": "4.1  Motion",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-01-11-1",
+     "text": "4.2  Distance",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-01-11-2",
+     "text": "4.3  Direction",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 20,
+   "dateRange": "January 18 - 22",
+   "start": "2027-01-18",
+   "end": "2027-01-22",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · MLK Day · NWEA Testing NWEA testing in all live MS, HS Math, & Seminar sessons",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-01-18-0",
+     "text": "4.4  Speed",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-01-18-1",
+     "text": "4.5  Position vs. Time Graphs",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-01-18-2",
+     "text": "4.6  Velocity",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 21,
+   "dateRange": "January 25 - 29",
+   "start": "2027-01-25",
+   "end": "2027-01-29",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-01-25-0",
+     "text": "4.7  Acceleration",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-01-25-1",
+     "text": "4.8  Calculating Acceleration from Velocity and Time",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-01-25-2",
+     "text": "4.9  Velocity vs. Time Graphs",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 22,
+   "dateRange": "February 1 - 5",
+   "start": "2027-02-01",
+   "end": "2027-02-05",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-02-01-0",
+     "text": "LAB: Motion Lab",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-02-01-1",
+     "text": "4.10  Force",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-02-01-2",
+     "text": "4.11  Combining Forces",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 23,
+   "dateRange": "February 8 - 12",
+   "start": "2027-02-08",
+   "end": "2027-02-12",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Friday · Teacher Inservice",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-02-08-0",
+     "text": "4.12  Elastic Force",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-02-08-1",
+     "text": "4.13  Friction",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-02-08-2",
+     "text": "4.14  Types of Friction",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 24,
+   "dateRange": "February 15 - 19",
+   "start": "2027-02-15",
+   "end": "2027-02-19",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · Presidents Day",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-02-15-0",
+     "text": "TEST: Khan Academy Motion and forces",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-02-15-1",
+     "text": "4.15  Work",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-02-15-2",
+     "text": "4.16  Calculating Work",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 25,
+   "dateRange": "February 22 - 26",
+   "start": "2027-02-22",
+   "end": "2027-02-26",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-02-22-0",
+     "text": "4.17  Power",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-02-22-1",
+     "text": "LAB: Design Your Own Lab #3",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-02-22-2",
+     "text": "4.18  Machine",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 26,
+   "dateRange": "March 1 - 5",
+   "start": "2027-03-01",
+   "end": "2027-03-05",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-03-01-0",
+     "text": "4.19  Efficiency",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-03-01-1",
+     "text": "4.20  Mechanical Advantage",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-03-01-2",
+     "text": "4.21  Inclined Plane",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "March 8 - 12",
+   "start": "2027-03-08",
+   "end": "2027-03-12",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Spring Break"
+  },
+  {
+   "weekNumber": 27,
+   "dateRange": "March 15 - 19",
+   "start": "2027-03-15",
+   "end": "2027-03-19",
+   "isBreak": false,
+   "unit": null,
+   "notes": "Students return Tuesday · (Mon. Teacher In-Service)",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-03-15-0",
+     "text": "4.22  Lever",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-03-15-1",
+     "text": "4.23  Wheel and Axle",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-03-15-2",
+     "text": "4.25  Compound Machine",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-03-15-3",
+     "text": "LAB: Marshmallow Catapault Lab",
+     "group": "Unit 4: Contact Forces",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 28,
+   "dateRange": "March 22 - 26",
+   "start": "2027-03-22",
+   "end": "2027-03-26",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-03-22-0",
+     "text": "Catch-up and revisions as-needed",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 29,
+   "dateRange": "March 29 - April 2",
+   "start": "2027-03-29",
+   "end": "2027-04-02",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-03-29-0",
+     "text": "5.1  Sound Wave",
+     "group": "Unit 5: Sound Waves",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-03-29-1",
+     "text": "5.2  Speed of Sound",
+     "group": "Unit 5: Sound Waves",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 30,
+   "dateRange": "April 5 - 9",
+   "start": "2027-04-05",
+   "end": "2027-04-09",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-04-05-0",
+     "text": "5.3  Intensity and Loudness of Sound",
+     "group": "Unit 5: Sound Waves",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-04-05-1",
+     "text": "5.4  Frequency and Pitch of Sound",
+     "group": "Unit 5: Sound Waves",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-04-05-2",
+     "text": "5.5  Doppler Effect",
+     "group": "Unit 5: Sound Waves",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 31,
+   "dateRange": "April 12 - 16",
+   "start": "2027-04-12",
+   "end": "2027-04-16",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing MS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-04-12-0",
+     "text": "6.1  Gravity",
+     "group": "Unit 6: Forces at a Distance",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-04-12-1",
+     "text": "6.2  Newton's Law of Gravity",
+     "group": "Unit 6: Forces at a Distance",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-04-12-2",
+     "text": "6.3  Acceleration Due to Gravity",
+     "group": "Unit 6: Forces at a Distance",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 32,
+   "dateRange": "April 19 - 23",
+   "start": "2027-04-19",
+   "end": "2027-04-23",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No school Monday · (Teacher In-Service) · State Testing MS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-04-19-0",
+     "text": "6.4  Projectile Motion",
+     "group": "Unit 6: Forces at a Distance",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-04-19-1",
+     "text": "6.5  Orbital Motion",
+     "group": "Unit 6: Forces at a Distance",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-04-19-2",
+     "text": "6.6  Electric Charge and Electric Force",
+     "group": "Unit 6: Forces at a Distance",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 33,
+   "dateRange": "April 26 - 30",
+   "start": "2027-04-26",
+   "end": "2027-04-30",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing MS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-04-26-0",
+     "text": "6.7  Electric Fields",
+     "group": "Unit 6: Forces at a Distance",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-04-26-1",
+     "text": "6.8  Transfer of Electric Charge",
+     "group": "Unit 6: Forces at a Distance",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-04-26-2",
+     "text": "6.9  Static Electricity and Static Discharge",
+     "group": "Unit 6: Forces at a Distance",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 34,
+   "dateRange": "May 3 - 7",
+   "start": "2027-05-03",
+   "end": "2027-05-07",
+   "isBreak": false,
+   "unit": null,
+   "notes": "Last day for seniors Fri.",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-05-03-0",
+     "text": "6.10  Magnet",
+     "group": "Unit 6: Forces at a Distance",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-05-03-1",
+     "text": "6.11  Ferromagnetic Material",
+     "group": "Unit 6: Forces at a Distance",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-05-03-2",
+     "text": "6.12  Earth as a Magnet",
+     "group": "Unit 6: Forces at a Distance",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 35,
+   "dateRange": "May 10 - 14",
+   "start": "2027-05-10",
+   "end": "2027-05-14",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NWEA testing in all live MS, HS Math, & Seminar sessons",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-05-10-0",
+     "text": "TEST: Non-contact interactions *Video Required",
+     "group": "Unit 6: Forces at a Distance",
+     "optional": false
+    },
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-05-10-1",
+     "text": "LAB: Iron in Cereal Lab",
+     "group": "Unit 6: Forces at a Distance",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 36,
+   "dateRange": "May 17 - 21",
+   "start": "2027-05-17",
+   "end": "2027-05-21",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NO TUTORIALS · No School Friday",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-science-level-2-7th-grade-only-2027-05-17-0",
+     "text": "Catch-up and revisions as-needed",
+     "group": null,
+     "optional": false
+    }
+   ]
+  }
+ ]
+}

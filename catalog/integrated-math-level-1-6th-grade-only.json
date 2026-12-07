@@ -1,0 +1,1147 @@
+{
+ "id": "integrated-math-level-1-6th-grade-only",
+ "name": "Integrated Math Level 1",
+ "variant": "6th grade only",
+ "subject": "Math",
+ "description": "Only the Grade 6 content from Integrated Math Level 1.",
+ "relatedTo": "integrated-math-level-1",
+ "relation": "subset",
+ "version": 1,
+ "sourceTab": "6th Grade Only",
+ "weeks": [
+  {
+   "weekNumber": 1,
+   "dateRange": "August 17 - 21",
+   "start": "2026-08-17",
+   "end": "2026-08-21",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-08-17-0",
+     "text": "Prep For Success: 6th Grade Course Challenge",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 2,
+   "dateRange": "August 24 - 28",
+   "start": "2026-08-24",
+   "end": "2026-08-28",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-08-24-0",
+     "text": "Intro to ratios (1)",
+     "group": "Grade 6 Unit 1: Ratios",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-08-24-1",
+     "text": "Visualize equivalent ratios (5)",
+     "group": "Grade 6 Unit 1: Ratios",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 3,
+   "dateRange": "August 31 - September 4",
+   "start": "2026-08-31",
+   "end": "2026-09-04",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · Labor Day · NWEA testing in all live MS, HS Math, & Seminar sessons",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-08-31-0",
+     "text": "Equivalent ratios (5)",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 4,
+   "dateRange": "September 7 - 11",
+   "start": "2026-09-07",
+   "end": "2026-09-11",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-09-07-0",
+     "text": "Ratio application (3)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-09-07-1",
+     "text": "Turn in Unit 1 Skill Summary",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-09-07-2",
+     "text": "Film and Submit Unit 1 Exam",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 5,
+   "dateRange": "September 14 - 18",
+   "start": "2026-09-14",
+   "end": "2026-09-18",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-09-14-0",
+     "text": "Adding decimals (1)",
+     "group": "Grade 6 Unit 2: Arithmetic with rational numbers",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-09-14-1",
+     "text": "Subtracting decimals (1)",
+     "group": "Grade 6 Unit 2: Arithmetic with rational numbers",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-09-14-2",
+     "text": "Adding and subtracting decimals word problems (1)",
+     "group": "Grade 6 Unit 2: Arithmetic with rational numbers",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-09-14-3",
+     "text": "Dividing fractions and whole numbers (2)",
+     "group": "Grade 6 Unit 2: Arithmetic with rational numbers",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 6,
+   "dateRange": "September 21 - 25",
+   "start": "2026-09-21",
+   "end": "2026-09-25",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-09-21-0",
+     "text": "Dividing fractions by fractions (4)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-09-21-1",
+     "text": "Multiplying decimals (2)",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 7,
+   "dateRange": "September 28 - October 2",
+   "start": "2026-09-28",
+   "end": "2026-10-02",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-09-28-0",
+     "text": "Dividing whole numbers (2)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-09-28-1",
+     "text": "Dividing decimals (3)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-09-28-2",
+     "text": "Turn in Unit 2 Skill Summary",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-09-28-3",
+     "text": "Film and Submit Unit 2 Exam",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 8,
+   "dateRange": "October 5 - 9",
+   "start": "2026-10-05",
+   "end": "2026-10-09",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-10-05-0",
+     "text": "Catch-up and revisions as-needed",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "October 12 - 16",
+   "start": "2026-10-12",
+   "end": "2026-10-16",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Fall Break"
+  },
+  {
+   "weekNumber": 9,
+   "dateRange": "October 19 - 23",
+   "start": "2026-10-19",
+   "end": "2026-10-23",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · Teacher In-service",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-10-19-0",
+     "text": "Complete Grade 6 Unit 1 before starting this unit.",
+     "group": "Grade 6 Unit 3: Rates and percentages",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-10-19-1",
+     "text": "Intro to rates (3)",
+     "group": "Grade 6 Unit 3: Rates and percentages",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-10-19-2",
+     "text": "Intro to percents (2)",
+     "group": "Grade 6 Unit 3: Rates and percentages",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-10-19-3",
+     "text": "Visualize percents (1)",
+     "group": "Grade 6 Unit 3: Rates and percentages",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 10,
+   "dateRange": "October 26 - 30",
+   "start": "2026-10-26",
+   "end": "2026-10-30",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-10-26-0",
+     "text": "Equivalent representations of percent problems (2)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-10-26-1",
+     "text": "Percent problems (1)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-10-26-2",
+     "text": "Percent word problems (1)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-10-26-3",
+     "text": "Turn in Unit 3 Skill Summary",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-10-26-4",
+     "text": "Film and Submit Unit 3 Exam",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 11,
+   "dateRange": "November 2 - 6",
+   "start": "2026-11-02",
+   "end": "2026-11-06",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-11-02-0",
+     "text": "Complete Grade 6 Unit 2 before starting this unit.",
+     "group": "Grade 6 Unit 4: Exponents and order of operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-11-02-1",
+     "text": "Meaning of exponents (1)",
+     "group": "Grade 6 Unit 4: Exponents and order of operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-11-02-2",
+     "text": "Powers of whole numbers (1)",
+     "group": "Grade 6 Unit 4: Exponents and order of operations",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-11-02-3",
+     "text": "Powers of fractions and decimals (1)",
+     "group": "Grade 6 Unit 4: Exponents and order of operations",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 12,
+   "dateRange": "November 9 - 13",
+   "start": "2026-11-09",
+   "end": "2026-11-13",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Wednesday · Veterans Day",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-11-09-0",
+     "text": "Order of operations introduction (1)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-11-09-1",
+     "text": "More on order of operations (2)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-11-09-2",
+     "text": "Turn in Unit 4 Skill Summary",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-11-09-3",
+     "text": "Film and Submit Unit 4 Exam",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 13,
+   "dateRange": "November 16 - 20",
+   "start": "2026-11-16",
+   "end": "2026-11-20",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-11-16-0",
+     "text": "Intro to negative numbers (2)",
+     "group": "Grade 6 Unit 5: Negative Numbers",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-11-16-1",
+     "text": "Negative symbol as opposite (2)",
+     "group": "Grade 6 Unit 5: Negative Numbers",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-11-16-2",
+     "text": "Rational numbers on the number line (2)",
+     "group": "Grade 6 Unit 5: Negative Numbers",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 14,
+   "dateRange": "November 23 - 27",
+   "start": "2026-11-23",
+   "end": "2026-11-27",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NO TUTORIALS · No school Wed.- Fri.",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-11-23-0",
+     "text": "Comparing negative numbers (3)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-11-23-1",
+     "text": "Ordering rational numbers (2)",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 15,
+   "dateRange": "November 30 - December 4",
+   "start": "2026-11-30",
+   "end": "2026-12-04",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-11-30-0",
+     "text": "Intro to absolute value (2)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-11-30-1",
+     "text": "Comparing absolute values (3)",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 16,
+   "dateRange": "December 7 - 11",
+   "start": "2026-12-07",
+   "end": "2026-12-11",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-12-07-0",
+     "text": "Turn in Unit 5 Skill Summary",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-12-07-1",
+     "text": "Film and Submit Unit 5 Exam",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 17,
+   "dateRange": "December 14 - 18",
+   "start": "2026-12-14",
+   "end": "2026-12-18",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2026-12-14-0",
+     "text": "Catch-up and revisions as-needed",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "December 21 - 25",
+   "start": "2026-12-21",
+   "end": "2026-12-25",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Winter Break"
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "December 28 - January 1",
+   "start": "2026-12-28",
+   "end": "2027-01-01",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Winter Break"
+  },
+  {
+   "weekNumber": 18,
+   "dateRange": "January 4 - 8",
+   "start": "2027-01-04",
+   "end": "2027-01-08",
+   "isBreak": false,
+   "unit": null,
+   "notes": "Students return Tuesday · (Mon. Teacher Inservice)",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-01-04-0",
+     "text": "Complete Grade 6 Unit 2 before starting this unit.",
+     "group": "Grade 6 Unit 6: Variables & Expressions",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-01-04-1",
+     "text": "Properties of numbers",
+     "group": "Grade 6 Unit 6: Variables & Expressions",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-01-04-2",
+     "text": "Whole numbers & integers",
+     "group": "Grade 6 Unit 6: Variables & Expressions",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-01-04-3",
+     "text": "Parts of algebraic expressions (1)",
+     "group": "Grade 6 Unit 6: Variables & Expressions",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-01-04-4",
+     "text": "Substitution & evaluating expressions (2)",
+     "group": "Grade 6 Unit 6: Variables & Expressions",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-01-04-5",
+     "text": "Evaluating expressions with multiple variables (2)",
+     "group": "Grade 6 Unit 6: Variables & Expressions",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-01-04-6",
+     "text": "Expression value intuition (1)",
+     "group": "Grade 6 Unit 6: Variables & Expressions",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-01-04-7",
+     "text": "Evaluating expressions word problems (1)",
+     "group": "Grade 6 Unit 6: Variables & Expressions",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 19,
+   "dateRange": "January 11 - 15",
+   "start": "2027-01-11",
+   "end": "2027-01-15",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-01-11-0",
+     "text": "Writing algebraic expressions introduction (2)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-01-11-1",
+     "text": "Writing basic algebraic expressions word problems (1)",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 20,
+   "dateRange": "January 18 - 22",
+   "start": "2027-01-18",
+   "end": "2027-01-22",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · MLK Day · NWEA Testing NWEA testing in all live MS, HS Math, & Seminar sessons",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-01-18-0",
+     "text": "Least common multiple (1)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-01-18-1",
+     "text": "Greatest common factor (2)",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 21,
+   "dateRange": "January 25 - 29",
+   "start": "2027-01-25",
+   "end": "2027-01-29",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-01-25-0",
+     "text": "Distributive property with variables (3)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-01-25-1",
+     "text": "Combining like terms (1)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-01-25-2",
+     "text": "Equivalent expressions (1)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-01-25-3",
+     "text": "Turn in Unit 6 Skill Summary",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-01-25-4",
+     "text": "Film and Submit Unit 6 Exam",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 22,
+   "dateRange": "February 1 - 5",
+   "start": "2027-02-01",
+   "end": "2027-02-05",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-02-01-0",
+     "text": "Complete Grade 6 Unit 6 before starting this unit.",
+     "group": "Grade 6 Unit 7: Equations & inequalities",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-02-01-1",
+     "text": "Algebraic equations basics (1)",
+     "group": "Grade 6 Unit 7: Equations & inequalities",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-02-01-2",
+     "text": "One-step equations intuition (3)",
+     "group": "Grade 6 Unit 7: Equations & inequalities",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-02-01-3",
+     "text": "One-step addition & subtraction equations (2)",
+     "group": "Grade 6 Unit 7: Equations & inequalities",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-02-01-4",
+     "text": "One-step multiplication and division equations (2)",
+     "group": "Grade 6 Unit 7: Equations & inequalities",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 23,
+   "dateRange": "February 8 - 12",
+   "start": "2027-02-08",
+   "end": "2027-02-12",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Friday · Teacher Inservice",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-02-08-0",
+     "text": "Finding mistakes in one-step equations (1)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-02-08-1",
+     "text": "One-step equation word problems (3)",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 24,
+   "dateRange": "February 15 - 19",
+   "start": "2027-02-15",
+   "end": "2027-02-19",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No School Monday · Presidents Day",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-02-15-0",
+     "text": "Intro to inequalities with variables (5)",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 25,
+   "dateRange": "February 22 - 26",
+   "start": "2027-02-22",
+   "end": "2027-02-26",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-02-22-0",
+     "text": "Dependent and independent variables (3)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-02-22-1",
+     "text": "Analyzing relationships between variables (2)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-02-22-2",
+     "text": "Turn in Unit 7 Skill Summary",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-02-22-3",
+     "text": "Film and Submit Unit 7 Exam",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 26,
+   "dateRange": "March 1 - 5",
+   "start": "2027-03-01",
+   "end": "2027-03-05",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-03-01-0",
+     "text": "Catch-up and revisions as-needed",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": null,
+   "dateRange": "March 8 - 12",
+   "start": "2027-03-08",
+   "end": "2027-03-12",
+   "isBreak": true,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [],
+   "label": "Spring Break"
+  },
+  {
+   "weekNumber": 27,
+   "dateRange": "March 15 - 19",
+   "start": "2027-03-15",
+   "end": "2027-03-19",
+   "isBreak": false,
+   "unit": null,
+   "notes": "Students return Tuesday · (Mon. Teacher In-Service)",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-03-15-0",
+     "text": "Areas of parallelograms (2)",
+     "group": "Grade 6 Unit 8: Plane figures",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-03-15-1",
+     "text": "Areas of triangles (4)",
+     "group": "Grade 6 Unit 8: Plane figures",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-03-15-2",
+     "text": "Area of composite figures (2)",
+     "group": "Grade 6 Unit 8: Plane figures",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-03-15-3",
+     "text": "Turn in Unit 8 Skill Summary",
+     "group": "Grade 6 Unit 8: Plane figures",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-03-15-4",
+     "text": "Film and Submit Unit 8 Exam",
+     "group": "Grade 6 Unit 8: Plane figures",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 28,
+   "dateRange": "March 22 - 26",
+   "start": "2027-03-22",
+   "end": "2027-03-26",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-03-22-0",
+     "text": "Complete Grade 6 Unit 5 and Grade 6 Unit 8 before starting this unit.",
+     "group": "Grade 6 Unit 9: Coordinate plane",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-03-22-1",
+     "text": "Four quadrants (2)",
+     "group": "Grade 6 Unit 9: Coordinate plane",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-03-22-2",
+     "text": "Distance on the coordinate plane (2)",
+     "group": "Grade 6 Unit 9: Coordinate plane",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-03-22-3",
+     "text": "Polygons on the coordinate plane (3)",
+     "group": "Grade 6 Unit 9: Coordinate plane",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-03-22-4",
+     "text": "Turn in Unit 9 Skill Summary",
+     "group": "Grade 6 Unit 9: Coordinate plane",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-03-22-5",
+     "text": "Film and Submit Unit 9 Exam",
+     "group": "Grade 6 Unit 9: Coordinate plane",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 29,
+   "dateRange": "March 29 - April 2",
+   "start": "2027-03-29",
+   "end": "2027-04-02",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-03-29-0",
+     "text": "Complete Grade 6 Unit 2 and Grade 6 Unit 8 before starting this unit.",
+     "group": "Grade 6 Unit 10: 3D figures",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-03-29-1",
+     "text": "Geometric solids - 3D shapes (2)",
+     "group": "Grade 6 Unit 10: 3D figures",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-03-29-2",
+     "text": "Volume with mini cubes",
+     "group": "Grade 6 Unit 10: 3D figures",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-03-29-3",
+     "text": "Volume with fractions (3)",
+     "group": "Grade 6 Unit 10: 3D figures",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 30,
+   "dateRange": "April 5 - 9",
+   "start": "2027-04-05",
+   "end": "2027-04-09",
+   "isBreak": false,
+   "unit": null,
+   "notes": null,
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-04-05-0",
+     "text": "Nets of 3D figures (2)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-04-05-1",
+     "text": "Surface area (3)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-04-05-2",
+     "text": "Turn in Unit 10 Skill Summary",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-04-05-3",
+     "text": "Film and Submit Unit 10 Exam",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 31,
+   "dateRange": "April 12 - 16",
+   "start": "2027-04-12",
+   "end": "2027-04-16",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing MS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-04-12-0",
+     "text": "Complete Grade 6 Unit 2 before starting this unit.",
+     "group": "Grade 6 Unit 11: Data and Statistics",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-04-12-1",
+     "text": "Statistical questions (1)",
+     "group": "Grade 6 Unit 11: Data and Statistics",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-04-12-2",
+     "text": "Dot plots & frequency tables (4)",
+     "group": "Grade 6 Unit 11: Data and Statistics",
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-04-12-3",
+     "text": "Histograms (2)",
+     "group": "Grade 6 Unit 11: Data and Statistics",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 32,
+   "dateRange": "April 19 - 23",
+   "start": "2027-04-19",
+   "end": "2027-04-23",
+   "isBreak": false,
+   "unit": null,
+   "notes": "No school Monday · (Teacher In-Service) · State Testing MS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-04-19-0",
+     "text": "Mean and median (4)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-04-19-1",
+     "text": "Mean and median challenge problems (2)",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 33,
+   "dateRange": "April 26 - 30",
+   "start": "2027-04-26",
+   "end": "2027-04-30",
+   "isBreak": false,
+   "unit": null,
+   "notes": "State Testing MS",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-04-26-0",
+     "text": "Interquartile range - IQR (1)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-04-26-1",
+     "text": "Box plots (3)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-04-26-2",
+     "text": "Mean absolute deviation - MAD (1)",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 34,
+   "dateRange": "May 3 - 7",
+   "start": "2027-05-03",
+   "end": "2027-05-07",
+   "isBreak": false,
+   "unit": null,
+   "notes": "Last day for seniors Fri.",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-05-03-0",
+     "text": "Comparing data displays (1)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-05-03-1",
+     "text": "Shapes of data distributions (2)",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-05-03-2",
+     "text": "Turn in Unit 11 Skill Summary",
+     "group": null,
+     "optional": false
+    },
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-05-03-3",
+     "text": "Film and Submit Unit 11 Exam",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 35,
+   "dateRange": "May 10 - 14",
+   "start": "2027-05-10",
+   "end": "2027-05-14",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NWEA testing in all live MS, HS Math, & Seminar sessons",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-05-10-0",
+     "text": "Catch-up and revisions as-needed",
+     "group": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "weekNumber": 36,
+   "dateRange": "May 17 - 21",
+   "start": "2027-05-17",
+   "end": "2027-05-21",
+   "isBreak": false,
+   "unit": null,
+   "notes": "NO TUTORIALS · No School Friday",
+   "lookAhead": null,
+   "tasks": [
+    {
+     "id": "integrated-math-level-1-6th-grade-only-2027-05-17-0",
+     "text": "Take the 6th Grade Course Challenge again. Reflect on your learning this school year.",
+     "group": null,
+     "optional": false
+    }
+   ]
+  }
+ ]
+}
