@@ -52,27 +52,13 @@
   <div id="appContent" style="display:none;">
 
   <div style="display:flex; justify-content:flex-end; align-items:center; gap:10px; margin-bottom:0.5rem;">
-    <span class="subtitle" style="margin:0;" id="userEmail"></span>
     <select id="monthSwitcher" class="add-btn" style="cursor:pointer;">
       <option>January</option><option>February</option><option>March</option><option>April</option>
       <option>May</option><option>June</option><option>July</option><option>August</option>
       <option>September</option><option>October</option><option>November</option><option>December</option>
     </select>
-    <select id="themeSelect" class="add-btn" style="cursor:pointer;">
-      <option value="default">🟣 Purple</option>
-      <option value="teal">🟢 Teal</option>
-      <option value="blue">🔵 Blue</option>
-      <option value="rose">🌸 Rose</option>
-      <option value="orange">🟠 Orange</option>
-    </select>
-    <select id="modeSelect" class="add-btn" style="cursor:pointer;">
-      <option value="system">🖥 Auto</option>
-      <option value="light">☀️ Light</option>
-      <option value="dark">🌙 Dark</option>
-    </select>
-    <button class="add-btn" id="whatsNewBtn">📣 What's new</button>
     <button class="add-btn" id="viewToggleBtn">📅 Calendar view</button>
-    <button class="add-btn" id="logoutBtn">Log out</button>
+    <button class="add-btn" id="settingsBtn" title="Settings">⚙️</button>
   </div>
 
   <div class="top">
@@ -161,6 +147,53 @@
     </div>
   </div>
 
+    <div id="settingsModal" class="modal-backdrop" style="display:none;">
+    <div class="modal-card">
+      <div class="modal-head">
+        <span class="modal-title">Settings</span>
+        <button class="add-btn" id="settingsCloseBtn">✕</button>
+      </div>
+
+      <div class="settings-section">
+        <div class="settings-label">Appearance</div>
+        <div class="settings-row">
+          <span>Theme</span>
+          <select id="themeSelect" class="add-btn" style="cursor:pointer;">
+            <option value="default">🟣 Purple</option>
+            <option value="teal">🟢 Teal</option>
+            <option value="blue">🔵 Blue</option>
+            <option value="rose">🌸 Rose</option>
+            <option value="orange">🟠 Orange</option>
+          </select>
+        </div>
+        <div class="settings-row">
+          <span>Mode</span>
+          <select id="modeSelect" class="add-btn" style="cursor:pointer;">
+            <option value="system">🖥 Auto</option>
+            <option value="light">☀️ Light</option>
+            <option value="dark">🌙 Dark</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="settings-section">
+        <div class="settings-label">Account</div>
+        <div class="settings-row">
+          <span class="subtitle" style="margin:0;" id="userEmail"></span>
+          <button class="add-btn" id="logoutBtn">Log out</button>
+        </div>
+      </div>
+
+      <div class="settings-section">
+        <div class="settings-label">About</div>
+        <div class="settings-row">
+          <span>See what's changed</span>
+          <button class="add-btn" id="whatsNewBtn">📣 What's new</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <div id="announceModal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.4); align-items:center; justify-content:center; z-index:100;">
     <div style="background:var(--surface); border-radius:var(--radius); padding:24px; max-width:400px; box-shadow:var(--shadow);">
       <div id="announceTitle" style="font-family:var(--font-display); font-weight:700; font-size:1.2rem; margin-bottom:10px;"></div>
@@ -183,5 +216,6 @@
 <script src="js/parser.js"></script>
 <script src="js/main.js"></script>
 <script src="js/catalog.js"></script>
+<script src="js/settings.js"></script>
 </body>
 </html>
