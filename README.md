@@ -1,6 +1,15 @@
-# Tracker App — v2.5
+# KWS Tracker — v3.0 (beta)
 
-A zero-budget school pace-plan tracker for KWS students. Upload your xlsx pace plan once — the whole school year gets parsed and stored up front — and get an interactive month-by-month task tracker with instant month-switching, multi-user accounts, per-device sync, and a drag-to-reassign calendar view.
+A zero-budget school pace-plan tracker for KWS students. Pick your courses from a built-in catalog of every KWS pace plan, and get an interactive month-by-month task tracker with instant month-switching, multi-user accounts, per-device sync, and a drag-to-reassign calendar view.
+
+## What changed in v3
+
+- **Course catalog replaces AI parsing for onboarding.** Every KWS pace plan was parsed once, offline, from the school's master spreadsheet into static JSON files. Students now *pick* their courses instead of uploading and waiting for a model to parse them. Onboarding is instant and can't fail on rate limits.
+- **Settings popup** (⚙️) for theme, light/dark mode, account, courses, and About.
+- **Full-screen "Add your courses" page** with search and subject filters.
+- **Report a problem**: students can flag a wrong course or task straight from Settings.
+- **Fixed dates:** catalog weeks carry real ISO dates, so Jan–May weeks land in 2027 instead of defaulting to the current year.
+- **Frozen task IDs:** each catalog task has a permanent ID, so fixing a course never orphans anyone's progress.
 
 ## Stack
 
@@ -8,123 +17,256 @@ A zero-budget school pace-plan tracker for KWS students. Upload your xlsx pace p
 
 **Backend:** Supabase free tier (auth, database, file storage, edge functions).
 
-**AI Parsing:** Groq's free API tier (`openai/gpt-oss-120b` model, 8000 TPM limit on free tier). API key hidden server-side in Supabase Edge Function.
+**Course data:** Static JSON in `catalog/`, served by GitHub Pages and fetched on demand.
 
-**Xlsx Reading:** SheetJS client-side (`xlsx.full.min.js` from CDN).
+**AI parsing (fallback only):** Groq's free API (`openai/gpt-oss-120b`) via a Supabase Edge Function, used only when a student uploads their own xlsx for a course that isn't in the catalog.
 
-**Calendar View:** FullCalendar (MIT, `fullcalendar` npm package, loaded via CDN global build — `dayGrid` + `interaction` only, no premium Scheduler views needed).
+**Xlsx reading:** SheetJS client-side (CDN), for the upload fallback.
 
-**Confetti:** `canvas-confetti` (MIT, loaded via CDN).
+**Calendar view:** FullCalendar (MIT, CDN global build, `dayGrid` + `interaction` only).
+
+**Confetti:** `canvas-confetti` (MIT, CDN).
 
 **Fonts:** Baloo 2 + Inter from Google Fonts.
 
-**Design system:** Google Material 3 color palettes (5 accent themes, each with light + dark variants), plain CSS variables, no libraries.
-
 ## Budget
 
-**Total cost: $0/month.** All free tiers. Since v2's full-year parse means each sheet is only parsed once (not once per month), Groq usage per user is now front-loaded rather than recurring — a one-time cost at generate time instead of a monthly one. Scaling limit is mostly about concurrent generates hitting the shared 8000 TPM budget, not steady-state usage.
+**Total cost: $0/month.** All free tiers.
+
+Groq's Free tier changed on December 14, 2026 to roughly 10 requests/minute and 100 requests/day per model, shared across the whole organization. Moving onboarding to the catalog is what makes that limit irrelevant for normal use: the catalog costs no Groq requests at all, and only the rare "course not listed" upload still calls it.
 
 ## How It Works
 
-1. **User logs in** → Supabase auth (email/password, no email confirmation).
-2. **Upload xlsx** → SheetJS reads it client-side into raw rows. (If the pace plan lives in Google Sheets, the setup panel shows steps for exporting it as .xlsx first.)
-3. **Pick sheets** → no month picker needed at generate time anymore — the whole year gets parsed in one go.
-4. **Generate** → each checked sheet's full set of rows is chunked (20 rows per chunk by default) and sent through the parse-paceplan Edge Function; a progress bar shows live chunk-by-chunk status since this can take a few minutes for multiple dense courses. Chunks that come back too large are automatically split and retried; rate-limit (429) responses back off using Groq's own suggested wait time before retrying.
-5. **Store** → parsed courses are **merged** into the existing `vihaan_tracker_plan_full` blob (`user_data` table). Uploading a course with the same name replaces just that course; all others are untouched. The uploaded xlsx is also stored in the private bucket.
-6. **View any month** → the header's month dropdown re-renders instantly from already-parsed data — no more network calls or re-parsing when switching months.
-7. **Check off tasks** → Synced to Supabase instantly (localStorage is fast cache, Supabase is source of truth); a confetti burst fires on check (not uncheck).
-8. **Switch to calendar view** → Same tasks, laid out day-by-day (month or week grid); drag a task to a different day to reassign it — students choose their own daily pacing, the app never auto-schedules for them.
-9. **Add or remove courses anytime** → upload another pace plan, or add a course manually (e.g. Seminar) and fill in its tasks yourself. Courses are managed under "Your courses"; removing one keeps all progress, so re-adding the same name restores it.
+1. **Log in** → Supabase auth (email/password, no email confirmation).
+2. **Add courses** → new users land on the full-screen course picker. Search or filter by subject, then tap **Add**. The course's JSON is fetched from `catalog/` and merged into the user's plan. Variants (for example Spanish 1 vs. 1A/1B, or 6th Grade Only) are separate entries with a short description of who they're for.
+3. **Course not listed?** Settings → Courses → "Upload your own pace plan" still works. It runs the older chunked Groq parse (see *Upload fallback* below).
+4. **Manual courses** → self-paced courses (like Seminar) are added with no tasks; students fill in their own tasks each week.
+5. **View any month** → the header's month dropdown re-renders instantly from already-stored data, with no network calls.
+6. **Check off tasks** → synced to Supabase (localStorage is the fast cache); a confetti burst fires on check, not uncheck.
+7. **Calendar view** → same tasks laid out day-by-day. Drag a task to another day to reassign it; students choose their own pacing, the app never auto-schedules.
+8. **Settings** → theme, light/dark/auto, account (log out, reset everything), course management, What's new, and Report a problem.
 
-## Workflow Graphic
-<img width="1785" height="1330" alt="KWS Tracker - How it&#39;s built and how it runs" src="https://github.com/user-attachments/assets/c3118a49-0431-4289-a17e-a0c15c49be0b" />
+## The Course Catalog
 
+### Where it comes from
+
+KWS publishes one big spreadsheet with a tab per course (about 44 tabs). A one-time offline build script reads it and writes:
+
+```
+catalog/
+├── index.json           # the picker list: one entry per course
+├── chemistry.json       # one file per course
+├── us-history.json
+└── ...
+```
+
+### `index.json` entry
+
+```json
+{
+  "id": "spanish-1a-middle-school-only",
+  "name": "Spanish 1A",
+  "variant": "Middle school only",
+  "subject": "World Languages",
+  "description": "First half of Spanish 1, paced over a full year. Middle school plan.",
+  "relatedTo": "spanish-1",
+  "relation": "half",
+  "weeks": 36,
+  "tasks": 38,
+  "activeFrom": "2026-08-17",
+  "activeTo": "2027-05-21"
+}
+```
+
+Seminar additionally has `"manual": true`. `relation` is `half` or `subset` when a course is a slice of a bigger one. It's data for now, and a future UI can use it to group variants together.
+
+### Course file
+
+```json
+{
+  "id": "chemistry",
+  "name": "Chemistry",
+  "variant": null,
+  "subject": "Science",
+  "description": null,
+  "version": 1,
+  "sourceTab": "Chemistry",
+  "weeks": [
+    {
+      "weekNumber": 1,
+      "dateRange": "August 17 - 21",
+      "start": "2026-08-17",
+      "end": "2026-08-21",
+      "isBreak": false,
+      "notes": null,
+      "lookAhead": null,
+      "tasks": [
+        { "id": "chemistry-2026-08-17-0", "text": "1.1  Scope of Chemistry", "group": null, "optional": false }
+      ]
+    }
+  ]
+}
+```
+
+- **`id`** is `<course-slug>-<week start>-<index>` and is **never regenerated**. Progress is stored against it.
+- **`done` is never set.** Everything starts unchecked, so no one inherits anyone else's progress.
+- **Break weeks** have `isBreak: true`, a `label` (Fall Break, Winter Break, Spring Break), and no tasks.
+- **`notes`** (like "No School Monday · Labor Day") shows next to the week. **`group`** (the unit or module a task belongs to) and **`lookAhead`** (optional "coming up" text on some Humanities tabs) are stored but not displayed yet.
+- **Manual courses** (Seminar) have `"manual": true` and an empty `weeks` array.
+
+### What gets saved to a student's plan
+
+When a student adds a catalog course, this is merged into their `vihaan_tracker_plan_full` blob:
+
+```json
+{ "course": "Spanish 1A (Middle school only)", "catalogId": "spanish-1a-middle-school-only", "version": 1, "weeks": [ … ] }
+```
+
+The course's display name (name plus variant in parentheses) is its identity inside the plan. Adding a course with the same name replaces it; removing a course keeps progress, so re-adding it restores everything.
+
+### Fixing a course
+
+1. Edit `catalog/<course>.json`. Change task text freely. To add a task, give it a new, never-used ID; never reuse or renumber existing ones.
+2. Bump the course's `"version"`.
+3. Commit, push, and `git add` any brand-new files. Students pick up the change the next time they add or re-add that course. (Auto-update prompts are on the roadmap.)
+
+The `tasks` and `weeks` counts in `index.json` are informational only, so they don't need to be hand-updated.
+
+### Rebuilding the catalog (new school year, or a big source change)
+
+The build scripts live in `tools/` (`load.py`, `parse.py`, `build.py`) if you copied them into the repo. They need Python 3 and `openpyxl`.
+
+1. Point `SRC` in `load.py` at the new xlsx.
+2. Run `python3 build.py` from the `tools/` folder. It writes a fresh `catalog/` and prints a report per course (weeks, tasks, rows it couldn't place, automatic corrections).
+3. Spot-check the report, **and diff against the old catalog before overwriting**: a rebuild regenerates IDs from dates, so a changed school calendar shifts IDs. For a new year that's expected, but for mid-year fixes edit the JSON by hand instead.
+
+How the build works:
+
+- Builds a **master calendar** from a clean tab (Chemistry) and snaps every course's weeks to it by week number. This fixed source typos (for example a week dated into Fall Break) and stale duplicate blocks.
+- Splits the "Assignments" blob into tasks. A line starting with a single `*` is a header and its `-` sub-bullets become tasks. Lines starting with `**` ("get ahead" content) are skipped. Lines like "Unit 3:" become groups.
+- Strips ✅/🔷 status markers baked into some tabs, adds missing break weeks, and drops placeholder NSO rows.
+- Handles the odd tabs individually (two-column math/science tabs, the January-start ELA 9A with Reading and Writing columns, the merged-week row in Humanities I).
+
+## Known beta caveats
+
+The catalog launched as **beta** on purpose: it will be corrected as students report problems. Things already known:
+
+- Humanities I weeks 31/32 are one merged row in the source; its tasks were split in half across the two weeks.
+- English 11 only has tasks through October (the source says later units are "added shortly").
+- Government's tasks stop in December (semester course).
+- Spanish 2B isn't labeled "MS only" in the source the way 2A is.
+- Variant descriptions ("first half of…", "subset of…") come from comparing task overlap between tabs, not from the school, so double-check them with real students.
 
 ## Key Architecture Details
 
-- **Full-year single-parse (v2):** The core architecture change from v1. Previously, each month required its own Groq parse call, and `attemptAutoRollover` re-parsed automatically when a new month started. Now, `parseFullSheet` (in `parser.js`) parses an entire sheet's full year in one generate action: it chunks the sheet's data rows (default 20 rows/chunk, tunable via `DEFAULT_CHUNK_SIZE`), sends each chunk through `parseRowsChunk`, and merges all chunks' `weeks` arrays. Two failure modes are handled automatically: a chunk that's too large for the model's response cap gets split in half and retried recursively (`parseChunkWithSplit`); a 429 rate-limit response is detected by parsing the error message text (the edge function always returns HTTP 500 regardless of the underlying Groq status code, so `res.status` alone can't distinguish a rate limit from any other failure) and retried after the wait time Groq itself reports, plus a small buffer. The full merged result — every week across the whole year, per course — is stored once under a single `vihaan_tracker_plan_full` key, replacing the old per-month `vihaan_tracker_plan_<month>` keys. `buildTrackerData`/`applyPlan` now take a `month` argument and filter the stored weeks client-side at render time, so switching months is a pure in-memory re-render with zero network calls. `attemptAutoRollover` is removed entirely — there's nothing left to auto-roll, every month's data already exists after the first generate.
-- **Multi-course merge & manual courses:** Generate reads the existing `PLAN_KEY` blob, drops any course with a matching name, and appends the new ones, so adding courses never wipes existing ones. A manual course is stored as `{ course, manual: true, weeks: [] }`. In `buildTrackerData`, manual courses get an empty task group in every non-break week, which makes the existing per-week "Add a task" row appear with no new schema or render code. Removing a course only edits the course list; `state.done`/`custom`/`deleted`/`taskDay` are keyed by task ID and are left alone, so re-adding a course restores its progress. Known limitation: manual courses borrow week structure from parsed courses, so a plan with only manual courses has no weeks yet.
-- **Known v1→v2 migration gap:** Task IDs are derived from course + week + index, so a fresh full-year parse produces different IDs than the old per-month parses did. This means a user's previously-checked progress doesn't carry over automatically on first v2 generate — old Supabase rows aren't deleted, just orphaned from the new ID scheme. Handled via a one-time announcement asking testers to re-check completed tasks, rather than building ID-matching migration logic for a beta-stage, one-time transition.
-- **Month switcher (v2):** A month `<select>` lives in the persistent header bar (`#monthSwitcher`), since switching months is a routine action. The old duplicate dropdown inside Setup was removed.
-- **Generate progress UI (v2):** Since a full-year generate can take a few minutes (especially across multiple dense courses, due to Groq's free-tier 8000 TPM limit forcing retries/backoff), the Setup panel shows a live progress bar (`#genProgressWrap`) that ticks up per completed chunk across all checked sheets, with a text label showing which sheet/row-range is currently parsing.
-- **Calendar view:** A second, optional view of the same task data — no separate data source. Tasks default to a day within their assigned week (spread Mon–Fri via a stable per-task hash, not all piled on Monday) until the student manually drags one to a specific day. Drag position is stored per-task in `state.taskDay` (`{ taskId: "YYYY-MM-DD" }`), synced through the existing `persistState()` → Supabase `user_data` pipeline like everything else — no new tables or schema changes. Month and week grids only (no hour/time slots, since the app deliberately doesn't schedule *when in the day* something happens — only *which day*). Switching to calendar view hides the sidebar and expands the calendar to full width, with a floating course-color legend. Clicking a task in the calendar toggles done state, same as list view.
-- **Confetti on task completion:** A multi-burst `canvas-confetti` animation (dual corner cannons + center burst + two trailing waves) fires only when a task transitions from unchecked → checked, using the current month's course colors. Purely cosmetic — no state or sync implications.
-- **Theming & dark mode (v2):** Two independent attributes on `<html>`: `data-theme` picks the accent (Purple, Teal, Blue, Rose, Orange — all Material 3 palettes) and `data-mode` picks the surfaces (`light` / `dark`). A theme block only defines `--primary` and `--on-primary` (a light and a dark variant each); surfaces, borders, and tints are derived from the accent with `color-mix()`, the way M3 builds tonal surfaces. Mode is a three-way preference (Auto / Light / Dark, key `vihaan_tracker_mode`). `<html data-mode>` always holds the resolved light/dark value, so the CSS never deals with "system". In Auto, `theme.js` listens to `prefers-color-scheme` and follows the OS live. Both preferences are cached in localStorage, applied by an inline `<head>` script before first paint (no flash), and synced to Supabase so they follow a user across devices. The calendar view re-themes for free through FullCalendar's `--fc-*` custom properties.
-- **Responsive layout:** Below ~1000px width, the setup panel/stats and the week list stack in a single column. At ≥1000px, once a plan has been generated, the layout switches to a sticky sidebar (setup + stats) alongside a scrolling main column (the week list) so wide screens are put to use. Before a plan exists (first-time setup), the layout instead centers the setup panel as a focused ~640px-wide card rather than spreading it thin across the full page width. In calendar view, the sidebar hides entirely and the calendar takes the full width instead.
-- **Dev/prod split:** `supabase-client.js` has `const ENV = 'dev'` or `'prod'` — flip one line to switch. Dev data is isolated, safe for testing. **Always double-check this is `'prod'` before committing/pushing** — this has bitten the project before.
-- **RLS (Row Level Security):** Every table has Supabase policies so users can only see/edit their own data — enforced at DB level, not UI.
-- **Forward-fill dates:** Some xlsx sheets (ELA 9b) have blank week numbers on continuation rows. Parser forward-fills the date column so those rows don't get dropped.
-- **Failed course banner:** If a sheet fails to parse (Groq error, bad data, etc.), its name shows in a red banner instead of silently vanishing.
-- **appBooted guard:** Supabase fires multiple auth events on page load. Without the `appBooted` flag in auth.js, boot runs twice concurrently, doubling token usage. Fixed in v1.
+- **State blobs in `user_data`:** one key/value table holds everything: `vihaan_tracker_plan_full` (all courses and weeks), `vihaan_tracker_state_v1` (done / deleted / custom / taskDay), theme, mode, and last-seen announcement.
+- **Full-year plan, client-side month filter:** `buildTrackerData(combined, month)` keeps only weeks whose `dateRange` mentions that month, so a week that straddles two months appears in both. Switching months is a pure re-render.
+- **Multi-course merge:** courses with the same date range share a week block; each course is a group inside it. Manual courses get an empty group in every non-break week, which makes the per-week "Add a task" row appear.
+- **Task IDs:** catalog tasks use their stored `id`. Uploaded and legacy courses still derive IDs from course + week + index (`t.id || fallback` in `buildTrackerData`).
+- **Calendar view:** tasks default to a stable day within their week (hash of the task ID, Mon–Fri) until dragged; drags are stored in `state.taskDay`. `weekMondayISO` uses the week's real `start` date when it has one (all catalog courses) and falls back to date-label parsing for uploaded plans.
+- **Settings and screens:** `#settingsModal` (popup) and `#catalogScreen` (full-screen page) are plain divs toggled by `display`. Esc closes the topmost one first.
+- **Report a problem:** inserts a row into the `reports` table (`user_id`, `email`, `course`, `message`, `created_at`). Students can only insert; read reports in the dashboard.
+- **Theming:** Material 3 palettes via CSS variables scoped under `[data-theme]` and `[data-mode]`. Adding a theme is one CSS block plus one `<option>`; no JS changes.
+- **Dev/prod split:** `js/supabase-client.js` has `const ENV = 'dev' | 'prod'`. **Always double-check it says `'prod'` before pushing.** This has bitten the project before. Any new table or policy must be created in *both* Supabase projects.
+- **RLS:** every table has row-level security so users can only touch their own data, enforced at the database level.
+- **appBooted guard:** Supabase fires several auth events on page load; the flag in `auth.js` stops boot from running twice.
+
+## Upload fallback (older parsing pipeline)
+
+Still available for courses not in the catalog. `parser.js` chunks a sheet's rows (20 per chunk), sends each through the `parse-paceplan` Edge Function, splits and retries on a 413, and backs off on rate limits using Groq's own "try again in Xs" message. The edge function returns HTTP 500 for every Groq error, so rate limits are detected by message text, not status.
+
+Known issue: the retry regex only understands waits written in seconds. Groq's *daily* limit message is likely phrased in minutes, so it would be retried and then reported as a failed course instead of "try again tomorrow". Worth fixing if the fallback ever gets real use.
 
 ## File Structure
 
 ```
 tracker-app/
-├── index.html                 # Markup only
-├── style.css                  # All styling, CSS vars scoped per theme, responsive layout rules, calendar theming
+├── index.html                 # Markup: header, sidebar stats, settings popup, add-courses screen
+├── style.css                  # All styling, CSS vars per theme/mode, modals, screens, calendar theming
+├── catalog/
+│   ├── index.json             # Picker list
+│   └── <course-id>.json       # One file per course
 ├── js/
 │   ├── supabase-client.js     # Supabase connection + dev/prod toggle
-│   ├── auth.js                # Login/signup screen + session mgmt
-│   ├── sync.js                # Supabase read/write + Storage file ops
-│   ├── theme.js               # Theme + light/dark/auto mode switching localStorage cache, Supabase sync
-│   ├── tracker.js             # Rendering, month-filtered state mgmt, UI interactions, confetti
-│   ├── calendar.js            # Calendar view (month/week), drag-to-reassign, floating legend, tooltips
-│   ├── parser.js              # SheetJS + chunked full-year Groq parsing with retry/backoff
+│   ├── auth.js                # Login/signup + session management
+│   ├── sync.js                # Supabase read/write + storage file ops
+│   ├── theme.js               # Theme + light/dark/auto, localStorage cache, Supabase sync
 │   ├── announcements.js       # What's-new popup, last-seen tracking
-│   └── main.js                # Button handlers, boot flow, progress UI, month switcher, course add/remove
-├── supabase/                  # CLI config (don't touch)
-├── package.json               # CLI dependencies
+│   ├── tracker.js             # Rendering, month-filtered state, UI interactions, confetti
+│   ├── calendar.js            # Calendar view, drag-to-reassign, legend, tooltips
+│   ├── parser.js              # Upload fallback: SheetJS + chunked Groq parsing
+│   ├── main.js                # Button handlers, boot flow, month switcher, manual courses
+│   ├── catalog.js             # Course picker: search, subject chips, add from catalog
+│   ├── settings.js            # Settings popup open/close
+│   └── report.js              # Report-a-problem form
+├── tools/                     # (optional) catalog build scripts: load.py, parse.py, build.py
+├── supabase/                  # CLI config + parse-paceplan edge function (don't touch)
+├── package.json
 └── .gitignore
 ```
 
-## Critical Learnings
-
-**Parsing edge cases:** Pace plans are inconsistent per course — multi-line assignment text, blank week numbers on continuation rows, section headers vs tasks, optional "get ahead" suggestions. All caught and handled in the Groq prompt after many iterations.
-
-**Groq's TPM limit is the real bottleneck, not the response token cap:** Early tuning assumed truncated JSON (response too long) was the only failure mode, so `max_completion_tokens` kept getting raised. That backfired — raising it inflates the token *reservation* per request, which pushed the free-tier 8000 TPM ceiling even with fewer rows. The actual fix was chunking (smaller requests) plus real backoff (see below), with `max_completion_tokens` settled at 6000 as a middle ground.
-
-**The edge function masks the real Groq status code:** `parse-paceplan/index.ts` returns HTTP 500 for *any* Groq-side error — a 429 rate limit and a 413 payload-too-large both come back as 500 from the client's point of view. Detecting a rate limit client-side requires checking the error message text (`rate_limit_exceeded`) rather than `res.status`, and Groq's error message conveniently includes its own suggested wait time ("try again in X.Xs"), which is more reliable than a fixed backoff delay.
-
-**localStorage + Supabase pattern:** Keep localStorage as a fast local cache; Supabase is the source of truth. On login, pull Supabase → reload state in memory → render. Saves network round-trips for every click while staying synced across devices. The same pattern is reused for theme preference and calendar day-assignments.
-
-**Auth event duplication:** `getSession()` + `onAuthStateChange()` both fire on page load, causing functions to run twice if not guarded.
-
-**Date normalization:** Different sheets format dates slightly differently (extra spaces, dash spacing). Normalize before using as merge key, or you get duplicate weeks.
-
-**Theming via CSS variables:** Keeping all color tokens as CSS variables from the start (rather than hardcoded hex values scattered through the stylesheet) made adding a theme switcher trivial later — just wrap the variable block in `[data-theme="..."]` selectors instead of touching every rule that uses color. This paid off again for the calendar view, which themes correctly for free via FullCalendar's own CSS-variable API.
-
-**No hardcoded colors:** Dark mode only worked cleanly after replacing every hardcoded `#fff` and `rgba(...)` in `style.css` (and the checkmark SVG's `stroke="white"`) with tokens like `--on-primary` and `color-mix()`. Do this before adding a mode, not during. Also, `localStorage` values pulled from Supabase are JSON-encoded, so anything reading them directly (like the head script) must strip the quotes.
-
-**Week-label date parsing:** Week date labels look like `"Week 1 · August 31 - September 4"`. A naive regex matching "word + number" grabs "Week 1" instead of the actual date. The calendar's day-assignment fallback scans for a known month name first, then reads the number after it, so it's independent of whatever prefix text precedes the date.
-
-**FullCalendar sizing gotcha:** Setting `height: 'parent'` on the calendar while its container only has `min-height` (not a real `height`) collapses the grid to zero, since percentage heights can't resolve against `min-height`. Use `height: 'auto'` instead and let the container's own `min-height` handle month vs. week view sizing via per-view CSS overrides.
-
 ## Supabase Schema
 
-- **user_data:** `(user_id, key, value, updated_at)` with RLS. Stores all app state as key/value pairs — including the full-year plan (vihaan_tracker_plan_full, which holds both parsed and manual courses), progress, theme preference, calendar day-assignments, etc.
-- **announcements:** `(id, title, body, created_at)` with RLS. Admin adds rows via Table Editor dashboard; app fetches latest on login.
-- **Storage/paceplans:** Private bucket. Users' uploaded xlsx files stored at `user_id/paceplan.xlsx`, RLS policies lock each user to their own.
+- **user_data:** `(user_id, key, value, updated_at)` with RLS. All app state as key/value pairs.
+- **announcements:** `(id, title, body, created_at)`. Add rows in the Table Editor; the app shows the latest on login.
+- **reports:** `(id, user_id, email, course, message, created_at)`, insert-only RLS for signed-in users.
+- **Storage / paceplans:** private bucket; uploaded xlsx files at `user_id/paceplan.xlsx`.
+
+Setup SQL for `reports` (run in **both** dev and prod):
+
+```sql
+create table reports (
+  id bigint generated always as identity primary key,
+  user_id uuid references auth.users(id) default auth.uid(),
+  email text,
+  course text,
+  message text not null,
+  created_at timestamptz default now()
+);
+alter table reports enable row level security;
+create policy "users can submit reports" on reports
+  for insert to authenticated with check (user_id = auth.uid());
+```
 
 ## Maintenance Notes
 
-- **Add an announcement:** Table Editor → announcements → Insert → fill title/body, save. Pops up for users on next login.
-- **Switch to dev:** Change `const ENV = 'dev'` in `supabase-client.js`, commit, push. GitHub Pages auto-deploys.
-- **Groq rate limit hit during a generate:** Handled automatically now via retry/backoff — no manual action needed unless it's persistently failing, in which case check Groq's dashboard for account-level throttling.
-- **Reset a user's data:** Table Editor → user_data → delete rows where `user_id` matches theirs (get UUID from Supabase Auth tab).
-- **Add a new theme:** In `style.css`, add a light line (`[data-theme="yourname"] { --primary: …; --on-primary: …; }`) and a dark line (`[data-theme="yourname"][data-mode="dark"] { … }`), using the M3 primary / on-primary pair for each. Then add the name to `VALID_THEMES` in `theme.js` and a matching `<option>` to `#themeSelect` in `index.html`.
+- **Read problem reports:** Supabase → Table Editor → `reports`.
+- **Fix a course:** edit its JSON in `catalog/`, bump `version`, push. See *Fixing a course*.
+- **Add an announcement:** Table Editor → `announcements` → Insert. It pops up on users' next login.
+- **New files don't auto-commit:** if you add a file, `git add` it explicitly. A missing `catalog.js` looks like a picker stuck on "Loading courses…" with no console error.
+- **Switch to dev:** change `const ENV = 'dev'`, commit, push. Same GitHub Pages URL, dev database.
+- **Reset a user's data:** Table Editor → `user_data` → delete that user's rows (UUID is in the Auth tab).
+- **Add a theme:** new `[data-theme="name"]` block in `style.css` with the same variables, plus an `<option>` in `#themeSelect`.
 
+## Critical Learnings
 
-## Future Roadmap (Beyond v2)
+- **Static beats AI for shared data.** The same pace plans were being re-parsed by a rate-limited model for every student. Parsing once, offline, with a deterministic parser and a human review step is faster, free, and more accurate.
+- **Never regenerate IDs.** Progress is keyed by task ID, so IDs must be assigned once and frozen. This is also why fixes are edits, not rebuilds.
+- **Compare variants by content, not by name.** Overlap between tabs showed which ones are halves or subsets of others, which is what the picker descriptions are built on.
+- **Source data has typos.** One master calendar plus snapping-by-week-number caught misdated weeks and stale duplicate blocks that a straight read would have shipped.
+- **Groq's TPM limit was the real bottleneck for the old pipeline,** not the response token cap; raising `max_completion_tokens` made it worse by inflating the per-request reservation. Settled at 6000.
+- **The edge function masks the real Groq status code** (always 500), so error handling has to read the message text.
+- **localStorage + Supabase pattern:** localStorage is the fast cache, Supabase is the source of truth. Pull on login, reload in-memory state, then render.
+- **Auth event duplication:** `getSession()` and `onAuthStateChange()` both fire on load; guard boot with a flag.
+- **Week-label dates:** labels like "Week 1 · August 31 - September 4" fool naive "word + number" regexes; scan for a month name first.
+- **FullCalendar sizing:** `height: 'parent'` collapses against a container that only has `min-height`; use `height: 'auto'`.
+- **CSS variables from day one** made theming, dark mode, and calendar re-theming nearly free.
 
+## Future Roadmap
+
+- "This course was updated, refresh?" prompts using the per-course `version`.
+- Show task `group` headers (units/modules) and each week's `lookAhead` text in the list view.
+- Multi-select on the course picker, with variants grouped under their parent course.
 - Day-view calendar (currently month + week only).
-- Adaptive rescheduling: detect overdue tasks, intelligently push remaining work to future weeks.
+- Adaptive rescheduling: detect overdue tasks and push remaining work forward.
 - Configurable course end dates ("move Bio from May to Jan").
+- Manual-only plans: generate default school-year weeks so a student with only manual courses has a calendar.
+- Rebuild tool for next school year's spreadsheet.
+- A proper admin UI for announcements, reports, and catalog edits.
 - Mascot.
-- Full UI for admins to manage announcements/users (not yet built; Table Editor is current admin panel).
 
 ## Deployment
 
-**Live:** https://github.com/vihaan04-byte/paceplantracker → GitHub Pages auto-deploys from `main` branch. Share the GitHub Pages URL with friends.
+**Live:** https://github.com/vihaan04-byte/paceplantracker → GitHub Pages auto-deploys from `main`. Share the Pages URL with friends.
 
-**Dev testing:** Same repo, flip `ENV = 'dev'` in supabase-client.js, commit/push. Your dev instance runs on same GitHub Pages URL but talks to dev Supabase project.
+**Dev testing:** same repo, flip `ENV = 'dev'`, commit, push. It runs at the same URL against the dev Supabase project.

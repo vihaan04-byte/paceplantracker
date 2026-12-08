@@ -63,7 +63,7 @@
 
   <div class="top">
     <div class="top-label" id="top-label">KWS Tracker</div>
-    <span class="custom-tag" style="color:var(--warn);border-color:var(--warn);">BETA · v2</span>
+    <span class="custom-tag" style="color:var(--warn);border-color:var(--warn);">BETA · v3</span>
     <h1 id="page-title">Your <em>tracker</em></h1>
     <div class="subtitle" id="page-subtitle">Upload a pace plan below to get started.</div>
   </div>
@@ -192,7 +192,26 @@
           <span>See what's changed</span>
           <button class="add-btn" id="whatsNewBtn">📣 What's new</button>
         </div>
+        <div class="settings-row">
+          <span>Something wrong with a course?</span>
+          <button class="add-btn" id="reportBtn">🐞 Report a problem</button>
+        </div>
       </div>
+    </div>
+  </div>
+
+  <div id="reportModal" class="modal-backdrop" style="display:none;">
+    <div class="modal-card">
+      <div class="modal-head">
+        <span class="modal-title">Report a problem</span>
+        <button class="add-btn" id="reportCloseBtn">✕</button>
+      </div>
+      <label class="settings-label" style="display:block; margin-top:14px;">Which course?</label>
+      <select id="reportCourse" class="add-btn" style="width:100%; margin-top:6px; cursor:pointer;"></select>
+      <label class="settings-label" style="display:block; margin-top:14px;">What's wrong?</label>
+      <textarea id="reportMessage" class="add-input" rows="4" style="width:100%; margin-top:6px; resize:vertical;" placeholder="e.g. Week 5 is missing the Unit 2 quiz"></textarea>
+      <button class="gen-btn" id="reportSendBtn">Send</button>
+      <div class="gen-status" id="reportStatus"></div>
     </div>
   </div>
 
@@ -202,7 +221,7 @@
         <h1 style="font-size:2rem; margin:0;">Add your <em>courses</em></h1>
         <button class="gen-btn" id="catalogDoneBtn" style="margin-top:0;">Done</button>
       </div>
-      <div class="setup-help"><strong>Beta:</strong> these plans were imported from the KWS pace plans and may have mistakes. If something looks off, tell Vihaan and it'll get fixed.</div>
+      <div class="setup-help"><strong>Beta:</strong> these plans were imported from the KWS pace plans and may have mistakes. If something looks off, use Settings → Report a problem and it'll get fixed.</div>
       <input class="add-input" type="text" id="catalogSearch" placeholder="Search courses…" style="width:100%; margin-top:12px;">
       <div class="chips" id="catalogChips"></div>
       <div id="catalogList" style="margin-top:10px;">Loading courses…</div>
@@ -233,5 +252,6 @@
 <script src="js/main.js"></script>
 <script src="js/catalog.js"></script>
 <script src="js/settings.js"></script>
+<script src="js/report.js"></script>
 </body>
 </html>
